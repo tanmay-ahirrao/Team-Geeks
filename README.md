@@ -23,7 +23,7 @@ Python 3.12, FastAPI, SQLAlchemy, Alembic, SQLite or PostgreSQL, scikit-learn, O
 ## Setup
 
 ```bash
-cd 01_Source_Code/Backend
+cd Team_Geeks/01_Source_Code/Backend
 python -m venv .venv
 .venv\Scripts\activate        # Linux/macOS: source .venv/bin/activate
 pip install -r requirements.txt -c constraints.txt
@@ -33,7 +33,7 @@ python -m uvicorn app.main:app --host 127.0.0.1 --port 8000
 python -m app.worker           # second terminal
 ```
 
-See `06_Setup_Instructions` for flags and credentials.
+See `05_Setup_Instructions` for flags and credentials.
 
 ## Limits
 
@@ -41,4 +41,5 @@ See `06_Setup_Instructions` for flags and credentials.
 - History data is synthetic; notifications are simulated unless configured.
 - Voice and AI features need SARVAM_API_KEY; tracing needs Langfuse keys; email needs SMTP settings.
 - Live Sarvam, live Langfuse, PostgreSQL and Docker are untested.
+
 
