@@ -22,3 +22,5 @@ alembic==1.20.1
 numpy==2.5.5   # imported directly by the image analyzer
 scipy==1.18.1   # imported directly by the image analyzer
 opencv-python-headless==5.1.0.95   # crop comparison in photo_evidence (T11)
+
+celery==5.7.0   # optional runner for background work (app/celery_app.py)
