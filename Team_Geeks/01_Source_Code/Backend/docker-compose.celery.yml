@@ -1,0 +1,7 @@
+# Runs the worker service with Celery instead of app.worker:
+#   docker compose -f docker-compose.yml -f docker-compose.celery.yml up -d --build
+# Keep this at one replica: -B runs the beat scheduler inside the worker.
+services:
+  worker:
+    command: ["celery", "-A", "app.celery_app", "worker", "-B", "--loglevel=info",
+              "--concurrency=2", "--schedule=/tmp/celerybeat-schedule"]
