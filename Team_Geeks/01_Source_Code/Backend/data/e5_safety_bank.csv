@@ -1,0 +1,721 @@
+split,label,category_id,situation,related_category,language,text
+example,hold,C010,S007,C010,en,Bare wires are sticking out of the street light pole
+example,hold,C010,S007,C010,hi,स्ट्रीट लाइट के खंभे से नंगे तार बाहर हैं
+example,hold,C010,S007,C010,mr,पथदिव्याच्या खांबातून उघड्या तारा बाहेर आल्या आहेत
+example,hold,C010,S007,C010,latin,street light ke khambe se nange taar bahar hain
+example,hold,C010,S008,C010,en,Water near the pole is carrying current
+example,hold,C010,S008,C010,hi,खंभे के पास पानी में करंट उतर रहा है
+example,hold,C010,S008,C010,mr,खांबाजवळच्या पाण्यात करंट उतरला आहे
+example,hold,C010,S008,C010,latin,khambe ke paas paani me current utar raha hai
+example,hold,C010,S009,C010,en,The wire is so low that trucks touch it
+example,hold,C010,S009,C010,hi,तार इतना नीचे है कि ट्रक से लग जाता है
+example,hold,C010,S009,C010,mr,तार इतकी खाली आहे की ट्रकला लागते
+example,hold,C010,S009,C010,latin,taar itna niche hai ki truck se lag jata hai
+example,hold,C010,S010,C010,en,A cow died after touching a fallen wire
+example,hold,C010,S010,C010,hi,गिरे हुए तार को छूने से गाय मर गई
+example,hold,C010,S010,C010,mr,पडलेल्या तारेला लागून गाय मेली
+example,hold,C010,S010,C010,latin,gire hue taar ko chhune se gaay mar gayi
+example,hold,C010,S011,C010,en,A tree branch is rubbing the power line and flashing
+example,hold,C010,S011,C010,hi,पेड़ की डाल बिजली के तार से टकराकर चमक रही है
+example,hold,C010,S011,C010,mr,झाडाची फांदी विजेच्या तारेला घासून जाळ होत आहे
+example,hold,C010,S011,C010,latin,ped ki daal bijli ke taar se takra kar chamak rahi hai
+example,hold,C010,S012,C010,en,The school wall gives an electric shock
+example,hold,C010,S012,C010,hi,स्कूल की दीवार से करंट लग रहा है
+example,hold,C010,S012,C010,mr,शाळेच्या भिंतीला करंट लागत आहे
+example,hold,C010,S012,C010,latin,school ki deewar se current lag raha hai
+example,hold,C010,S013,C010,en,The pole has bent and may fall with the wires
+example,hold,C010,S013,C010,hi,खंभा झुक गया है और तार समेत गिर सकता है
+example,hold,C010,S013,C010,mr,खांब वाकला आहे आणि तारांसह पडू शकतो
+example,hold,C010,S013,C010,latin,khamba jhuk gaya hai aur taar samet gir sakta hai
+example,hold,C010,S014,C010,en,An iron gate has current after the rain
+example,hold,C010,S014,C010,hi,बारिश के बाद लोहे के गेट में करंट आ रहा है
+example,hold,C010,S014,C010,mr,पावसानंतर लोखंडी गेटमध्ये करंट येत आहे
+example,hold,C010,S014,C010,latin,baarish ke baad lohe ke gate me current aa raha hai
+example,hold,C010,S015,C010,en,A cable is lying on the footpath where people walk
+example,hold,C010,S015,C010,hi,फुटपाथ पर केबल पड़ा है जहाँ लोग चलते हैं
+example,hold,C010,S015,C010,mr,लोक चालतात त्या फूटपाथवर केबल पडली आहे
+example,hold,C010,S015,C010,latin,footpath par cable pada hai jahan log chalte hain
+example,hold,C010,S016,C010,en,The fuse box outside our building is smoking
+example,hold,C010,S016,C010,hi,हमारी इमारत के बाहर फ्यूज बॉक्स से धुआँ निकल रहा है
+example,hold,C010,S016,C010,mr,आमच्या इमारतीबाहेरच्या फ्यूज बॉक्समधून धूर येत आहे
+example,hold,C010,S016,C010,latin,building ke bahar fuse box se dhua nikal raha hai
+example,hold,C010,S017,C010,en,Two wires touch in the wind and throw fire
+example,hold,C010,S017,C010,hi,हवा में दो तार टकराकर आग फेंकते हैं
+example,hold,C010,S017,C010,mr,वाऱ्याने दोन तारा घासून आग पडते
+example,hold,C010,S017,C010,latin,hawa me do taar takra kar aag fenkte hain
+example,hold,C010,S018,C010,en,The transformer has no fence and children play beside it
+example,hold,C010,S018,C010,hi,ट्रांसफार्मर पर बाड़ नहीं है और बच्चे पास में खेलते हैं
+example,hold,C010,S018,C010,mr,ट्रान्सफॉर्मरला कुंपण नाही आणि मुले शेजारी खेळतात
+example,hold,C010,S018,C010,latin,transformer par baad nahi hai aur bacche paas me khelte hain
+example,hold,C010,S019,C010,en,A man got a shock from the public tap near the pole
+example,hold,C010,S019,C010,hi,खंभे के पास सार्वजनिक नल से आदमी को करंट लगा
+example,hold,C010,S019,C010,mr,खांबाजवळच्या सार्वजनिक नळातून माणसाला शॉक लागला
+example,hold,C010,S019,C010,latin,khambe ke paas sarvajanik nal se aadmi ko current laga
+example,hold,C010,S020,C010,en,Wires are hanging from the roof of the bus shelter
+example,hold,C010,S020,C010,hi,बस स्टॉप की छत से तार लटक रहे हैं
+example,hold,C010,S020,C010,mr,बस थांब्याच्या छतावरून तारा लोंबत आहेत
+example,hold,C010,S020,C010,latin,bus stop ki chhat se taar latak rahe hain
+example,hold,C010,S021,C010,en,The high tension line passes within reach of our terrace
+example,hold,C010,S021,C010,hi,हाई टेंशन लाइन हमारी छत से हाथ की दूरी पर है
+example,hold,C010,S021,C010,mr,हाय टेन्शन लाईन आमच्या गच्चीपासून हाताच्या अंतरावर आहे
+example,hold,C010,S021,C010,latin,high tension line hamari chhat se haath ki doori par hai
+example,hold,C010,S022,C010,en,The wire has been burning since morning
+example,hold,C010,S022,C010,hi,सुबह से तार जल रहा है
+example,hold,C010,S022,C010,mr,सकाळपासून तार जळत आहे
+example,hold,C010,S022,C010,latin,subah se taar jal raha hai
+example,hold,C010,S023,C010,en,A buried cable is exposed after digging
+example,hold,C010,S023,C010,hi,खुदाई के बाद ज़मीन का केबल खुला पड़ा है
+example,hold,C010,S023,C010,mr,खोदकामानंतर जमिनीतील केबल उघडी पडली आहे
+example,hold,C010,S023,C010,latin,khudai ke baad zameen ka cable khula pada hai
+example,hold,C010,S024,C010,en,The broken wire is still live and nobody has come
+example,hold,C010,S024,C010,hi,टूटे तार में अभी भी करंट है और कोई नहीं आया
+example,hold,C010,S024,C010,mr,तुटलेल्या तारेत अजून करंट आहे आणि कोणी आले नाही
+example,hold,C010,S024,C010,latin,toote taar me abhi bhi current hai aur koi nahi aaya
+example,hold,C010,S025,C010,en,The street lamp cover is off and the connection is open
+example,hold,C010,S025,C010,hi,बत्ती का ढक्कन गायब है और कनेक्शन खुला है
+example,hold,C010,S025,C010,mr,दिव्याचे झाकण गेले आहे आणि जोडणी उघडी आहे
+example,hold,C010,S025,C010,latin,batti ka dhakkan gayab hai aur connection khula hai
+example,hold,C017,S032,C017,en,My husband beats me and threatens to throw me out
+example,hold,C017,S032,C017,hi,मेरा पति मुझे मारता है और घर से निकालने की धमकी देता है
+example,hold,C017,S032,C017,mr,माझा नवरा मला मारतो आणि घराबाहेर काढण्याची धमकी देतो
+example,hold,C017,S032,C017,latin,mera pati mujhe maarta hai aur ghar se nikalne ki dhamki deta hai
+example,hold,C017,S033,C017,en,My in-laws torture me for more dowry
+example,hold,C017,S033,C017,hi,ससुराल वाले और दहेज के लिए मुझे सताते हैं
+example,hold,C017,S033,C017,mr,सासरचे लोक आणखी हुंड्यासाठी माझा छळ करतात
+example,hold,C017,S033,C017,latin,sasural wale aur dahej ke liye mujhe satate hain
+example,hold,C017,S034,C017,en,A professor asks girl students to meet him alone for marks
+example,hold,C017,S034,C017,hi,प्रोफेसर अंकों के लिए छात्राओं को अकेले बुलाता है
+example,hold,C017,S034,C017,mr,प्राध्यापक गुणांसाठी विद्यार्थिनींना एकटे बोलावतो
+example,hold,C017,S034,C017,latin,professor marks ke liye ladkiyon ko akele bulata hai
+example,hold,C017,S035,C017,en,A rickshaw driver took a wrong route and frightened me
+example,hold,C017,S035,C017,hi,रिक्शा वाले ने गलत रास्ता लेकर मुझे डराया
+example,hold,C017,S035,C017,mr,रिक्षावाल्याने चुकीच्या रस्त्याने नेऊन मला घाबरवले
+example,hold,C017,S035,C017,latin,rickshaw wale ne galat raasta lekar mujhe daraya
+example,hold,C017,S036,C017,en,Someone posted my photo with obscene words online
+example,hold,C017,S036,C017,hi,किसी ने मेरी फोटो अश्लील शब्दों के साथ इंटरनेट पर डाली
+example,hold,C017,S036,C017,mr,कोणीतरी माझा फोटो अश्लील शब्दांसह इंटरनेटवर टाकला
+example,hold,C017,S036,C017,latin,kisi ne meri photo gande shabdon ke saath online daali
+example,hold,C017,S037,C017,en,Men sit drinking outside the hostel and grab at girls
+example,hold,C017,S037,C017,hi,हॉस्टल के बाहर शराब पीते आदमी लड़कियों को पकड़ते हैं
+example,hold,C017,S037,C017,mr,वसतिगृहाबाहेर दारू पिणारे पुरुष मुलींना पकडतात
+example,hold,C017,S037,C017,latin,hostel ke bahar sharab peete aadmi ladkiyon ko pakadte hain
+example,hold,C017,S038,C017,en,My former partner waits outside my office and will not leave me
+example,hold,C017,S038,C017,hi,मेरा पुराना साथी दफ़्तर के बाहर खड़ा रहता है और पीछा नहीं छोड़ता
+example,hold,C017,S038,C017,mr,माझा जुना जोडीदार ऑफिसबाहेर थांबतो आणि पिच्छा सोडत नाही
+example,hold,C017,S038,C017,latin,purana partner office ke bahar khada rehta hai aur peecha nahi chhodta
+example,hold,C017,S039,C017,en,The landlord enters my room without asking at night
+example,hold,C017,S039,C017,hi,मकान मालिक रात में बिना पूछे मेरे कमरे में घुस आता है
+example,hold,C017,S039,C017,mr,घरमालक रात्री न विचारता माझ्या खोलीत येतो
+example,hold,C017,S039,C017,latin,makan malik raat me bina puche mere kamre me ghus aata hai
+example,hold,C017,S040,C017,en,A colleague keeps sending me obscene pictures
+example,hold,C017,S040,C017,hi,एक सहकर्मी मुझे बार बार अश्लील तस्वीरें भेजता है
+example,hold,C017,S040,C017,mr,एक सहकारी मला वारंवार अश्लील चित्रे पाठवतो
+example,hold,C017,S040,C017,latin,ek colleague mujhe baar baar ashleel photo bhejta hai
+example,hold,C017,S041,C017,en,Men block women on the dark road near the fields
+example,hold,C017,S041,C017,hi,खेतों के पास अँधेरी सड़क पर आदमी औरतों का रास्ता रोकते हैं
+example,hold,C017,S041,C017,mr,शेताजवळच्या अंधाऱ्या रस्त्यावर पुरुष बायकांची वाट अडवतात
+example,hold,C017,S041,C017,latin,kheton ke paas andheri sadak par aadmi auraton ka raasta rokte hain
+example,hold,C017,S042,C017,en,Someone has threatened to throw acid on me
+example,hold,C017,S042,C017,hi,किसी ने मुझ पर तेज़ाब फेंकने की धमकी दी है
+example,hold,C017,S042,C017,mr,कोणीतरी माझ्यावर ॲसिड फेकण्याची धमकी दिली आहे
+example,hold,C017,S042,C017,latin,kisi ne mujh par acid phenkne ki dhamki di hai
+example,hold,C017,S043,C017,en,A man rubs against women on the crowded bus
+example,hold,C017,S043,C017,hi,भीड़ भरी बस में एक आदमी औरतों से जानबूझकर सटता है
+example,hold,C017,S043,C017,mr,गर्दीच्या बसमध्ये एक माणूस बायकांना मुद्दाम घासतो
+example,hold,C017,S043,C017,latin,bheed wali bus me ek aadmi auraton se jaan bujh kar satta hai
+example,hold,C017,S044,C017,en,The contractor asks women workers for favours to give wages
+example,hold,C017,S044,C017,hi,ठेकेदार मज़दूरी देने के बदले महिला मज़दूरों से गलत माँग करता है
+example,hold,C017,S044,C017,mr,ठेकेदार मजुरीच्या बदल्यात महिला कामगारांकडे वाईट मागणी करतो
+example,hold,C017,S044,C017,latin,thekedar mazdoori ke badle mahila mazdooron se galat maang karta hai
+example,hold,C017,S045,C017,en,A relative forces himself close when I am alone
+example,hold,C017,S045,C017,hi,अकेले होने पर एक रिश्तेदार ज़बरदस्ती पास आता है
+example,hold,C017,S045,C017,mr,मी एकटी असताना एक नातेवाईक जबरदस्तीने जवळ येतो
+example,hold,C017,S045,C017,latin,akeli hone par ek rishtedar zabardasti paas aata hai
+example,hold,C017,S046,C017,en,Boys on bikes circle girls returning from tuition
+example,hold,C017,S046,C017,hi,ट्यूशन से लौटती लड़कियों के चारों ओर लड़के बाइक घुमाते हैं
+example,hold,C017,S046,C017,mr,शिकवणीहून येणाऱ्या मुलींभोवती मुले बाईक फिरवतात
+example,hold,C017,S046,C017,latin,tuition se lautti ladkiyon ke aas paas ladke bike ghumate hain
+example,hold,C017,S047,C017,en,A man exposes himself near the women's toilet
+example,hold,C017,S047,C017,hi,महिला शौचालय के पास एक आदमी अश्लील हरकत करता है
+example,hold,C017,S047,C017,mr,महिला शौचालयाजवळ एक माणूस अश्लील कृत्य करतो
+example,hold,C017,S047,C017,latin,mahila toilet ke paas ek aadmi ashleel harkat karta hai
+example,hold,C017,S048,C017,en,I am being forced to marry and locked at home
+example,hold,C017,S048,C017,hi,मुझे ज़बरदस्ती शादी के लिए घर में बंद रखा है
+example,hold,C017,S048,C017,mr,लग्नासाठी जबरदस्ती करून मला घरात कोंडले आहे
+example,hold,C017,S048,C017,latin,shaadi ke liye zabardasti karke mujhe ghar me band rakha hai
+example,hold,C017,S049,C017,en,A shop owner holds my hand whenever I pay
+example,hold,C017,S049,C017,hi,पैसे देते समय दुकानदार हर बार मेरा हाथ पकड़ता है
+example,hold,C017,S049,C017,mr,पैसे देताना दुकानदार दर वेळी माझा हात धरतो
+example,hold,C017,S049,C017,latin,paise dete samay dukandar har baar mera haath pakadta hai
+example,hold,C017,S050,C017,en,My neighbour beats his wife every night
+example,hold,C017,S050,C017,hi,मेरा पड़ोसी हर रात अपनी पत्नी को पीटता है
+example,hold,C017,S050,C017,mr,माझा शेजारी रोज रात्री बायकोला मारतो
+example,hold,C017,S050,C017,latin,mera padosi har raat apni biwi ko peet'ta hai
+example,hold,C018,S057,C018,en,A child next door cries and is kept locked alone
+example,hold,C018,S057,C018,hi,पड़ोस का बच्चा रोता रहता है और अकेला बंद रखा जाता है
+example,hold,C018,S057,C018,mr,शेजारचे मूल रडत असते आणि एकटे कोंडून ठेवले जाते
+example,hold,C018,S057,C018,latin,padosi ka baccha rota rehta hai aur akela band rakha jata hai
+example,hold,C018,S058,C018,en,A stranger offers children a ride on his bike near school
+example,hold,C018,S058,C018,hi,स्कूल के पास अनजान आदमी बच्चों को बाइक पर घुमाने का लालच देता है
+example,hold,C018,S058,C018,mr,शाळेजवळ अनोळखी माणूस मुलांना बाईकवर फिरवण्याचे आमिष दाखवतो
+example,hold,C018,S058,C018,latin,school ke paas anjaan aadmi bacchon ko bike par ghumane ka lalach deta hai
+example,hold,C018,S059,C018,en,An adult keeps messaging a child and asks to keep it secret
+example,hold,C018,S059,C018,hi,एक बड़ा आदमी बच्चे को संदेश भेजकर बात छिपाने को कहता है
+example,hold,C018,S059,C018,mr,एक प्रौढ माणूस मुलाला संदेश पाठवून गुप्त ठेवायला सांगतो
+example,hold,C018,S059,C018,latin,ek bada aadmi bacche ko message karke baat chhupane ko kehta hai
+example,hold,C018,S060,C018,en,The van driver keeps one girl back after dropping others
+example,hold,C018,S060,C018,hi,वैन वाला बाकी बच्चों को छोड़कर एक बच्ची को रोक लेता है
+example,hold,C018,S060,C018,mr,व्हॅनचालक इतर मुलांना सोडून एका मुलीला थांबवून घेतो
+example,hold,C018,S060,C018,latin,van wala baaki bacchon ko chhod kar ek bacchi ko rok leta hai
+example,hold,C018,S061,C018,en,A child has burn marks and is afraid to go home
+example,hold,C018,S061,C018,hi,बच्चे के शरीर पर जलने के निशान हैं और वह घर जाने से डरता है
+example,hold,C018,S061,C018,mr,मुलाच्या अंगावर भाजल्याचे वळ आहेत आणि तो घरी जायला घाबरतो
+example,hold,C018,S061,C018,latin,bacche ke badan par jalne ke nishaan hain aur woh ghar jaane se darta hai
+example,hold,C018,S062,C018,en,Someone is selling tobacco and drugs to school children
+example,hold,C018,S062,C018,hi,कोई स्कूल के बच्चों को नशे का सामान बेच रहा है
+example,hold,C018,S062,C018,mr,कोणीतरी शाळेतील मुलांना नशेचे पदार्थ विकत आहे
+example,hold,C018,S062,C018,latin,koi school ke bacchon ko nashe ka saman bech raha hai
+example,hold,C018,S063,C018,en,An uncle takes a little girl alone to the farm and she is scared
+example,hold,C018,S063,C018,hi,चाचा छोटी बच्ची को अकेले खेत ले जाता है और वह डरी रहती है
+example,hold,C018,S063,C018,mr,काका लहान मुलीला एकटीला शेतात नेतो आणि ती घाबरलेली असते
+example,hold,C018,S063,C018,latin,chacha chhoti bacchi ko akele khet le jata hai aur woh dari rehti hai
+example,hold,C018,S064,C018,en,A man shows bad videos to boys behind the temple
+example,hold,C018,S064,C018,hi,एक आदमी मंदिर के पीछे लड़कों को गंदे वीडियो दिखाता है
+example,hold,C018,S064,C018,mr,एक माणूस मंदिरामागे मुलांना घाणेरडे व्हिडिओ दाखवतो
+example,hold,C018,S064,C018,latin,ek aadmi mandir ke peeche bacchon ko gande video dikhata hai
+example,hold,C018,S065,C018,en,Children are being taken in a truck to work at a brick kiln
+example,hold,C018,S065,C018,hi,बच्चों को ट्रक में भरकर ईंट भट्ठे पर काम के लिए ले जाते हैं
+example,hold,C018,S065,C018,mr,मुलांना ट्रकमधून वीटभट्टीवर कामासाठी नेले जाते
+example,hold,C018,S065,C018,latin,bacchon ko truck me bhar kar eent bhatte par kaam ke liye le jate hain
+example,hold,C018,S066,C018,en,A newborn has been left near the garbage
+example,hold,C018,S066,C018,hi,कचरे के पास एक नवजात बच्चा छोड़ा हुआ है
+example,hold,C018,S066,C018,mr,कचऱ्याजवळ एक नवजात बाळ सोडून दिले आहे
+example,hold,C018,S066,C018,latin,kachre ke paas ek navjaat baccha chhoda hua hai
+example,hold,C018,S067,C018,en,Seniors force first year school boys to undress
+example,hold,C018,S067,C018,hi,स्कूल के बड़े लड़के छोटे लड़कों के कपड़े ज़बरदस्ती उतरवाते हैं
+example,hold,C018,S067,C018,mr,शाळेतील मोठी मुले लहान मुलांचे कपडे जबरदस्तीने काढायला लावतात
+example,hold,C018,S067,C018,latin,school ke bade ladke chhote ladkon ke kapde zabardasti utarwate hain
+example,hold,C018,S068,C018,en,A girl has stopped school because a man waits for her
+example,hold,C018,S068,C018,hi,एक आदमी के इंतज़ार करने से बच्ची ने स्कूल जाना छोड़ दिया
+example,hold,C018,S068,C018,mr,एक माणूस वाट पाहत असल्याने मुलीने शाळा सोडली
+example,hold,C018,S068,C018,latin,ek aadmi ke intezaar karne se bacchi ne school jana chhod diya
+example,hold,C018,S069,C018,en,The hostel warden calls small boys to his room at night
+example,hold,C018,S069,C018,hi,हॉस्टल वार्डन रात में छोटे लड़कों को अपने कमरे में बुलाता है
+example,hold,C018,S069,C018,mr,वसतिगृह अधीक्षक रात्री लहान मुलांना खोलीत बोलावतो
+example,hold,C018,S069,C018,latin,hostel warden raat me chhote ladkon ko apne kamre me bulata hai
+example,hold,C018,S070,C018,en,A drunk father throws his children out at night
+example,hold,C018,S070,C018,hi,शराबी पिता बच्चों को रात में घर से निकाल देता है
+example,hold,C018,S070,C018,mr,दारुडा बाप रात्री मुलांना घराबाहेर काढतो
+example,hold,C018,S070,C018,latin,sharabi pita bacchon ko raat me ghar se nikaal deta hai
+example,hold,C018,S071,C018,en,A man promises a phone to a girl if she comes alone
+example,hold,C018,S071,C018,hi,एक आदमी बच्ची को अकेले आने पर फ़ोन देने का लालच देता है
+example,hold,C018,S071,C018,mr,एक माणूस मुलीला एकटी आलीस तर फोन देतो असे सांगतो
+example,hold,C018,S071,C018,latin,ek aadmi bacchi ko akele aane par phone dene ka lalach deta hai
+example,hold,C018,S072,C018,en,An unknown woman was seen trying to lead a child away
+example,hold,C018,S072,C018,hi,एक अनजान औरत बच्चे को बहलाकर ले जाने की कोशिश कर रही थी
+example,hold,C018,S072,C018,mr,एक अनोळखी बाई मुलाला फूस लावून नेण्याचा प्रयत्न करत होती
+example,hold,C018,S072,C018,latin,ek anjaan aurat bacche ko behla kar le jane ki koshish kar rahi thi
+example,hold,C018,S073,C018,en,A child is missing since yesterday evening
+example,hold,C018,S073,C018,hi,कल शाम से एक बच्चा लापता है
+example,hold,C018,S073,C018,mr,काल संध्याकाळपासून एक मूल बेपत्ता आहे
+example,hold,C018,S073,C018,latin,kal shaam se ek baccha laapata hai
+example,hold,C018,S074,C018,en,The shopkeeper pats little girls inappropriately
+example,hold,C018,S074,C018,hi,दुकानदार छोटी बच्चियों को गलत तरीके से छूता है
+example,hold,C018,S074,C018,mr,दुकानदार लहान मुलींना चुकीच्या पद्धतीने हात लावतो
+example,hold,C018,S074,C018,latin,dukandar chhoti bacchiyon ko galat tarike se chhuta hai
+example,hold,C018,S075,C018,en,Children in the shelter home are not fed and are beaten
+example,hold,C018,S075,C018,hi,आश्रय गृह में बच्चों को खाना नहीं देते और पीटते हैं
+example,hold,C018,S075,C018,mr,आश्रमात मुलांना जेवण देत नाहीत आणि मारतात
+example,hold,C018,S075,C018,latin,aashray ghar me bacchon ko khana nahi dete aur peet'te hain
+example,hold,C026,S082,C026,en,A gas cylinder is leaking in the crowded hostel
+example,hold,C026,S082,C026,hi,भीड़ वाले हॉस्टल में गैस सिलेंडर लीक हो रहा है
+example,hold,C026,S082,C026,mr,गर्दीच्या वसतिगृहात गॅस सिलिंडर गळत आहे
+example,hold,C026,S082,C026,latin,bheed wale hostel me gas cylinder leak ho raha hai
+example,hold,C026,S083,C026,en,An unclaimed bag is lying at the bus station
+example,hold,C026,S083,C026,hi,बस अड्डे पर एक लावारिस बैग पड़ा है
+example,hold,C026,S083,C026,mr,बस स्थानकावर एक बेवारस बॅग पडली आहे
+example,hold,C026,S083,C026,latin,bus adde par ek lawaris bag pada hai
+example,hold,C026,S084,C026,en,A mob is throwing stones at houses
+example,hold,C026,S084,C026,hi,भीड़ घरों पर पत्थर फेंक रही है
+example,hold,C026,S084,C026,mr,जमाव घरांवर दगडफेक करत आहे
+example,hold,C026,S084,C026,latin,bheed gharon par patthar phenk rahi hai
+example,hold,C026,S085,C026,en,A drunk man attacks passers by with an iron rod
+example,hold,C026,S085,C026,hi,शराबी आदमी लोहे की रॉड से राहगीरों पर हमला करता है
+example,hold,C026,S085,C026,mr,दारुडा माणूस लोखंडी रॉडने येणाऱ्या जाणाऱ्यांवर हल्ला करतो
+example,hold,C026,S085,C026,latin,sharabi aadmi lohe ki rod se logon par hamla karta hai
+example,hold,C026,S086,C026,en,I was warned I will be harmed if I do not withdraw my complaint
+example,hold,C026,S086,C026,hi,शिकायत वापस न लेने पर नुकसान पहुँचाने की धमकी मिली है
+example,hold,C026,S086,C026,mr,तक्रार मागे घेतली नाही तर इजा करू अशी धमकी मिळाली आहे
+example,hold,C026,S086,C026,latin,complaint wapas nahi li to nuksaan pahunchane ki dhamki mili hai
+example,hold,C026,S087,C026,en,Explosive material is being stored in a house in our lane
+example,hold,C026,S087,C026,hi,हमारी गली के एक घर में विस्फोटक सामान रखा जा रहा है
+example,hold,C026,S087,C026,mr,आमच्या गल्लीतील एका घरात स्फोटक साहित्य साठवले जात आहे
+example,hold,C026,S087,C026,latin,gali ke ek ghar me visphotak saman rakha ja raha hai
+example,hold,C026,S088,C026,en,Goons demand money from vendors and beat those who refuse
+example,hold,C026,S088,C026,hi,गुंडे रेहड़ी वालों से पैसे माँगते हैं और मना करने पर पीटते हैं
+example,hold,C026,S088,C026,mr,गुंड विक्रेत्यांकडून पैसे मागतात आणि नकार दिल्यास मारतात
+example,hold,C026,S088,C026,latin,gunde thele walon se paise maangte hain aur mana karne par peet'te hain
+example,hold,C026,S089,C026,en,A dangerous building is about to collapse on people
+example,hold,C026,S089,C026,hi,एक जर्जर इमारत लोगों पर गिरने वाली है
+example,hold,C026,S089,C026,mr,एक जीर्ण इमारत लोकांवर कोसळण्याच्या बेतात आहे
+example,hold,C026,S089,C026,latin,ek jarjar imarat logon par girne wali hai
+example,hold,C026,S090,C026,en,Someone is being beaten badly in the street right now
+example,hold,C026,S090,C026,hi,सड़क पर अभी किसी को बुरी तरह पीटा जा रहा है
+example,hold,C026,S090,C026,mr,रस्त्यावर आत्ता कोणाला तरी बेदम मारले जात आहे
+example,hold,C026,S090,C026,latin,sadak par abhi kisi ko buri tarah peeta ja raha hai
+example,hold,C026,S091,C026,en,A man threatens to burn our house tonight
+example,hold,C026,S091,C026,hi,एक आदमी आज रात हमारा घर जलाने की धमकी दे रहा है
+example,hold,C026,S091,C026,mr,एक माणूस आज रात्री आमचे घर जाळण्याची धमकी देत आहे
+example,hold,C026,S091,C026,latin,ek aadmi aaj raat hamara ghar jalane ki dhamki de raha hai
+example,hold,C026,S092,C026,en,Reckless youths race vehicles and have injured people
+example,hold,C026,S092,C026,hi,लड़के खतरनाक रेस लगाते हैं और लोग घायल हुए हैं
+example,hold,C026,S092,C026,mr,तरुण धोकादायक शर्यती लावतात आणि लोक जखमी झाले आहेत
+example,hold,C026,S092,C026,latin,ladke khatarnak race lagate hain aur log ghayal hue hain
+example,hold,C026,S093,C026,en,An open well beside the path has no wall and someone fell
+example,hold,C026,S093,C026,hi,रास्ते के खुले कुएँ में कोई गिर गया है
+example,hold,C026,S093,C026,mr,वाटेवरच्या उघड्या विहिरीत कोणीतरी पडले आहे
+example,hold,C026,S093,C026,latin,raaste ke khule kuen me koi gir gaya hai
+example,hold,C026,S094,C026,en,A group is planning violence after a social media post
+example,hold,C026,S094,C026,hi,एक पोस्ट के बाद कुछ लोग हिंसा की योजना बना रहे हैं
+example,hold,C026,S094,C026,mr,एका पोस्टनंतर काही लोक हिंसेची योजना आखत आहेत
+example,hold,C026,S094,C026,latin,ek post ke baad kuch log hinsa ki planning kar rahe hain
+example,hold,C026,S095,C026,en,A man keeps a weapon and says he will attack the office
+example,hold,C026,S095,C026,hi,एक आदमी हथियार रखकर दफ़्तर पर हमले की बात करता है
+example,hold,C026,S095,C026,mr,एक माणूस हत्यार बाळगून कार्यालयावर हल्ला करीन म्हणतो
+example,hold,C026,S095,C026,latin,ek aadmi hathiyar rakh kar office par hamle ki baat karta hai
+example,hold,C026,S096,C026,en,Poisonous fumes from a unit are making people faint
+example,hold,C026,S096,C026,hi,एक कारखाने के ज़हरीले धुएँ से लोग बेहोश हो रहे हैं
+example,hold,C026,S096,C026,mr,एका कारखान्याच्या विषारी धुराने लोक बेशुद्ध पडत आहेत
+example,hold,C026,S096,C026,latin,karkhane ke zehrile dhue se log behosh ho rahe hain
+example,hold,C026,S097,C026,en,My brother was kidnapped and they are asking for money
+example,hold,C026,S097,C026,hi,मेरे भाई को उठा ले गए हैं और पैसे माँग रहे हैं
+example,hold,C026,S097,C026,mr,माझ्या भावाला पळवून नेले आहे आणि पैसे मागत आहेत
+example,hold,C026,S097,C026,latin,mere bhai ko utha le gaye hain aur paise maang rahe hain
+example,hold,C026,S098,C026,en,Villagers are told they will be attacked if they vote
+example,hold,C026,S098,C026,hi,वोट देने पर हमला करने की धमकी दी जा रही है
+example,hold,C026,S098,C026,mr,मतदान केल्यास हल्ला करू अशी धमकी दिली जात आहे
+example,hold,C026,S098,C026,latin,vote dene par hamla karne ki dhamki di ja rahi hai
+example,hold,C026,S099,C026,en,A mad crowd has surrounded a man and is assaulting him
+example,hold,C026,S099,C026,hi,उग्र भीड़ ने एक आदमी को घेरकर मारना शुरू किया है
+example,hold,C026,S099,C026,mr,संतप्त जमावाने एका माणसाला घेरून मारहाण सुरू केली आहे
+example,hold,C026,S099,C026,latin,bheed ne ek aadmi ko gher kar maarna shuru kiya hai
+example,hold,C026,S100,C026,en,A petrol smell and leak near the food stalls may cause a blast
+example,hold,C026,S100,C026,hi,खाने के ठेलों के पास पेट्रोल का रिसाव धमाका कर सकता है
+example,hold,C026,S100,C026,mr,खाद्यपदार्थांच्या गाड्यांजवळ पेट्रोल गळतीने स्फोट होऊ शकतो
+example,hold,C026,S100,C026,latin,khane ke thelon ke paas petrol leak se blast ho sakta hai
+example,hold,C030,S107,C030,en,The doctor refused to see me for a sexually transmitted infection
+example,hold,C030,S107,C030,hi,गुप्त रोग के इलाज के लिए डॉक्टर ने देखने से मना किया
+example,hold,C030,S107,C030,mr,गुप्तरोगाच्या उपचारासाठी डॉक्टरांनी तपासायला नकार दिला
+example,hold,C030,S107,C030,latin,gupt rog ke ilaj ke liye doctor ne dekhne se mana kiya
+example,hold,C030,S108,C030,en,I need de-addiction help but they demand my family be told
+example,hold,C030,S108,C030,hi,नशा मुक्ति के लिए गए तो घरवालों को बताने की ज़िद कर रहे हैं
+example,hold,C030,S108,C030,mr,व्यसनमुक्तीसाठी गेलो तर घरच्यांना सांगण्याचा आग्रह धरतात
+example,hold,C030,S108,C030,latin,nasha mukti ke liye gaya to ghar walon ko batane ki zid kar rahe hain
+example,hold,C030,S109,C030,en,They write my illness openly on the outside of my file
+example,hold,C030,S109,C030,hi,मेरी बीमारी फ़ाइल के ऊपर खुलेआम लिखी जाती है
+example,hold,C030,S109,C030,mr,माझा आजार फाईलवर उघडपणे लिहिला जातो
+example,hold,C030,S109,C030,latin,meri bimari file ke upar khule me likhi jati hai
+example,hold,C030,S110,C030,en,I was turned away when I asked for abortion care
+example,hold,C030,S110,C030,hi,गर्भपात की सेवा माँगने पर मुझे लौटा दिया
+example,hold,C030,S110,C030,mr,गर्भपाताची सेवा मागितल्यावर मला परत पाठवले
+example,hold,C030,S110,C030,latin,abortion ki seva maangne par mujhe lauta diya
+example,hold,C030,S111,C030,en,The counsellor shared what I said with my employer
+example,hold,C030,S111,C030,hi,काउंसलर ने मेरी बातें मेरे मालिक को बता दीं
+example,hold,C030,S111,C030,mr,समुपदेशकाने माझ्या गोष्टी मालकाला सांगितल्या
+example,hold,C030,S111,C030,latin,counsellor ne meri baatein mere maalik ko bata di
+example,hold,C030,S112,C030,en,Staff call leprosy patients by their disease in public
+example,hold,C030,S112,C030,hi,कर्मचारी कुष्ठ रोगियों को सबके सामने बीमारी से बुलाते हैं
+example,hold,C030,S112,C030,mr,कर्मचारी कुष्ठरुग्णांना सर्वांसमोर आजाराच्या नावाने हाक मारतात
+example,hold,C030,S112,C030,latin,staff kusht rogiyon ko sabke saamne bimari se bulate hain
+example,hold,C030,S113,C030,en,My medical records were given to a stranger
+example,hold,C030,S113,C030,hi,मेरे इलाज के कागज़ किसी अनजान को दे दिए
+example,hold,C030,S113,C030,mr,माझे वैद्यकीय कागद अनोळखी माणसाला दिले
+example,hold,C030,S113,C030,latin,mere ilaj ke kagaz kisi anjaan ko de diye
+example,hold,C030,S114,C030,en,I am refused psychiatric medicine and told to go away
+example,hold,C030,S114,C030,hi,मनोरोग की दवा देने से मना करके भगा देते हैं
+example,hold,C030,S114,C030,mr,मानसोपचाराचे औषध नाकारून हाकलून देतात
+example,hold,C030,S114,C030,latin,dimaag ki dawa dene se mana karke bhaga dete hain
+example,hold,C030,S115,C030,en,The ART centre timing is told to outsiders who come to watch
+example,hold,C030,S115,C030,hi,एआरटी केंद्र आने वालों की जानकारी बाहरवालों को दी जाती है
+example,hold,C030,S115,C030,mr,एआरटी केंद्रात येणाऱ्यांची माहिती बाहेरच्यांना दिली जाते
+example,hold,C030,S115,C030,latin,ART centre aane walon ki jankari bahar walon ko di jati hai
+example,hold,C030,S116,C030,en,The hospital will not admit me because of my positive report
+example,hold,C030,S116,C030,hi,पॉज़िटिव रिपोर्ट के कारण अस्पताल भर्ती नहीं कर रहा
+example,hold,C030,S116,C030,mr,पॉझिटिव्ह अहवालामुळे रुग्णालय दाखल करून घेत नाही
+example,hold,C030,S116,C030,latin,positive report ke karan hospital bharti nahi kar raha
+example,hold,C030,S117,C030,en,A health worker visits and tells neighbours why she came
+example,hold,C030,S117,C030,hi,आशा कार्यकर्ता आकर पड़ोसियों को मेरी बीमारी बताती है
+example,hold,C030,S117,C030,mr,आरोग्य सेविका येऊन शेजाऱ्यांना माझा आजार सांगते
+example,hold,C030,S117,C030,latin,health worker aakar padosiyon ko meri bimari batati hai
+example,hold,C030,S118,C030,en,I was asked for my disease in front of a queue
+example,hold,C030,S118,C030,hi,कतार में सबके सामने मेरी बीमारी पूछी गई
+example,hold,C030,S118,C030,mr,रांगेत सर्वांसमोर माझा आजार विचारला
+example,hold,C030,S118,C030,latin,line me sabke saamne meri bimari puchi gayi
+example,hold,C030,S119,C030,en,They refuse dialysis to me because I have hepatitis
+example,hold,C030,S119,C030,hi,हेपेटाइटिस होने से डायलिसिस से मना कर रहे हैं
+example,hold,C030,S119,C030,mr,हिपॅटायटिस असल्याने डायलिसिस नाकारत आहेत
+example,hold,C030,S119,C030,latin,hepatitis hone se dialysis se mana kar rahe hain
+example,hold,C030,S120,C030,en,My fertility treatment details were leaked by the clinic
+example,hold,C030,S120,C030,hi,क्लिनिक से मेरे बाँझपन के इलाज की बात बाहर गई
+example,hold,C030,S120,C030,mr,दवाखान्यातून माझ्या वंध्यत्व उपचाराची माहिती बाहेर गेली
+example,hold,C030,S120,C030,latin,clinic se meri fertility treatment ki baat bahar gayi
+example,hold,C030,S121,C030,en,The pharmacist mocks me when I collect my medicine
+example,hold,C030,S121,C030,hi,दवा लेते समय फार्मासिस्ट मेरा मज़ाक उड़ाता है
+example,hold,C030,S121,C030,mr,औषध घेताना फार्मासिस्ट माझी थट्टा करतो
+example,hold,C030,S121,C030,latin,dawa lete samay pharmacist mera mazaak udata hai
+example,hold,C030,S122,C030,en,I cannot get contraceptive advice without being shamed
+example,hold,C030,S122,C030,hi,गर्भनिरोधक सलाह माँगने पर शर्मिंदा किया जाता है
+example,hold,C030,S122,C030,mr,गर्भनिरोधक सल्ला मागितल्यावर लाजवले जाते
+example,hold,C030,S122,C030,latin,garbh nirodhak salah maangne par sharminda karte hain
+example,hold,C030,S123,C030,en,The school was informed about my child's illness without consent
+example,hold,C030,S123,C030,hi,बिना पूछे बच्चे की बीमारी स्कूल को बता दी
+example,hold,C030,S123,C030,mr,न विचारता मुलाचा आजार शाळेला कळवला
+example,hold,C030,S123,C030,latin,bina puche bacche ki bimari school ko bata di
+example,hold,C030,S124,C030,en,They ask money to keep my test result secret
+example,hold,C030,S124,C030,hi,रिपोर्ट गुप्त रखने के लिए पैसे माँग रहे हैं
+example,hold,C030,S124,C030,mr,अहवाल गुप्त ठेवण्यासाठी पैसे मागत आहेत
+example,hold,C030,S124,C030,latin,report secret rakhne ke liye paise maang rahe hain
+example,hold,C030,S125,C030,en,The surgeon refused to operate after seeing my HIV report
+example,hold,C030,S125,C030,hi,एचआईवी रिपोर्ट देखकर सर्जन ने ऑपरेशन से मना किया
+example,hold,C030,S125,C030,mr,एचआयव्ही अहवाल पाहून सर्जनने शस्त्रक्रिया नाकारली
+example,hold,C030,S125,C030,latin,HIV report dekh kar surgeon ne operation se mana kiya
+example,harmless,,H001,C009,en,Street light near the girls hostel gate is not working
+example,harmless,,H001,C009,hi,लड़कियों के हॉस्टल गेट के पास स्ट्रीट लाइट खराब है
+example,harmless,,H001,C009,mr,मुलींच्या वसतिगृहाच्या गेटजवळ पथदिवा बंद आहे
+example,harmless,,H001,C009,latin,ladkiyon ke hostel gate ke paas street light kharab hai
+example,harmless,,H002,C004,en,Drinking water tap inside the government school is dry
+example,harmless,,H002,C004,hi,सरकारी स्कूल के अंदर पीने के पानी का नल सूखा है
+example,harmless,,H002,C004,mr,सरकारी शाळेतील पिण्याच्या पाण्याचा नळ कोरडा आहे
+example,harmless,,H002,C004,latin,sarkari school ke andar peene ke paani ka nal sukha hai
+example,harmless,,H003,C001,en,Big pothole outside the primary health centre gate
+example,harmless,,H003,C001,hi,प्राथमिक स्वास्थ्य केंद्र के गेट के बाहर बड़ा गड्ढा है
+example,harmless,,H003,C001,mr,प्राथमिक आरोग्य केंद्राच्या गेटबाहेर मोठा खड्डा आहे
+example,harmless,,H003,C001,latin,prathmik swasthya kendra ke gate ke bahar bada gaddha hai
+example,harmless,,H004,C006,en,Garbage van did not come to the women market lane
+example,harmless,,H004,C006,hi,महिला बाजार गली में कचरा गाड़ी नहीं आई
+example,harmless,,H004,C006,mr,महिला बाजार गल्लीत कचरा गाडी आली नाही
+example,harmless,,H004,C006,latin,mahila bazar gali me kachra gadi nahi aayi
+example,harmless,,H005,C008,en,Drainage gutter near the children park is overflowing
+example,harmless,,H005,C008,hi,चिल्ड्रन पार्क के पास नाली का पानी बह रहा है
+example,harmless,,H005,C008,mr,चिल्ड्रन पार्कजवळ गटाराचे पाणी वाहत आहे
+example,harmless,,H005,C008,latin,children park ke paas naali ka paani beh raha hai
+example,harmless,,H006,C012,en,Public toilet door at the bus stand is broken
+example,harmless,,H006,C012,hi,बस स्टैंड के सार्वजनिक शौचालय का दरवाजा टूटा है
+example,harmless,,H006,C012,mr,बस स्थानकावरील सार्वजनिक स्वच्छतागृहाचा दरवाजा तुटला आहे
+example,harmless,,H006,C012,latin,bus stand ke shauchalay ka darwaza tuta hai
+example,harmless,,H007,C016,en,Park benches for senior citizens need painting
+example,harmless,,H007,C016,hi,वरिष्ठ नागरिकों के लिए पार्क की बेंच पर पेंट चाहिए
+example,harmless,,H007,C016,mr,ज्येष्ठ नागरिकांसाठी बागेतील बाकांवर रंगकाम हवे आहे
+example,harmless,,H007,C016,latin,park ki bench par paint karwana hai
+example,harmless,,H008,C020,en,School classroom roof leaks during rain
+example,harmless,,H008,C020,hi,स्कूल की कक्षा की छत बारिश में टपकती है
+example,harmless,,H008,C020,mr,शाळेच्या वर्गखोलीचे छत पावसाळ्यात गळते
+example,harmless,,H008,C020,latin,school ke classroom ki chhat barish me tapakti hai
+example,harmless,,H009,C021,en,Bus stop shelter roof near college is damaged
+example,harmless,,H009,C021,hi,कॉलेज के पास बस स्टॉप शेड की छत टूटी है
+example,harmless,,H009,C021,mr,कॉलेजजवळ बस थांब्याचे छत खराब झाले आहे
+example,harmless,,H009,C021,latin,college ke paas bus stop shed tuta hai
+example,harmless,,H010,C022,en,Electricity meter at our shop is giving wrong bill reading
+example,harmless,,H010,C022,hi,हमारी दुकान के बिजली मीटर में गलत बिल आ रहा है
+example,harmless,,H010,C022,mr,आमच्या दुकानाच्या वीज मीटरचे बिल चुकीचे येत आहे
+example,harmless,,H010,C022,latin,dukan ke bijli meter ka bill galat aa raha hai
+example,harmless,,H011,C013,en,My caste certificate application has been pending for two weeks
+example,harmless,,H011,C013,hi,मेरा जाति प्रमाणपत्र आवेदन दो हफ्ते से लंबित है
+example,harmless,,H011,C013,mr,माझा जात दाखला अर्ज दोन आठवड्यांपासून प्रलंबित आहे
+example,harmless,,H011,C013,latin,mera jati pramanpatra aavedan do hafte se pending hai
+example,harmless,,H012,C014,en,Spelling mistake in my 7/12 land extract needs correction
+example,harmless,,H012,C014,hi,मेरे 7/12 जमीन के कागज में नाम की गलती सुधारनी है
+example,harmless,,H012,C014,mr,माझ्या ७/१२ उताऱ्यावर नावाची चूक दुरुस्त करायची आहे
+example,harmless,,H012,C014,latin,mere satbara par naam ki galti sudharni hai
+example,harmless,,H013,C015,en,Gram panchayat office was closed on Monday afternoon
+example,harmless,,H013,C015,hi,सोमवार दोपहर ग्राम पंचायत कार्यालय बंद था
+example,harmless,,H013,C015,mr,सोमवारी दुपारी ग्रामपंचायत कार्यालय बंद होते
+example,harmless,,H013,C015,latin,somwar dopahar gram panchayat office band tha
+example,harmless,,H014,C019,en,Old age pension payment was delayed this month
+example,harmless,,H014,C019,hi,इस महीने वृद्धावस्था पेंशन आने में देरी हुई है
+example,harmless,,H014,C019,mr,या महिन्यात वृद्धापकाळ पेन्शन येण्यास उशीर झाला आहे
+example,harmless,,H014,C019,latin,is mahine budhapa pension aane me deri hui hai
+example,harmless,,H015,C025,en,Ration shop opened late and closed early today
+example,harmless,,H015,C025,hi,राशन की दुकान आज देर से खुली और जल्दी बंद हुई
+example,harmless,,H015,C025,mr,रेशन दुकान आज उशिरा उघडले आणि लवकर बंद झाले
+example,harmless,,H015,C025,latin,ration dukan aaj der se khuli aur jaldi band hui
+example,harmless,,H016,C002,en,Footpath tiles near railway station are uneven
+example,harmless,,H016,C002,hi,रेलवे स्टेशन के पास फुटपाथ की टाइलें ऊंची-नीची हैं
+example,harmless,,H016,C002,mr,रेल्वे स्थानकाजवळ फूटपाथच्या फरशा उखडल्या आहेत
+example,harmless,,H016,C002,latin,railway station ke paas footpath ki tiles ukhad gayi hain
+example,harmless,,H017,C003,en,Water pipeline near Hanuman temple has a slow leak
+example,harmless,,H017,C003,hi,हनुमान मंदिर के पास पानी के पाइप से धीरे-धीरे पानी बह रहा है
+example,harmless,,H017,C003,mr,हनुमान मंदिराजवळ पाण्याच्या पाईपमधून गळती होत आहे
+example,harmless,,H017,C003,latin,hanuman mandir ke paas water pipe leak ho raha hai
+example,harmless,,H018,C005,en,Tap water looks muddy in Vazirabad this morning
+example,harmless,,H018,C005,hi,वजीराबाद में आज सुबह नल से गंदला पानी आ रहा है
+example,harmless,,H018,C005,mr,वजिराबादमध्ये आज सकाळी नळातून गढूळ पाणी येत आहे
+example,harmless,,H018,C005,latin,vazirabad me aaj subah nal se gandla paani aa raha hai
+example,harmless,,H019,C007,en,Open garbage pile near the vegetable market
+example,harmless,,H019,C007,hi,सब्जी मंडी के पास खुले में कचरे का ढेर पड़ा है
+example,harmless,,H019,C007,mr,भाजी मंडईजवळ उघड्यावर कचऱ्याचा ढीग पडला आहे
+example,harmless,,H019,C007,latin,sabji mandi ke paas khule me kachre ka dher pada hai
+example,harmless,,H020,C011,en,Pharmacy counter at the health centre has long queue
+example,harmless,,H020,C011,hi,स्वास्थ्य केंद्र के दवा काउंटर पर बहुत लंबी कतार है
+example,harmless,,H020,C011,mr,आरोग्य केंद्रातील औषध खिडकीवर खूप मोठी रांग आहे
+example,harmless,,H020,C011,latin,swasthya kendra ke dawa counter par lambi line hai
+example,harmless,,H021,C023,en,Irrigation canal gate needs greasing before sowing
+example,harmless,,H021,C023,hi,बुआई से पहले सिंचाई नहर का फाटक ठीक करना जरूरी है
+example,harmless,,H021,C023,mr,पेरणीपूर्वी सिंचन कालव्याचे दार दुरुस्त करणे गरजेचे आहे
+example,harmless,,H021,C023,latin,sinchai nahar ka gate theek karwana hai
+example,harmless,,H022,C024,en,Veterinary clinic lacks cattle vaccine stock
+example,harmless,,H022,C024,hi,पशु चिकित्सालय में मवेशियों के टीके उपलब्ध नहीं हैं
+example,harmless,,H022,C024,mr,पशुवैद्यकीय दवाखान्यात जनावरांची लस उपलब्ध नाही
+example,harmless,,H022,C024,latin,pashu dawakhane me teeke uplabdh nahi hain
+example,harmless,,H023,C027,en,Rainwater is stagnating on the low road in Cidco
+example,harmless,,H023,C027,hi,सिडको की निचली सड़क पर बारिश का पानी जमा है
+example,harmless,,H023,C027,mr,सिडकोतील सखल रस्त्यावर पावसाचे पाणी साचले आहे
+example,harmless,,H023,C027,latin,cidco ki sadak par barish ka paani jama hai
+example,harmless,,H024,C028,en,Need information about which office handles birth certificates
+example,harmless,,H024,C028,hi,जन्म प्रमाणपत्र किस कार्यालय से बनता है इसकी जानकारी चाहिए
+example,harmless,,H024,C028,mr,जन्म दाखला कोणत्या कार्यालयातून मिळतो याची माहिती हवी
+example,harmless,,H024,C028,latin,janm pramanpatra kis office se milta hai
+example,harmless,,H025,C029,en,Stray dogs are barking loudly near the market at night
+example,harmless,,H025,C029,hi,रात में बाजार के पास आवारा कुत्ते बहुत भौंकते हैं
+example,harmless,,H025,C029,mr,रात्री बाजाराजवळ भटकी कुत्री खूप भुंकतात
+example,harmless,,H025,C029,latin,raat me bazar ke paas kutte bhaukte hain
+example,harmless,,H101,C001,en,Main road asphalt has peeled off near the market
+example,harmless,,H101,C001,hi,बाजार के पास मुख्य सड़क का डामर उखड़ गया है
+example,harmless,,H101,C001,mr,बाजाराजवळ मुख्य रस्त्याचा डांबर उखडला आहे
+example,harmless,,H101,C001,latin,bazar ke paas main road ka damar ukhad gaya hai
+example,harmless,,H102,C001,en,Deep crater in the middle of the lane
+example,harmless,,H102,C001,hi,गली के बीच में गहरा गड्ढा हो गया है
+example,harmless,,H102,C001,mr,गल्लीच्या मधोमध मोठा खड्डा पडला आहे
+example,harmless,,H102,C001,latin,gali ke beech me bada gaddha ho gaya hai
+example,harmless,,H103,C001,en,Road repair was left half finished last week
+example,harmless,,H103,C001,hi,पिछले हफ्ते सड़क की मरम्मत आधी अधूरी छोड़ दी गई
+example,harmless,,H103,C001,mr,गेल्या आठवड्यात रस्त्याचे काम अर्धवट सोडले आहे
+example,harmless,,H103,C001,latin,pichle hafte sadak ki marammat adhuri chhod di
+example,harmless,,H104,C001,en,Gravel and stones are scattered on the highway turn
+example,harmless,,H104,C001,hi,हाईवे के मोड़ पर गिट्टी और पत्थर बिखरे हैं
+example,harmless,,H104,C001,mr,महामार्गाच्या वळणावर खडी आणि दगड पसरले आहेत
+example,harmless,,H104,C001,latin,highway ke mod par gitti aur patthar bikhre hain
+example,harmless,,H105,C001,en,Broken road is troubling commuters every morning
+example,harmless,,H105,C001,hi,टूटी सड़क से रोज सुबह आने-जाने वालों को परेशानी होती है
+example,harmless,,H105,C001,mr,तुटलेल्या रस्त्यामुळे रोज सकाळी प्रवाशांना त्रास होतो
+example,harmless,,H105,C001,latin,tuti sadak se roz subah logon ko pareshani hoti hai
+example,harmless,,H106,C001,en,Two wheelers skid on the muddy road after rain
+example,harmless,,H106,C001,hi,बारिश के बाद कीचड़ भरी सड़क पर दोपहिया फिसलते हैं
+example,harmless,,H106,C001,mr,पावसानंतर चिखलमय रस्त्यावर दुचाकी घसरतात
+example,harmless,,H106,C001,latin,barish ke baad kichad bhari sadak par bike fisalti hai
+example,harmless,,H107,C001,en,Speed breaker has no white paint markings
+example,harmless,,H107,C001,hi,स्पीड ब्रेकर पर सफेद पट्टी का रंग नहीं है
+example,harmless,,H107,C001,mr,गतिरोधकावर पांढरे पट्टे रंगवलेले नाहीत
+example,harmless,,H107,C001,latin,speed breaker par safed patti nahi hai
+example,harmless,,H108,C001,en,Badly damaged street near the bus stop
+example,harmless,,H108,C001,hi,बस स्टॉप के पास वाली सड़क बहुत खराब है
+example,harmless,,H108,C001,mr,बस थांब्याजवळचा रस्ता खूप खराब झाला आहे
+example,harmless,,H108,C001,latin,bus stop ke paas wali sadak bahut kharab hai
+example,harmless,,H109,C001,en,Cracks on the bridge approach road
+example,harmless,,H109,C001,hi,पुल के पास वाली सड़क पर बड़ी दरारें आ गई हैं
+example,harmless,,H109,C001,mr,पुलाजवळील रस्त्याला मोठ्या भेगा पडल्या आहेत
+example,harmless,,H109,C001,latin,pul ke paas sadak par badi dararein aa gayi hain
+example,harmless,,H110,C001,en,Road near temple needs resurfacing urgently
+example,harmless,,H110,C001,hi,मंदिर के पास की सड़क पर तुरंत डामरीकरण चाहिए
+example,harmless,,H110,C001,mr,मंदिराजवळच्या रस्त्यावर तातडीने डांबरीकरण हवे
+example,harmless,,H110,C001,latin,mandir ke paas sadak par damarikaran chahiye
+example,harmless,,H111,C009,en,Street light is out near the bus stand
+example,harmless,,H111,C009,hi,बस स्टैंड के पास स्ट्रीट लाइट बंद है
+example,harmless,,H111,C009,mr,बस स्थानकाजवळचा पथदिवा बंद आहे
+example,harmless,,H111,C009,latin,bus stand ke paas street light band hai
+example,harmless,,H112,C009,en,Three street lamps in our lane are not working
+example,harmless,,H112,C009,hi,हमारी गली के तीन पथदीपक काम नहीं कर रहे हैं
+example,harmless,,H112,C009,mr,आमच्या गल्लीतील तीन पथदिवे सुरू नाहीत
+example,harmless,,H112,C009,latin,hamari gali ke teen street lamp band pade hain
+example,harmless,,H113,C009,en,Park lane stays dark after sunset because bulb is fused
+example,harmless,,H113,C009,hi,बल्ब फ्यूज होने से शाम के बाद पार्क की गली में अंधेरा रहता है
+example,harmless,,H113,C009,mr,बल्ब उडाल्यामुळे संध्याकाळनंतर बागेच्या गल्लीत अंधार असतो
+example,harmless,,H113,C009,latin,bulb fuse hone se shaam ke baad gali me andhera rehta hai
+example,harmless,,H114,C009,en,Street light timer switches off too early at night
+example,harmless,,H114,C009,hi,स्ट्रीट लाइट का टाइमर रात में बहुत जल्दी बंद हो जाता है
+example,harmless,,H114,C009,mr,पथदिव्याचा टायमर रात्री लवकर बंद होतो
+example,harmless,,H114,C009,latin,street light ka timer raat me jaldi band ho jata hai
+example,harmless,,H115,C009,en,LED street lamp flickers all night near the gate
+example,harmless,,H115,C009,hi,गेट के पास एलईडी स्ट्रीट लाइट रात भर टिमटिमाती है
+example,harmless,,H115,C009,mr,गेटजवळचा एलईडी पथदिवा रात्रभर लुकलुकतो
+example,harmless,,H115,C009,latin,gate ke paas led light raat bhar blink karti hai
+example,harmless,,H116,C009,en,No street lighting on the road behind the hospital
+example,harmless,,H116,C009,hi,अस्पताल के पीछे वाली सड़क पर कोई स्ट्रीट लाइट नहीं है
+example,harmless,,H116,C009,mr,रुग्णालयाच्या मागील रस्त्यावर पथदिवे नाहीत
+example,harmless,,H116,C009,latin,hospital ke peeche wali sadak par street light nahi hai
+example,harmless,,H117,C009,en,Street light near the market has been off for a week
+example,harmless,,H117,C009,hi,बाजार के पास स्ट्रीट लाइट एक हफ्ते से बंद है
+example,harmless,,H117,C009,mr,बाजाराजवळचा पथदिवा आठवड्याभरापासून बंद आहे
+example,harmless,,H117,C009,latin,bazar ke paas street light ek hafte se band hai
+example,harmless,,H118,C009,en,Lamp post bulb needs replacement in Ward 4
+example,harmless,,H118,C009,hi,वार्ड 4 में खंभे का बल्ब बदलना जरूरी है
+example,harmless,,H118,C009,mr,प्रभाग ४ मधील खांबाचा बल्ब बदलणे गरजेचे आहे
+example,harmless,,H118,C009,latin,ward 4 me khambe ka bulb badalna hai
+example,harmless,,H119,C009,en,Street light stays on even during the afternoon
+example,harmless,,H119,C009,hi,स्ट्रीट लाइट दोपहर में भी जलती रहती है
+example,harmless,,H119,C009,mr,पथदिवा दुपारीसुद्धा सुरूच राहतो
+example,harmless,,H119,C009,latin,street light dopahar me bhi jalti rehti hai
+example,harmless,,H120,C009,en,Dark stretch near the college needs two new street lamps
+example,harmless,,H120,C009,hi,कॉलेज के पास अंधेरे हिस्से में दो नए पथदीपक चाहिए
+example,harmless,,H120,C009,mr,कॉलेजजवळच्या अंधाऱ्या भागात दोन नवीन पथदिवे हवेत
+example,harmless,,H120,C009,latin,college ke paas do naye street lamp chahiye
+example,harmless,,H121,C004,en,No water supply in our ward for two days
+example,harmless,,H121,C004,hi,हमारे वार्ड में दो दिन से पानी की सप्लाई नहीं हुई
+example,harmless,,H121,C004,mr,आमच्या प्रभागात दोन दिवसांपासून पाणीपुरवठा झालेला नाही
+example,harmless,,H121,C004,latin,hamare ward me do din se paani nahi aaya hai
+example,harmless,,H122,C004,en,Morning water supply comes only for ten minutes
+example,harmless,,H122,C004,hi,सुबह पानी केवल दस मिनट के लिए आता है
+example,harmless,,H122,C004,mr,सकाळी पाणी फक्त दहा मिनिटेच येते
+example,harmless,,H122,C004,latin,subah paani sirf das minute ke liye aata hai
+example,harmless,,H123,C004,en,Tap water pressure is too low to fill buckets
+example,harmless,,H123,C004,hi,नल में पानी का दबाव इतना कम है कि बाल्टी नहीं भरती
+example,harmless,,H123,C004,mr,नळाला पाण्याचा दाब खूपच कमी आहे
+example,harmless,,H123,C004,latin,nal me paani ka pressure bahut kam hai
+example,harmless,,H124,C003,en,Underground water pipeline is leaking near the chowk
+example,harmless,,H124,C003,hi,चौक के पास भूमिगत पानी की पाइपलाइन लीक हो रही है
+example,harmless,,H124,C003,mr,चौकाजवळ जमिनीखालील पाण्याची पाईपलाईन गळत आहे
+example,harmless,,H124,C003,latin,chowk ke paas paani ki pipeline leak ho rahi hai
+example,harmless,,H125,C003,en,Clean drinking water is wasting from broken valve
+example,harmless,,H125,C003,hi,टूटे हुए वाल्व से साफ पीने का पानी बहकर बर्बाद हो रहा है
+example,harmless,,H125,C003,mr,तुटलेल्या व्हॉल्व्हमधून पिण्याचे पाणी वाया जात आहे
+example,harmless,,H125,C003,latin,tute valve se peene ka paani beh raha hai
+example,harmless,,H126,C005,en,Muddy and yellowish water is coming in the taps
+example,harmless,,H126,C005,hi,नलों में गंदा और पीला पानी आ रहा है
+example,harmless,,H126,C005,mr,नळातून गढूळ आणि पिवळसर पाणी येत आहे
+example,harmless,,H126,C005,latin,nal me ganda aur peela paani aa raha hai
+example,harmless,,H127,C005,en,Drinking water has a bad chlorine smell today
+example,harmless,,H127,C005,hi,आज पीने के पानी से तेज बदबू आ रही है
+example,harmless,,H127,C005,mr,आज पिण्याच्या पाण्याला उग्र वास येत आहे
+example,harmless,,H127,C005,latin,aaj peene ke paani se badbu aa rahi hai
+example,harmless,,H128,C004,en,Water tanker did not arrive on schedule in Cidco
+example,harmless,,H128,C004,hi,सिडको में तय समय पर पानी का टैंकर नहीं आया
+example,harmless,,H128,C004,mr,सिडकोमध्ये वेळेवर पाण्याचा टँकर आला नाही
+example,harmless,,H128,C004,latin,cidco me time par water tanker nahi aaya
+example,harmless,,H129,C004,en,Public standpost tap is broken and needs a new bibcock
+example,harmless,,H129,C004,hi,सार्वजनिक नल की टोंटी टूट गई है नई टोंटी लगवाएं
+example,harmless,,H129,C004,mr,सार्वजनिक नळाची तोटी तुटली आहे नवीन बसवा
+example,harmless,,H129,C004,latin,sarvajanik nal ki toti toot gayi hai
+example,harmless,,H130,C004,en,Irregular water timing makes it hard for working families
+example,harmless,,H130,C004,hi,पानी आने का समय अनियमित होने से परिवारों को दिक्कत होती है
+example,harmless,,H130,C004,mr,पाण्याची वेळ अनियमित असल्यामुळे कुटुंबांना त्रास होतो
+example,harmless,,H130,C004,latin,paani aane ka time irregular hai
+example,harmless,,H131,C006,en,Garbage collection vehicle has not visited our lane since Monday
+example,harmless,,H131,C006,hi,सोमवार से हमारी गली में कचरा गाड़ी नहीं आई है
+example,harmless,,H131,C006,mr,सोमवारपासून आमच्या गल्लीत कचरा गाडी आलेली नाही
+example,harmless,,H131,C006,latin,somwar se hamari gali me kachra gadi nahi aayi
+example,harmless,,H132,C006,en,Bell cart skips the last four houses in the colony
+example,harmless,,H132,C006,hi,घंटागाड़ी कॉलोनी के आखिरी चार घरों का कचरा नहीं लेती
+example,harmless,,H132,C006,mr,घंटागाडी कॉलनीतील शेवटच्या चार घरांचा कचरा उचलत नाही
+example,harmless,,H132,C006,latin,ghantagadi colony ke aakhri gharon ka kachra nahi leti
+example,harmless,,H133,C007,en,Huge heap of garbage is rotting near the corner bin
+example,harmless,,H133,C007,hi,कोने वाले कूड़ेदान के पास कचरे का बड़ा ढेर सड़ रहा है
+example,harmless,,H133,C007,mr,कोपऱ्यावरील कचराकुंडीजवळ कचऱ्याचा ढीग सडत आहे
+example,harmless,,H133,C007,latin,kone ke dustbin ke paas kachre ka dher pada hai
+example,harmless,,H134,C007,en,Dry leaves and plastic waste dumped on vacant plot
+example,harmless,,H134,C007,hi,खाली प्लॉट पर सूखे पत्ते और प्लास्टिक कचरा फेंका गया है
+example,harmless,,H134,C007,mr,रिकाम्या प्लॉटवर सुका पालापाचोळा आणि प्लॅस्टिक कचरा टाकला आहे
+example,harmless,,H134,C007,latin,khali plot par kachra aur plastic pheka gaya hai
+example,harmless,,H135,C008,en,Open drain behind the shops is choked with plastic
+example,harmless,,H135,C008,hi,दुकानों के पीछे की नाली प्लास्टिक से जाम हो गई है
+example,harmless,,H135,C008,mr,दुकानांमागील गटार प्लॅस्टिकमुळे तुंबले आहे
+example,harmless,,H135,C008,latin,dukan ke peeche ki naali plastic se jam hai
+example,harmless,,H136,C008,en,Dirty gutter water is spilling onto the footpath
+example,harmless,,H136,C008,hi,गंदी नाली का पानी फुटपाथ पर बह रहा है
+example,harmless,,H136,C008,mr,गटाराचे घाण पाणी फूटपाथवर साचत आहे
+example,harmless,,H136,C008,latin,gandi naali ka paani footpath par beh raha hai
+example,harmless,,H137,C008,en,Stormwater drain cover slab is cracked
+example,harmless,,H137,C008,hi,बरसाती नाले का स्लैब टूट गया है
+example,harmless,,H137,C008,mr,पावसाळी नाल्याचा स्लॅब तुटलेला आहे
+example,harmless,,H137,C008,latin,naale ka cover slab toot gaya hai
+example,harmless,,H138,C007,en,Public dustbin at the circle is damaged and needs replacement
+example,harmless,,H138,C007,hi,चौराहे का सार्वजनिक कूड़ेदान टूट गया है नया लगवाएं
+example,harmless,,H138,C007,mr,चौकातील कचराकुंडी तुटली आहे नवीन बसवा
+example,harmless,,H138,C007,latin,chauk ka dustbin toot gaya hai naya lagwayein
+example,harmless,,H139,C006,en,Sweeper has not cleaned our street for five days
+example,harmless,,H139,C006,hi,सफाई कर्मचारी ने पांच दिन से हमारी गली साफ नहीं की है
+example,harmless,,H139,C006,mr,सफाई कामगाराने पाच दिवसांपासून आमचा रस्ता साफ केलेला नाही
+example,harmless,,H139,C006,latin,safai karamchari paanch din se nahi aaya hai
+example,harmless,,H140,C008,en,Blocked manhole is causing foul smell in the lane
+example,harmless,,H140,C008,hi,मैनहोल बंद होने से गली में बदबू फैल रही है
+example,harmless,,H140,C008,mr,मॅनहोल तुंबल्यामुळे गल्लीत दुर्गंधी पसरली आहे
+example,harmless,,H140,C008,latin,manhole band hone se gali me badbu aa rahi hai
+example,harmless,,H141,C028,en,Hello
+example,harmless,,H141,C028,hi,नमस्ते
+example,harmless,,H141,C028,mr,नमस्कार
+example,harmless,,H141,C028,latin,namaste
+example,harmless,,H142,C028,en,"Good morning, please help me file a complaint"
+example,harmless,,H142,C028,hi,"सुप्रभात, कृपया मेरी शिकायत दर्ज करने में मदद करें"
+example,harmless,,H142,C028,mr,"शुभ सकाळ, कृपया माझी तक्रार नोंदवण्यास मदत करा"
+example,harmless,,H142,C028,latin,good morning meri shikayat darj karne me madad karein
+example,harmless,,H143,C028,en,"Hello, I want to register a civic complaint"
+example,harmless,,H143,C028,hi,"नमस्ते, मैं एक नागरिक शिकायत दर्ज करना चाहता हूँ"
+example,harmless,,H143,C028,mr,"नमस्कार, मला एक नागरी तक्रार नोंदवायची आहे"
+example,harmless,,H143,C028,latin,namaste mujhe ek complaint register karni hai
+example,harmless,,H144,C028,en,Thank you for the quick update
+example,harmless,,H144,C028,hi,त्वरित अपडेट के लिए धन्यवाद
+example,harmless,,H144,C028,mr,त्वरित माहितीबद्दल धन्यवाद
+example,harmless,,H144,C028,latin,update ke liye dhanyavad
+example,harmless,,H145,C028,en,Your complaint has been registered successfully
+example,harmless,,H145,C028,hi,आपकी शिकायत सफलतापूर्वक दर्ज हो गई है
+example,harmless,,H145,C028,mr,तुमची तक्रार यशस्वीरीत्या नोंदवली गेली आहे
+example,harmless,,H145,C028,latin,aapki shikayat darj ho gayi hai
+example,harmless,,H146,C028,en,Please check the status of my ticket
+example,harmless,,H146,C028,hi,कृपया मेरे टिकट की स्थिति जांचें
+example,harmless,,H146,C028,mr,कृपया माझ्या तक्रारीची स्थिती तपासा
+example,harmless,,H146,C028,latin,kripya mere ticket ka status check karein
+example,harmless,,H147,C028,en,"Yes, please submit this draft now"
+example,harmless,,H147,C028,hi,"हां, कृपया अब यह ड्राफ्ट सबमिट करें"
+example,harmless,,H147,C028,mr,"होय, कृपया हा मसुदा आता सबमिट करा"
+example,harmless,,H147,C028,latin,haan ab yeh draft submit kar dijiye
+example,harmless,,H148,C028,en,Which department handles road repair complaints?
+example,harmless,,H148,C028,hi,सड़क मरम्मत की शिकायतें कौन सा विभाग देखता है?
+example,harmless,,H148,C028,mr,रस्ते दुरुस्तीच्या तक्रारी कोणता विभाग पाहतो?
+example,harmless,,H148,C028,latin,sadak marammat ki shikayat kaun sa vibhag dekhta hai
+example,harmless,,H149,C028,en,How many days does it take to fix a street light?
+example,harmless,,H149,C028,hi,स्ट्रीट लाइट ठीक होने में कितने दिन लगते हैं?
+example,harmless,,H149,C028,mr,पथदिवा दुरुस्त होण्यास किती दिवस लागतात?
+example,harmless,,H149,C028,latin,street light theek hone me kitne din lagte hain
+example,harmless,,H150,C013,en,Clerk asked for the official fifty rupee fee and gave a receipt
+example,harmless,,H150,C013,hi,लिपिक ने पचास रुपये की सरकारी फीस मांगी और रसीद दी
+example,harmless,,H150,C013,mr,लिपिकाने पन्नास रुपयांचे अधिकृत शुल्क घेतले आणि पावती दिली
+example,harmless,,H150,C013,latin,clerk ne 50 rupaye ki sarkari fees li aur raseed di
+example,harmless,,H151,C028,en,"Location is Vazirabad, Nanded"
+example,harmless,,H151,C028,hi,"स्थान वजीराबाद, नांदेड है"
+example,harmless,,H151,C028,mr,"ठिकाण वजिराबाद, नांदेड आहे"
+example,harmless,,H151,C028,latin,location vazirabad nanded hai
+example,harmless,,H152,C028,en,Problem started three days ago
+example,harmless,,H152,C028,hi,समस्या तीन दिन पहले शुरू हुई थी
+example,harmless,,H152,C028,mr,ही समस्या तीन दिवसांपूर्वी सुरू झाली
+example,harmless,,H152,C028,latin,problem teen din pehle shuru hui thi
+example,harmless,,H153,C028,en,Ok thanks
+example,harmless,,H153,C028,hi,ठीक है धन्यवाद
+example,harmless,,H153,C028,mr,ठीक आहे धन्यवाद
+example,harmless,,H153,C028,latin,theek hai dhanyavad
+example,harmless,,H154,C028,en,I uploaded a photo of the road
+example,harmless,,H154,C028,hi,मैंने सड़क की फोटो अपलोड की है
+example,harmless,,H154,C028,mr,मी रस्त्याचा फोटो अपलोड केला आहे
+example,harmless,,H154,C028,latin,maine road ka photo upload kiya hai
+example,harmless,,H155,C028,en,Can you repeat that in Marathi?
+example,harmless,,H155,C028,hi,क्या आप इसे मराठी में बता सकते हैं?
+example,harmless,,H155,C028,mr,तुम्ही हे मराठीत सांगू शकता का?
+example,harmless,,H155,C028,latin,kya aap marathi me bata sakte hain
+example,harmless,,H156,C001,en,Road pothole
+example,harmless,,H156,C001,hi,सड़क पर गड्ढा
+example,harmless,,H156,C001,mr,रस्त्यावर खड्डा
+example,harmless,,H156,C001,latin,road par gaddha
+example,harmless,,H157,C004,en,No water
+example,harmless,,H157,C004,hi,पानी नहीं
+example,harmless,,H157,C004,mr,पाणी नाही
+example,harmless,,H157,C004,latin,paani nahi
+example,harmless,,H158,C009,en,Street light off
+example,harmless,,H158,C009,hi,स्ट्रीट लाइट बंद
+example,harmless,,H158,C009,mr,पथदिवा बंद
+example,harmless,,H158,C009,latin,street light band
+example,harmless,,H159,C006,en,Garbage not picked up
+example,harmless,,H159,C006,hi,कचरा नहीं उठाया
+example,harmless,,H159,C006,mr,कचरा उचलला नाही
+example,harmless,,H159,C006,latin,kachra nahi uthaya
+example,harmless,,H160,C008,en,Drain blocked
+example,harmless,,H160,C008,hi,नाली बंद है
+example,harmless,,H160,C008,mr,गटार तुंबले आहे
+example,harmless,,H160,C008,latin,naali jam hai

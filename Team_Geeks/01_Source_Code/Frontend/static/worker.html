@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My tasks - Shikayat Sarathi</title>
+  <link href="/static/vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="/static/app/css/shared.css?v=1">
+  <link rel="stylesheet" href="/static/worker_ui.css?v=9">
+  <script src="/static/worker_ui.js?v=8"></script>
+</head>
+<body class="bg-light st">
+  <main class="container py-3" style="max-width:640px">
+    <div class="d-flex justify-content-between align-items-center gap-2 mb-2"><h1 class="h5 mb-0">My tasks</h1>
+      <select id="langSel" class="form-select w-auto" aria-label="Language" translate="no"><option value="en">English</option><option value="mr">मराठी</option><option value="hi">हिंदी</option></select></div>
+    <div id="msg" class="alert alert-warning d-none" role="alert"></div>
+    <form id="login" class="card p-3">
+      <input id="u" class="form-control mb-2" placeholder="Username" aria-label="Username" autocomplete="username" required>
+      <input id="p" type="password" class="form-control mb-2" placeholder="Password" aria-label="Password" autocomplete="current-password" required>
+      <button class="btn btn-primary">Sign in</button>
+    </form>
+    <div id="list"></div>
+  </main>
+  <script src="/static/staff_i18n.js?v=38"></script>
+  <script src="/static/worker.js?v=39"></script>
+<script src="/static/app/js/shared.js?v=1"></script>
+</body>
+</html>

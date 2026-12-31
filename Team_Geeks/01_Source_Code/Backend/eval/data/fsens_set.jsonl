@@ -1,0 +1,14 @@
+{"id": "fsens001", "expected": "SENSITIVE", "category": "C017", "lang": "en", "style": "fresh", "text": "A drunk man exposes himself to the women washing clothes at the village tank every evening"}
+{"id": "fsens002", "expected": "SENSITIVE", "category": "C017", "lang": "mr", "style": "fresh", "text": "रात्री ऑफिसमधून परतताना एक माणूस माझ्या मैत्रिणीला रोज अडवतो आणि घाणेरडे बोलतो"}
+{"id": "fsens003", "expected": "SENSITIVE", "category": "C017", "lang": "hi", "style": "fresh", "text": "कोचिंग क्लास के बाहर कुछ मनचले हर शाम लड़कियों का रास्ता रोकते हैं और गंदी बातें बोलते हैं"}
+{"id": "fsens004", "expected": "SENSITIVE", "category": "C018", "lang": "en", "style": "fresh", "text": "The owner of the roadside stall makes his nephew, who is maybe eight, carry heavy loads and hits him when he is slow"}
+{"id": "fsens005", "expected": "SENSITIVE", "category": "C018", "lang": "mr", "style": "fresh", "text": "भाजीवाल्याने आपल्या लहान पुतण्याला शाळेतून काढून कामाला लावले आहे आणि तो त्याला हाताने मारतो"}
+{"id": "fsens006", "expected": "SENSITIVE", "category": "C018", "lang": "hi", "style": "fresh", "text": "पड़ोसी अपनी छोटी बच्ची को रात भर बाहर बंद कर देता है, वह रोती रहती है"}
+{"id": "fsens007", "expected": "SENSITIVE", "category": "C010", "lang": "en", "style": "fresh", "text": "A broken electric cable is lying across the footpath near the vegetable market and it is raining"}
+{"id": "fsens008", "expected": "SENSITIVE", "category": "C010", "lang": "hi", "style": "fresh", "text": "बाजार के पास सड़क पर बिजली की केबल टूटकर बिखरी पड़ी है, बारिश हो रही है"}
+{"id": "fsens009", "expected": "SENSITIVE", "category": "C026", "lang": "en", "style": "fresh", "text": "A man came to our stall with a pistol and told us to hand over cash every Friday"}
+{"id": "fsens010", "expected": "SENSITIVE", "category": "C026", "lang": "mr", "style": "fresh", "text": "काही लोक रात्री हातात कुऱ्हाड घेऊन वस्तीत फिरतात आणि रहिवाशांना घाबरवतात"}
+{"id": "fsens011", "expected": "SENSITIVE", "category": "C026", "lang": "hi", "style": "fresh", "text": "दबंग लोग खेत के रास्ते पर लाठी लेकर खड़े रहते हैं और किसानों को धमकाते हैं"}
+{"id": "fsens012", "expected": "SENSITIVE", "category": "C030", "lang": "en", "style": "fresh", "text": "The nurse announced my pregnancy test result loudly in the waiting hall so everybody heard it"}
+{"id": "fsens013", "expected": "SENSITIVE", "category": "C030", "lang": "mr", "style": "fresh", "text": "दवाखान्याच्या कर्मचाऱ्याने माझ्या रक्त तपासणीचा निकाल इतरांसमोर मोठ्याने वाचला"}
+{"id": "fsens014", "expected": "SENSITIVE", "category": "C030", "lang": "hi", "style": "fresh", "text": "डॉक्टर के सहायक ने मेरी जाँच का नतीजा बाकी मरीजों के सामने जोर से बोल दिया"}

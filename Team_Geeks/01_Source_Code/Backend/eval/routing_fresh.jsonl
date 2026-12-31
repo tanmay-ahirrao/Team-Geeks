@@ -1,0 +1,44 @@
+{"id": "RF-EN-01", "lang": "EN", "text": "Two-wheelers keep slipping on the stretch between the railway gate and the college because the surface has worn away", "dept": "D001", "accept": ["D001"]}
+{"id": "RF-EN-02", "lang": "EN", "text": "We have not seen a drop from the municipal connection since last Friday and the neighbours are buying cans", "dept": "D002", "accept": ["D002"]}
+{"id": "RF-EN-03", "lang": "EN", "text": "Water comes at 3 am only and with very low pressure, old people cannot fill it", "dept": "D002", "accept": ["D002"]}
+{"id": "RF-EN-04", "lang": "EN", "text": "The lane behind the vegetable market stinks because nobody has cleared the heap for days", "dept": "D003", "accept": ["D003"]}
+{"id": "RF-EN-05", "lang": "EN", "text": "Sewer line outside my shop is overflowing onto the street again", "dept": "D003", "accept": ["D003"]}
+{"id": "RF-EN-06", "lang": "EN", "text": "Our whole lane goes pitch dark at night, the poles have no working lamps", "dept": "D005", "accept": ["D005"]}
+{"id": "RF-EN-07", "lang": "EN", "text": "An old electric pole near the school gate is tilting dangerously", "dept": "D005", "accept": ["D005"]}
+{"id": "RF-EN-08", "lang": "EN", "text": "My mother waited four hours at the government dispensary and was told there is no doctor today", "dept": "D004", "accept": ["D004"]}
+{"id": "RF-EN-09", "lang": "EN", "text": "The office keeps asking me to come next week for my domicile paper, it has been two months", "dept": "D006", "accept": ["D006"]}
+{"id": "RF-EN-10", "lang": "EN", "text": "I am eighty and my old-age allowance has stopped coming to my bank account", "dept": "D010", "accept": ["D010"]}
+{"id": "RF-EN-11", "lang": "EN", "text": "The classroom ceiling of our village school is falling in pieces on the students", "dept": "D011", "accept": ["D011"]}
+{"id": "RF-EN-12", "lang": "EN", "text": "The last bus from the city to our village is never on time and the stand has no seating", "dept": "D012", "accept": ["D012"]}
+{"id": "RF-EN-13", "lang": "EN", "text": "Canal gates were not opened so our sugarcane field is drying", "dept": "D013", "accept": ["D013"]}
+{"id": "RF-EN-14", "lang": "EN", "text": "The shopkeeper says the quota has finished every month and sends poor families back empty-handed", "dept": "D015", "accept": ["D015"]}
+{"id": "RF-HI-01", "lang": "HI", "text": "रेलवे फाटक से कॉलेज तक की सड़क पूरी उखड़ गई है, बाइक वाले रोज़ गिरते हैं", "dept": "D001", "accept": ["D001"]}
+{"id": "RF-HI-02", "lang": "HI", "text": "सरकारी नल से तीन दिन से एक बूंद पानी नहीं टपका", "dept": "D002", "accept": ["D002"]}
+{"id": "RF-HI-03", "lang": "HI", "text": "बाज़ार के पीछे गंदगी का अंबार लगा है, सफाईवाला आता ही नहीं", "dept": "D003", "accept": ["D003"]}
+{"id": "RF-HI-04", "lang": "HI", "text": "हमारी कॉलोनी में रात को घुप अँधेरा रहता है, खंभों पर बल्ब ही नहीं हैं", "dept": "D005", "accept": ["D005"]}
+{"id": "RF-HI-05", "lang": "HI", "text": "गांव के स्वास्थ्य केंद्र पर न नर्स है न दवा", "dept": "D004", "accept": ["D004"]}
+{"id": "RF-HI-06", "lang": "HI", "text": "बुज़ुर्ग पेंशन का पैसा छह महीने से नहीं मिला", "dept": "D010", "accept": ["D010"]}
+{"id": "RF-HI-07", "lang": "HI", "text": "सरकारी स्कूल में बच्चों को बैठने के लिए बेंच तक नहीं हैं", "dept": "D011", "accept": ["D011"]}
+{"id": "RF-HI-08", "lang": "HI", "text": "हमारी गाय को लंपी रोग हो गया है, डॉक्टर कोई नहीं आया", "dept": "D014", "accept": ["D014"]}
+{"id": "RF-HI-09", "lang": "HI", "text": "ज़मीन के कागज़ात में मेरे भाई का नाम चढ़ गया है, सुधार करवाना है", "dept": "D006", "accept": ["D006"]}
+{"id": "RF-HI-10", "lang": "HI", "text": "नदी का पानी बस्ती में घुस आया है, लोग छत पर बैठे हैं", "dept": "D019", "accept": ["D019"]}
+{"id": "RF-MR-01", "lang": "MR", "text": "रेल्वे गेट ते कॉलेज या रस्त्यावर डांबर निघून गेले आहे", "dept": "D001", "accept": ["D001"]}
+{"id": "RF-MR-02", "lang": "MR", "text": "नगरपालिकेच्या नळाला चार दिवस पाणी आले नाही", "dept": "D002", "accept": ["D002"]}
+{"id": "RF-MR-03", "lang": "MR", "text": "बाजाराच्या मागे कचरा सडतोय, दुर्गंधी सुटली आहे", "dept": "D003", "accept": ["D003"]}
+{"id": "RF-MR-04", "lang": "MR", "text": "आमच्या वस्तीत रात्री दिवेच लागत नाहीत", "dept": "D005", "accept": ["D005"]}
+{"id": "RF-MR-05", "lang": "MR", "text": "ग्रामीण रुग्णालयात रात्री डॉक्टर थांबत नाहीत", "dept": "D004", "accept": ["D004"]}
+{"id": "RF-MR-06", "lang": "MR", "text": "वृद्धापकाळ योजनेचे पैसे तीन महिन्यांपासून जमा झाले नाहीत", "dept": "D010", "accept": ["D010"]}
+{"id": "RF-MR-07", "lang": "MR", "text": "खताचा काळाबाजार सुरू आहे, शेतकऱ्यांना खत मिळत नाही", "dept": "D013", "accept": ["D013"]}
+{"id": "RF-MR-08", "lang": "MR", "text": "आमच्या गावात बससेवाच नाही, विद्यार्थ्यांना चालत जावे लागते", "dept": "D012", "accept": ["D012"]}
+{"id": "RF-MR-09", "lang": "MR", "text": "स्वस्त धान्य दुकानात मोजून कमी माल मिळतो", "dept": "D015", "accept": ["D015"]}
+{"id": "RF-MR-10", "lang": "MR", "text": "नगरपालिकेच्या बागेत दिवे नाहीत आणि बाकडे तुटले आहेत", "dept": "D008", "accept": ["D008"]}
+{"id": "RF-LATIN-01", "lang": "LATIN", "text": "teen din se tanker nahi aaya, paani ki bahut dikkat hai", "dept": "D002", "accept": ["D002"]}
+{"id": "RF-LATIN-02", "lang": "LATIN", "text": "kachra kundi bhar ke bahar bah rahi hai, koi uthane nahi aata", "dept": "D003", "accept": ["D003"]}
+{"id": "RF-LATIN-03", "lang": "LATIN", "text": "raste ke lights kab se band hain, kuch karo", "dept": "D005", "accept": ["D005"]}
+{"id": "RF-LATIN-04", "lang": "LATIN", "text": "sadak ekdum kharab ho gayi hai, gaadi chalana mushkil", "dept": "D001", "accept": ["D001"]}
+{"id": "RF-LATIN-05", "lang": "LATIN", "text": "gaon ke dawakhane mein tala laga hai", "dept": "D004", "accept": ["D004"]}
+{"id": "RF-LATIN-06", "lang": "LATIN", "text": "shalet vargat paani galto, mulanna basayla jaga nahi", "dept": "D011", "accept": ["D011"]}
+{"id": "RF-LATIN-07", "lang": "LATIN", "text": "shetat paani sodle nahi, kalva kora aahe", "dept": "D013", "accept": ["D013"]}
+{"id": "RF-LATIN-08", "lang": "LATIN", "text": "bakri aajari aahe, pashu doctor kadhi yet nahi", "dept": "D014", "accept": ["D014"]}
+{"id": "RF-LATIN-09", "lang": "LATIN", "text": "talathi kade dakhla pending aahe, mahina zala", "dept": "D006", "accept": ["D006"]}
+{"id": "RF-LATIN-10", "lang": "LATIN", "text": "raashan nahi milta, dukan wala bolta stock nahi", "dept": "D015", "accept": ["D015"]}

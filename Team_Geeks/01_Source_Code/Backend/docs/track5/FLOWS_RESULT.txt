@@ -1,0 +1,90 @@
+PASS QF: Send opens the review screen, nothing sent yet
+PASS review shows revT and the place
+PASS QF: success screen opens with a reference number
+PASS success screen has no stray "null" / "[object" text
+PASS QF: exactly 1 complaint exists
+PASS QF: dialogs behind are closed
+PASS Copy button gives a visible state
+PASS Track opens the right case in My complaints
+PASS QF: draft cleared after success
+PASS no JS/CSP errors (qf e2e)
+PASS chat: confirm opens the review screen
+PASS chat: success screen + 1 complaint
+PASS no JS/CSP errors (chat e2e)
+PASS 5 rapid taps on QF Send: review opened once
+PASS 5 rapid taps on Send: 1 submit request
+PASS 5 rapid taps: exactly 1 complaint
+PASS lost response: saved-on-this-phone screen, not an error dead end
+PASS lost response: queued once with its key
+PASS lost response: the server already has exactly 1 complaint
+PASS user types the same text again BEFORE the queue is sent: still 1 complaint (same key, no duplicate)
+PASS flush afterwards: still exactly 1 complaint
+PASS flush: queue empty afterwards
+PASS HTTP 422: plain-words message, no raw server text
+PASS HTTP 422: review stays open with the text kept, nothing saved
+PASS HTTP 422: retry succeeds, exactly 1 complaint
+PASS HTTP 429: plain-words message, no raw server text
+PASS HTTP 429: review stays open with the text kept, nothing saved
+PASS 429: countdown shown and Send disabled
+PASS 429: Send enabled again after Retry-After
+PASS HTTP 429: retry succeeds, exactly 1 complaint
+PASS HTTP 413: plain-words message, no raw server text
+PASS HTTP 413: review stays open with the text kept, nothing saved
+PASS HTTP 413: retry succeeds, exactly 1 complaint
+PASS HTTP 500: plain-words message, no raw server text
+PASS HTTP 500: review stays open with the text kept, nothing saved
+PASS HTTP 500: retry succeeds, exactly 1 complaint
+PASS offline: saved-on-this-phone screen with a visible pending list
+PASS reconnect: sent once, queue empty
+PASS reconnect: person is told with a reference number
+PASS Delete removes the pending complaint from the phone
+PASS 401: session-ended flow starts (welcome screen), review closed
+PASS 401: nothing was filed
+PASS 401: draft text still stored on the phone
+PASS photo: review shows 1 thumbnail with alt text
+PASS photo: Remove takes it off the review
+PASS photo is optional: complaint can still be sent
+PASS chat photos: limited to 3
+PASS similar notice: card with Join and New buttons inside the review screen
+PASS similar notice: has a way back
+PASS similar notice: Join path files the report (success screen)
+PASS similar notice: "not the same" / new path files a separate complaint
+PASS draft: "We kept what you wrote" banner when the dialog is reopened
+PASS draft survives a page reload (text restored)
+PASS draft after reload: banner shown
+PASS draft: Start again empties the form and removes the banner
+PASS draft: consent is never pre-ticked
+PASS draft: Start again also removed the stored copy
+PASS draft: cleared after a successful send
+PASS review shows the markup as literal text
+PASS no script ran on the review screen
+PASS no script ran on the success screen
+PASS desktop: filing dialog is centred, about 640px
+PASS background is inert and body does not scroll
+PASS focus is trapped inside the dialog (24 Tab presses)
+PASS Esc closes the dialog
+PASS focus returns to the opener area (not stuck in the dialog)
+PASS browser Back closes the dialog and stays in the app
+PASS 360x360 (keyboard open): review dialog fits and scrolls inside, Send reachable
+PASS Send can be scrolled into view
+PASS no sideways scroll at 360 (review)
+PASS voice: permission denied is explained in the status line
+PASS voice: recording state shows a timer and a stop control
+PASS voice: transcript lands in an editable box, never sent unseen
+PASS voice: done state announced
+PASS no emoji in the filing dialogs
+PASS hi/light: review title is translated
+PASS hi/light: no sideways scroll on the review
+PASS hi/light: success screen
+PASS mr/light: review title is translated
+PASS mr/light: no sideways scroll on the review
+PASS mr/light: success screen
+PASS en/dark: review title is translated
+PASS en/dark: no sideways scroll on the review
+PASS en/dark: success screen
+PASS mr/dark: review title is translated
+PASS mr/dark: no sideways scroll on the review
+PASS mr/dark: success screen
+PASS desktop: the form is not drawn behind the review dialog
+
+88 passed, 0 failed

@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent demo viewer (offline)</title>
+<p style="font:15px system-ui;padding:12px">Offline viewer, not the staff portal.
+<label>Choose runs.json <input type="file" id="f" accept=".json"></label></p>
+<div id="m"></div>
+<script src="../../../app/static/staff_plugins/agent_activity.js"></script>
+<script>
+document.getElementById("f").addEventListener("change", function (e) {
+  var file = e.target.files[0];
+  if (!file) return;
+  window.AGENT_ACTIVITY_CONFIG = { runsUrl: "local", fetch: function () {
+    return file.text().then(function (t) { return { ok: true, json: function () { return Promise.resolve(JSON.parse(t)); } }; });
+  } };
+  window.AgentActivity.render(document.getElementById("m"));
+});
+</script>

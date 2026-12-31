@@ -1,0 +1,26 @@
+# category|English|Hindi|Marathi|Hinglish.  Author-written (not from real citizens) and in messy, everyday wording.
+C001|big crater on the road, bikes keep falling|सड़क पर बड़ा गड्ढा है, गाड़ियाँ गिर रही हैं|रस्त्यावर मोठा खड्डा पडला आहे, गाड्या घसरत आहेत|road pe bahut bada khadda hai yaar
+C003|watr pipe burst, clean water flowing on street since morning|पानी की पाइप फट गई है और पानी बह रहा है|पाण्याची पाईप फुटली आहे, पाणी वाया जातंय|pipeline leak ho rahi hai subah se
+C004|no water has come to our lane for four days|हमारे मोहल्ले में चार दिन से पानी नहीं आया|आमच्या गल्लीत चार दिवसांपासून पाणी आले नाही|gali me paani nahi aa raha 3 din se
+C005|tap water is brown and smells bad, kids falling sick|नल से गंदा बदबूदार पानी आ रहा है|नळाला घाण वास येणारे पाणी येते|nal ka paani ganda aur badbu wala hai
+C006|garbage truck has skipped our area all week|कचरा गाड़ी एक हफ्ते से नहीं आई|कचरा गाडी आठवडाभर आली नाही|kachra gadi week se nahi aayi
+C008|sewage smell, gutter is choked and overflowing|नाली जाम है और गंदा पानी सड़क पर आ रहा है|गटार तुंबले आहे आणि घाण पाणी वाहत आहे|naali jam hai, ganda paani bhar gaya
+C009|the lamp post outside my house stays dark at night|सड़क की बत्ती खराब है, रात में अंधेरा रहता है|रस्त्यावरील दिवा बंद आहे, रात्री अंधार असतो|street light band hai
+C010|live cable hanging low where children play|बिजली का तार टूटकर नीचे लटक रहा है|विजेची तार तुटून खाली लटकत आहे|bijli ka taar latak raha hai khatra hai
+C012|public toilet is filthy and unusable|सार्वजनिक शौचालय बहुत गंदा है|सार्वजनिक स्वच्छतागृह खूप घाण आहे|public toilet bahut ganda hai
+C013|applied for income certificate a month ago, nothing yet|आय प्रमाणपत्र एक महीने से नहीं मिला|उत्पन्नाचा दाखला महिना झाला मिळाला नाही|income certificate abhi tak nahi mila
+C019|my old age pension application is stuck for months|वृद्धा पेंशन का आवेदन महीनों से अटका है|वृद्धापकाळ पेन्शन अर्ज अनेक महिने प्रलंबित आहे|pension ka form atka hua hai
+C020|school classroom roof leaks on students|स्कूल की कक्षा की छत से पानी टपकता है|शाळेच्या वर्गाचे छत गळते|school ki chhat se paani tapakta hai
+C021|bus shelter is broken, no place to sit|बस स्टॉप की छत टूटी है, बैठने की जगह नहीं|बस थांब्याचे शेड तुटले आहे|bus stop ka shed toot gaya hai
+C023|canal is blocked, no water reaching our fields|नहर बंद है, खेतों तक पानी नहीं पहुँच रहा|कालवा बुजला आहे, शेतात पाणी येत नाही|canal ka paani khet tak nahi aa raha
+C024|no vet available, our buffalo is ill|पशु डॉक्टर नहीं मिल रहा, भैंस बीमार है|जनावरांचा डॉक्टर नाही, म्हैस आजारी आहे|bhains bimar hai, janwar ka doctor nahi
+C025|ration dealer gives less grain than entitled|राशन दुकानदार कम अनाज देता है|रेशन दुकानदार कमी धान्य देतो|ration wala kam anaj deta hai
+# off-topic: nothing should come back
+-|what is the score of the cricket match
+-|please help me with my python homework
+-|the weather is nice today
+-|I want to buy a new phone
+-|आज कौन सी फिल्म देखनी चाहिए
+-|मला एक चांगली कविता सांगा
+-|recommend a good restaurant for dinner
+-|how do I learn to play the guitar

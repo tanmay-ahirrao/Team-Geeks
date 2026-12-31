@@ -1,0 +1,62 @@
+/* App core: helpers ($, LS), language, tabs, timeline drawing, render(), hero scroll animation. */
+const IC=['<path d="M3 11l9-8 9 8v10H3z"/>','<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>','<path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/>','<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/>'];
+IC.push("<rect x=\"9\" y=\"9\" width=\"11\" height=\"11\" rx=\"2\"/><path d=\"M5 15V6a2 2 0 0 1 2-2h9\"/>","<circle cx=\"18\" cy=\"5\" r=\"3\"/><circle cx=\"6\" cy=\"12\" r=\"3\"/><circle cx=\"18\" cy=\"19\" r=\"3\"/><path d=\"M8.6 10.5l6.8-4M8.6 13.5l6.8 4\"/>","<path d=\"M20 11a8 8 0 1 0-2.3 5.7\"/><path d=\"M20 4v7h-7\"/>","<circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"M21 21l-4.3-4.3\"/>","<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M8 12.5l2.7 2.7L16 9.5\"/>","<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 7v5l3 2\"/>","<path d=\"M12 3l10 18H2z\"/><path d=\"M12 10v5M12 18h.01\"/>","<path d=\"M2 8.8a15 15 0 0 1 4-2.4M22 8.8a15 15 0 0 0-11-3.7M5 12.9a10 10 0 0 1 3-1.9M19 12.9a10 10 0 0 0-3.5-2.2M8.5 16.4a5 5 0 0 1 7 0M12 20h.01M3 3l18 18\"/>","<path d=\"M4 8h3l2-3h6l2 3h3v11H4z\"/><circle cx=\"12\" cy=\"13\" r=\"3.5\"/>","<path d=\"M15 6l-6 6 6 6\"/>","<path d=\"M6 6l12 12M18 6L6 18\"/>","<path d=\"M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z\"/>","<path d=\"M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z\"/>","<path d=\"M3 13l3-8h12l3 8v6H3z\"/><path d=\"M3 13h5l1 3h6l1-3h5\"/>","<path d=\"M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>","<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01\"/>","<path d=\"M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z\"/>","<path d=\"M4 9v6h4l5 4V5L8 9z\"/><path d=\"M16.5 8.5a5 5 0 0 1 0 7\"/>","<path d=\"M12 5v14M5 12h14\"/>","<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 16v-4M12 8h.01\"/>","<path d=\"M9 6l6 6-6 6\"/>");   /* Track 7: line icons 4-24 for My complaints (copy, share, refresh, search, check, clock, alert, offline, camera, back, close, shield, tool, inbox, eye, question, star, listen, plus, info, next) */
+const $=i=>document.getElementById(i);
+const LS={g(k){try{return localStorage.getItem(k)}catch(e){return null}},s(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+let lang=LS.g('ss_lang')||'mr',tab=0,open=-1,step=0,draft={tx:'',lc:''};
+// No invented data: until the server answers there is no reference number, no status and no date.
+let C={ref:'—',stage:-1,sens:false,disputed:null,list:0,res:0,pro:0};
+let MSG=[],CONF=false,restoring=false,drawn='',busy=false;
+// SY = state of the last load of the citizen's complaints, for the home list: idle | loading | ok | err.
+let SY='idle';
+const dig=s=>lang==='en'?String(s):String(s).replace(/\d/g,d=>'०१२३४५६७८९'[d]);
+const dt=i=>{let d;if(live){d=C.dates&&C.dates[i];if(!d)return ''}else d=new Date(2026,10,24+i,10+i,15);return new Date(d).toLocaleString(T[lang].loc,{day:'numeric',month:'short',hour:'numeric',minute:'2-digit'})};
+function nav(){const n=$('nav'),had=n.contains(document.activeElement);n.setAttribute('aria-label',T[lang].nav);n.querySelectorAll('button').forEach(b=>b.remove());T[lang].tabs.forEach((t,i)=>{const b=document.createElement('button');b.type='button';b.className=i===tab?'on':'';if(i===tab)b.setAttribute('aria-current','page');b.innerHTML=`<svg viewBox="0 0 24 24" aria-hidden="true">${IC[i]}</svg><span>${t}</span>`;b.onclick=()=>go(i);n.appendChild(b)});$('nb').style.transform=`translateX(${tab*100}%)`;if(had)n.querySelectorAll('button')[tab].focus()}
+function stages(){const t=T[lang];
+return t.stages.map((s,i)=>{const done=C.status==='CITIZEN_SATISFIED'||C.status==='CLOSED',k=done||i<C.stage?'d':i===C.stage?'c':'u';
+const hid=C.sens&&i>=1&&i<=4,name=hid?t.under:s,desc=hid?t.underD:t.sd[i],d=k!=='u'&&dt(i)?dig(dt(i)):'',sw=t.sw[k==='d'?0:k==='c'?1:2];
+return `<div class="st ${k} ${open===i?'o':''}" data-i="${i}" role="button" tabindex="0" aria-expanded="${open===i}" ${k==='c'?'aria-current="step"':''} aria-label="${name}. ${sw}${d?'. '+d:''}" style="--k:${i}"><i></i><h3>${name}</h3>${d?`<small>${d}</small>`:''}<p class="sd">${desc}</p><div class="more">${t.det}</div></div>`}).join('')}
+function mini(){let h='';for(let i=0;i<6;i++){h+=`<span class="${i<=C.stage?'d':''}"></span>`+(i<5?`<u class="${i<C.stage?'d':''}"></u>`:'')}return `<div class="mini">${h}</div>`}
+function render(){qzR();const t=T[lang];document.documentElement.lang=lang;typeof extras==='function'&&extras();typeof wlR==='function'&&wlR();
+$('h1').textContent=t.h;$('hp').textContent=t.s;
+$('bReg').textContent=t.reg;$('bReg2').textContent=t.reg;$('bTrk').textContent=t.trk;
+$('fileT').textContent=t.ft;$('fileP').textContent=t.fp;
+const name=C.stage<0?'—':(C.sens&&C.stage>=1&&C.stage<=4?t.under:t.stages[C.stage]);
+$('stCard').innerHTML=`<h2>${t.st}</h2><span class="chip">${name}</span><div class="ref">${esc(C.ref)}</div>${C.token?`<div class="ref" title="Token">${esc(C.token)}</div>`:''}${mini()}`;
+$('tlCard').innerHTML=`<h2>${t.st}</h2><div class="ref">${esc(C.ref)}</div>${C.token?`<div class="ref" title="Token">${esc(C.token)}</div>`:''}<div class="phs" id="phs"></div>${TTS&&C.stage>=0?`<button class="sm" id="lsn" style="margin:6px 0 10px">🔊 ${XT[lang].listen}</button>`:''}<div class="tl">${stages()}</div>`;
+if($('lsn'))$('lsn').onclick=()=>say(`${esc(C.ref.replace(/-/g,' '))}. ${name}`);phR();const tlE=$('tlCard').querySelector('.tl'),dk=C.ref+':'+C.stage;if(drawn!==dk&&C.stage>=0){drawn=dk;tlE.classList.add('dr')}
+$('tlCard').querySelectorAll('.st').forEach(e=>{const tg=()=>{const i=+e.dataset.i;open=open===i?-1:i;$('tlCard').querySelectorAll('.st').forEach(x=>{const o=+x.dataset.i===open;x.classList.toggle('o',o);x.setAttribute('aria-expanded',String(o))})};e.onclick=tg;e.onkeydown=ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();tg()}}});
+let dh='';
+if(C.stage===5&&!C.disputed&&(!live||C.status==='RESOLVED')){dh=C.why?`<div class="card cf"><h2>${t.resQ}</h2><textarea id="dr" rows="3" placeholder="${AT[lang].why}"></textarea><button class="btn b1" data-a="s" style="margin:0">${t.no}</button></div>`:`<div class="card"><h2>${t.resQ}</h2><div class="row"><button class="btn b1" data-a="y" style="margin:0">${t.yes}</button><button class="sm" data-a="n">${t.no}</button></div></div>`}
+else if(C.disputed||C.status==='CITIZEN_SATISFIED'||C.status==='CLOSED')dh=`<div class="card">${t.done}</div>`;
+if(live&&(C.status==='RESOLVED'||C.status==='CITIZEN_SATISFIED'||C.status==='CLOSED')){dh+=C.rating?`<div class="card" role="status">${CT[lang].thanks} <span aria-hidden="true">${'★'.repeat(C.rating.stars)}</span></div>`:`<div class="card" role="group" aria-label="${CT[lang].rate}"><h2>${CT[lang].rate}</h2><div class="stars">${[1,2,3,4,5].map(n=>`<button type="button" data-r="${n}" aria-label="${CT[lang].star(n)}">☆</button>`).join('')}</div></div>`}
+$('disp').innerHTML=dh;
+$('disp').querySelectorAll('[data-r]').forEach(b=>{const n=+b.dataset.r;b.onmouseenter=b.onfocus=()=>$('disp').querySelectorAll('[data-r]').forEach(x=>x.textContent=+x.dataset.r<=n?'★':'☆');b.onclick=async()=>{try{await api('/grievances/'+encodeURIComponent(C.ref)+'/rate',{method:'POST',json:{stars:n}});await sync();render()}catch(e){$('disp').insertAdjacentHTML('beforeend','<div class="card">'+AT[lang].net+'</div>')}}});
+$('disp').querySelectorAll('[data-a]').forEach(b=>b.onclick=async()=>{const a=b.dataset.a;if(a==='n'){C.why=true;render();return}
+if(live){try{if(a==='y')await api('/grievances/'+encodeURIComponent(C.ref)+'/confirm-resolution',{method:'POST'});else{const r=$('dr').value.trim();if(r.length<3)return;await api('/grievances/'+encodeURIComponent(C.ref)+'/dispute',{method:'POST',json:{dispute_reason:r}})}await sync()}catch(e){$('disp').insertAdjacentHTML('beforeend','<div class="card">'+AT[lang].net+'</div>');return}}
+else{C.disputed=a;C.why=false}
+render()});
+$('rep').innerHTML=t.rep.map((l,i)=>`<div><b>${dig((C.res!==undefined?[C.list,C.res,C.pro]:[C.list,C.stage===5?1:0,C.stage<5?1:0])[i])}</b>${l}</div>`).join('');
+$('repT').textContent=t.repT;$('setT').textContent=t.setT;$('setL').textContent=t.setL;$('demoL').textContent=t.demo;$('adv').textContent='▶';
+$('chT').textContent=t.chT;acct();emR();typeof stR==='function'&&stR();$('adv').parentNode.style.display='none';bell();lstR();homeR();instR();qfR();pubR();$('chips').innerHTML=XT[lang].chips.map((c,i)=>`<button class="sm" data-i="${i}">${c}</button>`).join('');$('chips').querySelectorAll('button').forEach(b=>b.onclick=()=>{$('inp').value=XT[lang].pre[+b.dataset.i];$('inp').focus()});$('inp').placeholder=t.ph;$('snd').textContent=t.send;
+['pill2','pill3'].forEach(id=>{$(id).innerHTML='<b></b>'+['mr','hi','en'].map(l=>`<button type="button" data-l="${l}" lang="${l}">${{mr:'मराठी',hi:'हिन्दी',en:'English'}[l]}</button>`).join('');
+$(id).querySelectorAll('button').forEach(b=>b.onclick=()=>setL(b.dataset.l))});$('bell').setAttribute('aria-label',XT[lang].nt);
+pill();nav()}
+function pill(){const i=['mr','hi','en'].indexOf(lang);['pill','pill2','pill3','pillW'].forEach(id=>{const p=$(id);if(!p)return;p.style.setProperty('--i',i);p.querySelectorAll('button').forEach(b=>{const on=b.dataset.l===lang;b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on));b.setAttribute('lang',b.dataset.l);b.type='button'})})}
+function setL(l){stopSpeak();lang=l;LS.s('ss_lang',l);render();qfR();$('live').textContent='';setTimeout(()=>{$('live').textContent=T[l].langSet},30)}
+document.querySelectorAll('#pill button').forEach(b=>b.onclick=()=>setL(b.dataset.l));
+let IO=null;function reveal(){const els=[...document.querySelectorAll('.view.on .rv:not(.in)')];if(!els.length)return;if(!('IntersectionObserver' in window)){els.forEach(e=>e.classList.add('in'));return}
+IO=IO||new IntersectionObserver(es=>{es.filter(e=>e.isIntersecting).forEach((e,i)=>{e.target.style.transitionDelay=(i*50)+'ms';e.target.classList.add('in');IO.unobserve(e.target)})},{threshold:.05});els.forEach(e=>IO.observe(e))}
+function go(i){tab=i;if(i===2)loadPub();if(i===3){emLoad();typeof meLoad==='function'&&meLoad()}document.querySelectorAll('.view').forEach((v,j)=>v.classList.toggle('on',j===i));window.scrollTo(0,0);if(i===0)geo();sc();nav();pill();reveal()}
+const RMQ=matchMedia('(prefers-reduced-motion:reduce)');let RM=RMQ.matches;RMQ.addEventListener&&RMQ.addEventListener('change',e=>{RM=e.matches;sc()});// DK: 900px and up. There the header is a fixed bar with the logo already small and the page does not animate on scroll.
+const DKQ=matchMedia('(min-width:900px)');let DK=DKQ.matches;DKQ.addEventListener&&DKQ.addEventListener('change',e=>{DK=e.matches;geo();sc()});
+let G={x0:22,y0:126,x1:14,y1:13};
+function geo(){if(tab!==0||DK)return;const w=$('lgw').getBoundingClientRect(),r=$('lgph').getBoundingClientRect();G.x0=r.left-w.left;G.y0=r.top+scrollY;G.y1=parseFloat(getComputedStyle($('top')).paddingTop)+1}
+function lgU(p){if(RM)p=p>.5?1:0;const e=p*p*(3-2*p),el=$('lg');el.style.transform=`translate(${G.x0+(G.x1-G.x0)*e}px,${G.y0+(G.y1-G.y0)*e}px) scale(${1-.58*e})`;el.classList.toggle('lt',p>.5);$('lgL').style.opacity=1-Math.min(e*1.6,1);$('lgD').style.transform=`translateY(${8*e}px)`;$('s2').style.opacity=Math.max(0,Math.min((e-.5)*2.4,1));$('s1').style.opacity=1-Math.max(0,Math.min((e-.5)*2.4,1))}
+let dkKey='';function desk(){const h=$('hero');h.style.opacity='';h.style.transform='';$('bg').style.opacity=0;$('top').classList.remove('lt');const el=$('lg');el.style.transform='translate(24px,14px) scale(.42)';el.classList.remove('lt');$('lgL').style.opacity=0;$('lgD').style.transform='none';$('s1').style.opacity=1;$('s2').style.opacity=0;
+const k=lang+innerWidth;if(k!==dkKey){dkKey=k;const n=$('nav'),r=el.getBoundingClientRect();n.style.setProperty('--navx',Math.ceil(r.right-n.getBoundingClientRect().left+20)+'px')}}
+function sc(){if(DK){desk();return}const y=tab===0?scrollY:999;let p=Math.min(y/320,1);if(RM)p=p>.5?1:0;$('bg').style.opacity=1-p;const h=$('hero');h.style.opacity=Math.max(0,1-p*2);h.style.transform=`translateY(${-p*40}px)`;$('top').classList.toggle('lt',p>.5||tab!==0);lgU(p)}
+addEventListener('scroll',sc,{passive:true});
+$('bReg').onclick=$('bReg2').onclick=()=>openChat();
+$('bTrk').onclick=()=>go(1);
+$('adv').onclick=()=>{C.stage=Math.min(C.stage+1,5);C.disputed=null;render()};

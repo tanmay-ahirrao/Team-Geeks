@@ -1,0 +1,56 @@
+name: ci
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - name: Unit and integration tests
+        run: python -m pytest tests -q
+      - name: Safety evaluation (prints recall, false holds and any failure)
+        run: python -m eval.safety_eval --json safety_eval.json
+      - uses: actions/upload-artifact@v4
+        with: { name: safety-eval, path: safety_eval.json }
+      - name: Page scripts parse
+        run: |
+          for f in app/static/app/js/*.js app/static/app/sw.js app/static/staff_app.js app/static/staff_plugins/*.js; do node --check "$f"; done
+
+  security:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt detect-secrets pip-audit
+      - name: Security tests (authorization matrix, ids, uploads, headers, XSS sinks)
+        run: python -m pytest tests/security -q
+      - name: Secrets scan (fails on anything not in .secrets.baseline)
+        run: git ls-files -z | xargs -0 detect-secrets-hook --baseline .secrets.baseline
+      - name: Dependency audit
+        run: pip-audit -r requirements.txt
+
+  postgres:
+    # Informational until it has been seen green once: the suite has only ever been run on SQLite.
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    services:
+      postgres:
+        image: postgres:16
+        env: { POSTGRES_PASSWORD: postgres, POSTGRES_DB: grievance }
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres" --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      DATABASE_URL: postgresql://postgres:postgres@localhost:5432/grievance
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - run: python -m pytest tests -q

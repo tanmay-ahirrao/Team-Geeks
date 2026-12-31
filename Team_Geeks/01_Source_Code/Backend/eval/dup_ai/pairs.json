@@ -1,0 +1,12 @@
+[
+ ["reworded", true, "C004", "Station Road", "Garbage has not been collected for a week", "C004", "Station Road", "Nobody has picked up our trash since last Monday, it stinks"],
+ ["reworded", true, "C002", "Station Road", "Water pipe is leaking near the temple", "C002", "Station Road", "Water is gushing from a broken line beside the mandir"],
+ ["hindi", true, "C004", "Station Road", "Garbage has not been collected for a week", "C004", "स्टेशन रोड", "एक हफ्ते से कचरा नहीं उठाया गया है"],
+ ["hindi", true, "C002", "General Area", "Water pipe is leaking near the temple", "C002", "General Area", "मंदिर के पास पानी की पाइप से रिसाव हो रहा है"],
+ ["marathi", true, "C004", "Station Road", "Garbage has not been collected for a week", "C004", "स्टेशन रोड", "आठवड्यापासून कचरा उचललेला नाही"],
+ ["marathi", true, "C002", "General Area", "Water pipe is leaking near the temple", "C002", "General Area", "मंदिराजवळ पाण्याची पाईप गळत आहे"],
+ ["different-area", false, "C004", "Vazirabad", "Garbage has not been collected for a week", "C004", "Cidco", "Garbage has not been collected for a week"],
+ ["different-area", false, "C002", "वजिराबाद", "पाण्याची पाईप गळत आहे", "C002", "Taroda", "Water pipe is leaking"],
+ ["different-problem", false, "C002", "Station Road", "Water pipe is leaking near the temple", "C002", "Station Road", "No water supply in our taps for three days"],
+ ["different-problem", false, "C004", "Station Road", "Garbage has not been collected for a week", "C004", "Station Road", "The drain is blocked and sewage is overflowing"]
+]

@@ -1,0 +1,32 @@
+# Allow-list: ignore everything, then add back only what runs.
+*
+
+!requirements.txt
+!constraints.txt
+!gunicorn.conf.py
+!alembic.ini
+!alembic
+!app
+!scripts
+!data/*.csv
+!data/places
+# Read by the sentinel agent's nightly red-team job (app/agents/sentinel/redteam.py)
+!eval/agents/sentinel/redteam_seeds.jsonl
+
+# Never ship these, even from inside an allowed folder
+**/__pycache__
+**/*.py[cod]
+**/.pytest_cache
+**/.cache
+**/.env
+**/.env.*
+**/*.db
+**/*.db-wal
+**/*.db-shm
+**/*.pem
+**/*.key
+**/node_modules
+**/.DS_Store
+# Browser test scripts (developer tools, need Node)
+scripts/*.mjs
+scripts/*.js

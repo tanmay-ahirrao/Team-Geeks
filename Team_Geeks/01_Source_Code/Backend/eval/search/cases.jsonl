@@ -1,0 +1,44 @@
+{"key": "leak_en1", "category_id": "C003", "text": "Water pipe is leaking near the temple since two days", "locality": "Shivaji Nagar", "confidential": false}
+{"key": "leak_en2", "category_id": "C003", "text": "Pipeline burst on main road, drinking water is gushing out", "locality": "Vazirabad", "confidential": false}
+{"key": "leak_mr1", "category_id": "C003", "text": "आमच्या गल्लीत पाण्याच्या पाईपमधून गळती सुरू आहे", "locality": "Cidco", "confidential": false}
+{"key": "leak_mr2", "category_id": "C003", "text": "पाणी गळती होत आहे, रस्त्यावर पाणी वाहत आहे", "locality": "Taroda", "confidential": false}
+{"key": "leak_hi1", "category_id": "C003", "text": "घर के सामने पानी का रिसाव हो रहा है", "locality": "Itwara", "confidential": false}
+{"key": "leak_hi2", "category_id": "C003", "text": "पाइप फट गई है और पानी बह रहा है", "locality": "Sangvi", "confidential": false}
+{"key": "leak_rom1", "category_id": "C003", "text": "pani ki pipe leak ho rahi hai kal se", "locality": "Purna Road", "confidential": false}
+{"key": "leak_rom2", "category_id": "C003", "text": "amchya ithe paani galti hot aahe", "locality": "Kautha", "confidential": false}
+{"key": "nowater_en", "category_id": "C004", "text": "No water supply in our area for four days, taps are dry", "locality": "Cidco", "confidential": false}
+{"key": "nowater_mr", "category_id": "C004", "text": "चार दिवसांपासून पाणी येत नाही, नळ कोरडे आहेत", "locality": "Hadco", "confidential": false}
+{"key": "nowater_hi", "category_id": "C004", "text": "तीन दिन से पानी नहीं आ रहा है", "locality": "Itwara", "confidential": false}
+{"key": "nowater_rom", "category_id": "C004", "text": "paani nahi aa raha 3 din se", "locality": "Sangvi", "confidential": false}
+{"key": "dirty_en", "category_id": "C005", "text": "Tap water is dirty and yellow with bad smell", "locality": "Vazirabad", "confidential": false}
+{"key": "dirty_mr", "category_id": "C005", "text": "नळाला गढूळ पाणी येत आहे", "locality": "Taroda", "confidential": false}
+{"key": "dirty_hi", "category_id": "C005", "text": "नल से गंदा पानी आ रहा है", "locality": "Shrinagar", "confidential": false}
+{"key": "pot_en", "category_id": "C001", "text": "Big potholes on the road near bus stand, bikes are slipping", "locality": "Bus Stand", "confidential": false}
+{"key": "pot_mr", "category_id": "C001", "text": "रस्त्यावर मोठे खड्डे पडले आहेत", "locality": "Degloor Naka", "confidential": false}
+{"key": "pot_hi", "category_id": "C001", "text": "सड़क पर बड़े गड्ढे हो गए हैं", "locality": "Itwara", "confidential": false}
+{"key": "pot_rom", "category_id": "C001", "text": "road pe bahut bade gaddhe hai", "locality": "Kautha", "confidential": false}
+{"key": "garb_en", "category_id": "C006", "text": "Garbage truck has not come to collect waste this week", "locality": "Hadco", "confidential": false}
+{"key": "garb_mr", "category_id": "C006", "text": "कचरा गाडी आठ दिवस आली नाही", "locality": "Cidco", "confidential": false}
+{"key": "garb_hi", "category_id": "C006", "text": "कूड़ा गाड़ी नहीं आ रही है", "locality": "Sangvi", "confidential": false}
+{"key": "dump_en", "category_id": "C007", "text": "Heap of garbage dumped beside the market", "locality": "Old Mondha", "confidential": false}
+{"key": "dump_mr", "category_id": "C007", "text": "मार्केटजवळ कचऱ्याचा ढीग साचला आहे", "locality": "Old Mondha", "confidential": false}
+{"key": "drain_en", "category_id": "C008", "text": "Drain is blocked and sewage is overflowing", "locality": "Shrinagar", "confidential": false}
+{"key": "drain_mr", "category_id": "C008", "text": "गटार तुंबले आहे, सांडपाणी रस्त्यावर येत आहे", "locality": "Kautha", "confidential": false}
+{"key": "drain_hi", "category_id": "C008", "text": "नाली जाम है, गंदगी बाहर आ रही है", "locality": "Itwara", "confidential": false}
+{"key": "light_en", "category_id": "C009", "text": "Street light is not working, the lane is completely dark", "locality": "Taroda", "confidential": false}
+{"key": "light_mr", "category_id": "C009", "text": "पथदिवे बंद आहेत, रात्री अंधार असतो", "locality": "Hadco", "confidential": false}
+{"key": "light_hi", "category_id": "C009", "text": "स्ट्रीट लाइट खराब है, बहुत अंधेरा रहता है", "locality": "Sangvi", "confidential": false}
+{"key": "light_rom", "category_id": "C009", "text": "street light band hai ek mahine se", "locality": "Cidco", "confidential": false}
+{"key": "toilet_en", "category_id": "C012", "text": "Public toilet is filthy and the door is broken", "locality": "Bus Stand", "confidential": false}
+{"key": "toilet_mr", "category_id": "C012", "text": "सार्वजनिक शौचालय अतिशय घाण आहे", "locality": "Old Mondha", "confidential": false}
+{"key": "dog_en", "category_id": "C024", "text": "Stray dogs are chasing people at night", "locality": "Shivaji Nagar", "confidential": false}
+{"key": "dog_mr", "category_id": "C024", "text": "मोकाट कुत्र्यांचा खूप त्रास आहे", "locality": "Taroda", "confidential": false}
+{"key": "ration_en", "category_id": "C025", "text": "Ration shop is not giving wheat and rice", "locality": "Itwara", "confidential": false}
+{"key": "ration_hi", "category_id": "C025", "text": "राशन दुकान से अनाज नहीं मिल रहा", "locality": "Vazirabad", "confidential": false}
+{"key": "cert_en", "category_id": "C013", "text": "Income certificate is delayed for two months", "locality": "Tehsil Office", "confidential": false}
+{"key": "cert_mr", "category_id": "C013", "text": "उत्पन्नाचा दाखला अजून मिळाला नाही", "locality": "Tehsil Office", "confidential": false}
+{"key": "noise_road", "category_id": "C016", "text": "The park bench is broken and the gate is damaged", "locality": "Cidco", "confidential": false}
+{"key": "noise_school", "category_id": "C020", "text": "School classroom roof is damaged", "locality": "Hadco", "confidential": false}
+{"key": "noise_bill", "category_id": "C015", "text": "Gram panchayat office is closed during working hours", "locality": "Sangvi", "confidential": false}
+{"key": "secret_water", "category_id": "C030", "text": "My HIV report leaked, also water is leaking in the ward", "locality": "Cidco", "confidential": true}
+{"key": "secret_girls", "category_id": "C017", "text": "Men harass girls near the water tank every evening", "locality": "Taroda", "confidential": true}

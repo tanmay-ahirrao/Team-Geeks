@@ -1,0 +1,18 @@
+{
+ "staff": {
+  "code_step_shown_with_masked_email": true,
+  "password_fields_hidden": true,
+  "wrong_code_message": "That code is wrong or has expired.",
+  "no_access_after_wrong_code": true,
+  "right_code_signs_in": true,
+  "console_errors": []
+ },
+ "citizen": {
+  "label_is_marathi": true,
+  "bad_email_message_marathi": true,
+  "wrong_code_message_marathi": true,
+  "verified_row_shows_masked_email_and_tick": true,
+  "server_says_verified": true,
+  "console_errors": []
+ }
+}

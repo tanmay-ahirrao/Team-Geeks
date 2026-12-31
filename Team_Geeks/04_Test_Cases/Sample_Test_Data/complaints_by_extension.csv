@@ -1,0 +1,8 @@
+﻿id,extension,language,complaint_text,taluka,locality,what_to_check
+E1-01,1,en,"There is a large pothole about two feet wide on the main road outside Zilla Parishad school, Vazirabad, Nanded. It has been there for five days and two-wheelers are slipping.",Nanded,Vazirabad,"Road complaint; after V2 import: department D021, 4-day deadline, landmark asked"
+E3-01,3,en,"A water pipeline burst near Shivaji statue, Nanded. The leak has broken the road and the streetlight beside it is not working.",Nanded,Shivaji Nagar,Linked tasks; road waits for pipe; light in parallel
+E4-01,4,en,"Drain cover broken near Gandhi Chowk bus stop, Deglur. An open hole about one metre deep is next to the footpath.",Deglur,Gandhi Chowk,Upload before and after photos
+E5-01,5,en,Broken water pipeline flooding the temple road near the market since Monday morning.,Mahur,Temple Road,Retry with same idempotency_key gives one reference
+E6-01,6,en,"Water is leaking from the underground pipe near the library, Kinwat, and the road surface is sinking.",Kinwat,Library Road,"File three times, months apart, resolving each"
+E6-02,6,en,Same leak near the library in Kinwat today; water is entering two shops.,Kinwat,Library Road,"Same-day report: one episode, not recurrence"
+E7-01,7,en,"The streetlight on pole 14 near the health centre, Loha, is still off although the case shows resolved.",Loha,Health Centre Road,"Dispute, then miss supervisor deadline"

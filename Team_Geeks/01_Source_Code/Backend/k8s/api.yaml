@@ -1,0 +1,83 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: api
+  namespace: sarathi
+spec:
+  replicas: 2
+  strategy:
+    type: RollingUpdate
+    rollingUpdate: {maxSurge: 1, maxUnavailable: 0}
+  selector:
+    matchLabels: {app: api}
+  template:
+    metadata:
+      labels: {app: api}
+    spec:
+      enableServiceLinks: false
+      serviceAccountName: migration-waiter
+      automountServiceAccountToken: false
+      initContainers:
+        - name: wait-for-migration
+          image: shikayat-sarathi:local
+          imagePullPolicy: IfNotPresent
+          command: ["python", "/opt/wait/wait.py"]
+          volumeMounts:
+            - {name: wait-script, mountPath: /opt/wait, readOnly: true}
+            - {name: api-token, mountPath: /var/run/sarathi-api, readOnly: true}
+          resources:
+            requests: {cpu: 10m, memory: 32Mi}
+      containers:
+        - name: api
+          image: shikayat-sarathi:local
+          imagePullPolicy: IfNotPresent
+          command: ["gunicorn", "-c", "gunicorn.conf.py", "app.main:app"]
+          envFrom:
+            - configMapRef: {name: sarathi-config}
+            - secretRef: {name: sarathi-secrets}
+          env:
+            - name: POSTGRES_PASSWORD
+              valueFrom:
+                secretKeyRef: {name: sarathi-secrets, key: POSTGRES_PASSWORD}
+            - name: DATABASE_URL
+              value: postgresql+psycopg2://grievance:$(POSTGRES_PASSWORD)@db:5432/grievance
+            - {name: SCHEDULER_LEADER, value: "false"}
+          ports:
+            - containerPort: 8000
+          startupProbe:
+            httpGet: {path: /api/health, port: 8000}
+            periodSeconds: 5
+            failureThreshold: 36       # up to 3 minutes to start on a slow laptop
+          readinessProbe:
+            httpGet: {path: /api/ready, port: 8000}    # also checks the database
+            periodSeconds: 10
+            timeoutSeconds: 5
+          livenessProbe:
+            httpGet: {path: /api/health, port: 8000}
+            periodSeconds: 15
+            timeoutSeconds: 5
+            failureThreshold: 4
+          resources:
+            requests: {cpu: 250m, memory: 512Mi}
+      volumes:
+        - name: wait-script
+          configMap: {name: wait-for-migration}
+        - name: api-token            # mounted only in the init container, not in the app
+          projected:
+            sources:
+              - serviceAccountToken: {path: token, expirationSeconds: 3600}
+              - configMap:
+                  name: kube-root-ca.crt
+                  items: [{key: ca.crt, path: ca.crt}]
+---
+# The only thing reachable from outside the cluster.
+apiVersion: v1
+kind: Service
+metadata:
+  name: api
+  namespace: sarathi
+spec:
+  type: LoadBalancer
+  selector: {app: api}
+  ports:
+    - {port: 80, targetPort: 8000}

@@ -1,0 +1,14 @@
+/* v8: worker page in the same design. Light and dark follow data-bs-theme. */
+html{--wk-bg:#fbf8f0;--wk-card:#fff;--wk-ink:#12203a;--wk-line:#dcdfe8;--wk-city:url(/static/app/img/city-light.png)}
+html[data-bs-theme=dark]{--wk-bg:#1e3a8a;--wk-card:#27439a;--wk-ink:#fff;--wk-line:#5069b4;--wk-city:url(/static/app/img/city-dark.png)}
+html body.st{background:var(--wk-city) bottom center/min(100%,900px) auto no-repeat fixed,var(--wk-bg)!important;color:var(--wk-ink);min-height:100vh}
+body .card{background:var(--wk-card);color:var(--wk-ink);border-color:var(--wk-line);border-radius:10px}
+body .btn-primary{background:#233d8f;border-color:#233d8f}
+html[data-bs-theme=dark] body .btn-primary{background:#3f68dc;border-color:#3f68dc}
+html[data-bs-theme=dark] :is(.form-control,.form-select){background-color:#1e3a8a;color:#fff;border-color:var(--wk-line)}
+html[data-bs-theme=dark] .form-control::placeholder{color:#c3cde6}
+html[data-bs-theme=dark] .text-muted{color:#d3ddf7!important}
+html[data-bs-theme=dark] #shFoot a{color:#fff}
+/* the worker page's accent */
+body.st main{border-top:6px solid #0f6b4f}
+body.st #login .btn-primary{background:#0f6b4f;border-color:#0f6b4f}

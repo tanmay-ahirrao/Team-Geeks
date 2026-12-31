@@ -1,0 +1,40 @@
+/* v5: My Complaints, Reports and Settings, matched to their reference pictures */
+#v1 .pad,#v2 .pad,#v3 .pad{width:100%;max-width:1122px;margin:0 auto;padding:84px 16px 24px}
+#v1 h2#hiT,#v2 h2#repT,#v3 h2.vw-title{font-size:27px;margin:0 0 4px;color:var(--ink)}
+.vw-sub{color:var(--mute);margin:0 0 20px}
+:is(#v1,#v2,#v3) .card,.vw-card{background:var(--card);border:1px solid var(--line);border-radius:10px;box-shadow:var(--sh);color:var(--ink)}
+.vw-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin-bottom:18px}
+.vw-stats>div{padding:16px 18px;min-height:96px;font-size:13px}.vw-stats b{display:block;font-size:27px;line-height:1.4}.vw-stats small{color:var(--mute);display:block}
+#v2 #rep,#v2 #pub{display:none!important}
+.vw-charts{display:grid;gap:18px}.vw-charts>div{padding:18px;min-width:0}.vw-charts h3{margin:0 0 4px;font-size:16px}
+.vw-charts svg{width:100%;height:auto;display:block}.vw-charts text{fill:var(--mute);font-size:11px}
+.vw-key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;list-style:none;padding:0;margin:10px 0 0}.vw-key li{display:flex;align-items:center;gap:6px}.vw-key svg{width:10px;height:10px}
+.vw-donut{max-width:190px;margin:8px auto}
+.vw-menu{display:none}
+@media (min-width:900px){
+  #v1 .pad,#v2 .pad,#v3 .pad{padding:32px 24px}
+  .vw-charts{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+  #v3 .pad{display:grid;grid-template-columns:250px minmax(0,1fr);gap:0 22px;align-items:start;align-content:start}
+  #v3 .pad>*{grid-column:2}#v3 .pad>.vw-title,#v3 .pad>.vw-sub{grid-column:1/-1}
+  #v3 .pad>.vw-menu{display:block;grid-column:1;grid-row:3/span 8;padding:12px;position:sticky;top:90px}
+  .vw-menu button{display:block;width:100%;text-align:left;border:0;background:none;color:var(--ink);font:600 14px inherit;font-family:inherit;min-height:40px;padding:0 12px;border-radius:7px;cursor:pointer}
+  .vw-menu button:hover{background:var(--chip-bg);color:var(--chip-ink)}
+}
+@media (min-width:900px){
+  #v1 .pad{display:grid!important;grid-template-columns:minmax(300px,440px) minmax(0,1fr)!important;grid-template-rows:none!important;column-gap:22px}
+  #v1 .pad>#hiT,#v1 .pad>.vw-sub,#v1 .pad>.vw-stats{grid-column:1/-1!important;grid-row:auto!important}
+  #v1 .pad>#lst{grid-column:1!important;grid-row:4/span 3!important}
+  #v1 .pad>#tlCard{grid-column:2!important;grid-row:4!important}#v1 .pad>#qz{grid-column:2!important;grid-row:5!important}#v1 .pad>#disp{grid-column:2!important;grid-row:6!important}
+}
+#v1.cd-open .pad>.vw-sub,#v1.cd-open .pad>.vw-stats{display:none}
+@media (min-width:900px){
+  #v1 .pad>#hiT{grid-row:1!important}#v1 .pad>.vw-sub{grid-row:2!important}#v1 .pad>.vw-stats{grid-row:3!important}
+  #v1 .pad>#cd{grid-column:2!important;grid-row:4!important}
+}
+@media (max-width:599px){#v1 .vw-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}#v1 .vw-stats>div{padding:12px 10px}}
+
+/* v6: header link, pop-ups */
+#hmAbout{display:flex;align-items:center;padding:0 8px;height:74px;color:var(--ink);text-decoration:none;font-size:14px;white-space:nowrap}
+#pwMsg{white-space:pre-line}
+dialog,.sheetbox,#npanel,#lp{border-radius:14px;color:var(--ink)}
+@media (min-width:900px){body #top{gap:10px!important}body #top #pill3.ls{width:186px!important}.hm-links button{padding:0 6px}#hmReg{padding:0 12px}.hm-brand{font-size:18px}}

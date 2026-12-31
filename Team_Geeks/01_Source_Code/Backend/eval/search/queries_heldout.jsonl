@@ -1,0 +1,27 @@
+{"query": "pipeline leakage", "expected": ["leak_en1", "leak_en2", "leak_hi1", "leak_hi2", "leak_mr1", "leak_mr2", "leak_rom1", "leak_rom2"]}
+{"query": "नळ गळती", "expected": ["leak_en1", "leak_en2", "leak_hi1", "leak_hi2", "leak_mr1", "leak_mr2", "leak_rom1", "leak_rom2"]}
+{"query": "पाइप से पानी लीक", "expected": ["leak_en1", "leak_en2", "leak_hi1", "leak_hi2", "leak_mr1", "leak_mr2", "leak_rom1", "leak_rom2"]}
+{"query": "paani ka risav", "expected": ["leak_en1", "leak_en2", "leak_hi1", "leak_hi2", "leak_mr1", "leak_mr2", "leak_rom1", "leak_rom2"]}
+{"query": "water leekage", "expected": ["leak_en1", "leak_en2", "leak_hi1", "leak_hi2", "leak_mr1", "leak_mr2", "leak_rom1", "leak_rom2"]}
+{"query": "damaged road", "expected": ["pot_en", "pot_hi", "pot_mr", "pot_rom"]}
+{"query": "रस्त्यावर खड्डा", "expected": ["pot_en", "pot_hi", "pot_mr", "pot_rom"]}
+{"query": "sadak me gadda", "expected": ["pot_en", "pot_hi", "pot_mr", "pot_rom"]}
+{"query": "potole", "expected": ["pot_en", "pot_hi", "pot_mr", "pot_rom"]}
+{"query": "water not coming", "expected": ["nowater_en", "nowater_hi", "nowater_mr", "nowater_rom"]}
+{"query": "nal me pani nahi", "expected": ["nowater_en", "nowater_hi", "nowater_mr", "nowater_rom"]}
+{"query": "light band", "expected": ["light_en", "light_hi", "light_mr", "light_rom"]}
+{"query": "अंधेरा", "expected": ["light_en", "light_hi", "light_mr", "light_rom"]}
+{"query": "kachra gadi nahi aayi", "expected": ["garb_en", "garb_hi", "garb_mr"]}
+{"query": "कूड़े का ढेर", "expected": ["dump_en", "dump_mr"]}
+{"query": "sewage overflow", "expected": ["drain_en", "drain_hi", "drain_mr"]}
+{"query": "नाली जाम", "expected": ["drain_en", "drain_hi", "drain_mr"]}
+{"query": "ganda pani", "expected": ["dirty_en", "dirty_hi", "dirty_mr"]}
+{"query": "गढूळ पाणी", "expected": ["dirty_en", "dirty_hi", "dirty_mr"]}
+{"query": "stray dog", "expected": ["dog_en", "dog_mr"]}
+{"query": "कुत्ते", "expected": ["dog_en", "dog_mr"]}
+{"query": "ration", "expected": ["ration_en", "ration_hi"]}
+{"query": "certificate delay", "expected": ["cert_en", "cert_mr"]}
+{"query": "toilet", "expected": ["toilet_en", "toilet_mr"]}
+{"query": "वजिराबाद", "expected": ["dirty_en", "leak_en2", "ration_hi"]}
+{"query": "earthquake", "expected": []}
+{"query": "men harass", "expected": []}

@@ -1,0 +1,8 @@
+# TEST ONLY. All load-test users come from one IP address, so two per-IP limits are raised.
+# Turn on:  docker compose -f docker-compose.yml -f scripts/proof/compose.loadtest.yml up -d api
+# Undo:     docker compose up -d api
+services:
+  api:
+    environment:
+      RATE_LIMIT_REGISTER_PER_MIN: "5000"
+      RATE_LIMIT_IP_CEILING_PER_MIN: "60000"

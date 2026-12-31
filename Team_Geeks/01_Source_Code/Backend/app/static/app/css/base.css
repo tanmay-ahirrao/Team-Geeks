@@ -1,0 +1,7 @@
+/* Page frame: reset, body column, views, content padding. */
+*{box-sizing:border-box;margin:0}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Geist,"Noto Sans Devanagari",system-ui,sans-serif;max-width:480px;margin:auto;min-height:100%;padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
+main{position:relative;z-index:1}
+.view{display:none}.view.on{display:block}
+.pad{padding:76px 16px 16px}

@@ -1,0 +1,3 @@
+# Optional: local multilingual-e5-small. Install on top of requirements.txt.
+onnxruntime>=1.20
+tokenizers>=0.20

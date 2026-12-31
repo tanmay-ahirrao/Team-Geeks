@@ -1,0 +1,25 @@
+{"query": "water leak", "expected": ["leak_en1", "leak_en2", "leak_hi1", "leak_hi2", "leak_mr1", "leak_mr2", "leak_rom1", "leak_rom2"]}
+{"query": "पाणी गळती", "expected": ["leak_en1", "leak_en2", "leak_hi1", "leak_hi2", "leak_mr1", "leak_mr2", "leak_rom1", "leak_rom2"]}
+{"query": "पानी का रिसाव", "expected": ["leak_en1", "leak_en2", "leak_hi1", "leak_hi2", "leak_mr1", "leak_mr2", "leak_rom1", "leak_rom2"]}
+{"query": "pani leak", "expected": ["leak_en1", "leak_en2", "leak_hi1", "leak_hi2", "leak_mr1", "leak_mr2", "leak_rom1", "leak_rom2"]}
+{"query": "watr leek", "expected": ["leak_en1", "leak_en2", "leak_hi1", "leak_hi2", "leak_mr1", "leak_mr2", "leak_rom1", "leak_rom2"]}
+{"query": "potholes", "expected": ["pot_en", "pot_hi", "pot_mr", "pot_rom"]}
+{"query": "खड्डे", "expected": ["pot_en", "pot_hi", "pot_mr", "pot_rom"]}
+{"query": "गड्ढे", "expected": ["pot_en", "pot_hi", "pot_mr", "pot_rom"]}
+{"query": "gadde", "expected": ["pot_en", "pot_hi", "pot_mr", "pot_rom"]}
+{"query": "no water", "expected": ["nowater_en", "nowater_hi", "nowater_mr", "nowater_rom"]}
+{"query": "पाणी येत नाही", "expected": ["nowater_en", "nowater_hi", "nowater_mr", "nowater_rom"]}
+{"query": "पानी नहीं आ रहा", "expected": ["nowater_en", "nowater_hi", "nowater_mr", "nowater_rom"]}
+{"query": "street light not working", "expected": ["light_en", "light_hi", "light_mr", "light_rom"]}
+{"query": "पथदिवे बंद", "expected": ["light_en", "light_hi", "light_mr", "light_rom"]}
+{"query": "streat light", "expected": ["light_en", "light_hi", "light_mr", "light_rom"]}
+{"query": "garbage", "expected": ["dump_en", "dump_mr", "garb_en", "garb_hi", "garb_mr"]}
+{"query": "कचरा", "expected": ["dump_en", "dump_mr", "garb_en", "garb_hi", "garb_mr"]}
+{"query": "blocked drain", "expected": ["drain_en", "drain_hi", "drain_mr"]}
+{"query": "गटार तुंबले", "expected": ["drain_en", "drain_hi", "drain_mr"]}
+{"query": "dirty water", "expected": ["dirty_en", "dirty_hi", "dirty_mr"]}
+{"query": "गंदा पानी", "expected": ["dirty_en", "dirty_hi", "dirty_mr"]}
+{"query": "Vazirabad", "expected": ["dirty_en", "leak_en2", "ration_hi"]}
+{"query": "helicopter", "expected": []}
+{"query": "harass girls", "expected": []}
+{"query": "HIV report", "expected": []}

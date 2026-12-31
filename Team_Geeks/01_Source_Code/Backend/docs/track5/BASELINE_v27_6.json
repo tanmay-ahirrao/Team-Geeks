@@ -1,0 +1,31 @@
+{
+ "rapid_taps": {
+  "submit_requests": 1,
+  "complaints_in_db": 1
+ },
+ "lost_after_first": {
+  "send_button_disabled": false,
+  "message_shown": "",
+  "result_text": "Your complaint is saved on this phone and will be sent automatically when you are back onl",
+  "pending_in_queue": 1,
+  "complaints_in_db": 1
+ },
+ "lost_after_second_tap": {
+  "complaints_in_db": 2
+ },
+ "after_422": {
+  "send_button_disabled": false,
+  "message_shown": "raw server text 422",
+  "complaints_in_db": 0
+ },
+ "after_429": {
+  "send_button_disabled": false,
+  "message_shown": "Too many requests. Please try again shortly.",
+  "complaints_in_db": 0
+ },
+ "after_500": {
+  "send_button_disabled": false,
+  "message_shown": "Can’t reach the server. Please try again.",
+  "complaints_in_db": 0
+ }
+}

@@ -1,0 +1,49 @@
+/* v4: chatbot and quick form matched to the chatbot reference picture */
+#chat,#qf{max-width:none!important;width:100%!important;left:0!important;right:0!important;top:0!important;bottom:0!important;height:100%!important;max-height:none!important;margin:0!important;border-radius:0!important;color:var(--ink);background:var(--city) center bottom/min(100%,1344px) auto no-repeat,var(--bg)!important}
+#chat.on,#qf.on{transform:none!important}
+:is(#chat,#qf) .ch{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;min-height:74px;padding:10px max(14px,calc(50% - 537px));border-bottom:1px solid var(--line);background:transparent;color:var(--ink)}
+.cu-brand{display:flex;align-items:center;gap:8px;font-weight:700;font-size:18px}.cu-brand img{width:34px;height:34px;border-radius:50%}
+.cu-status{border:1px solid var(--line);border-radius:99px;padding:5px 14px;font-size:13px;background:var(--card)}
+.cu-status.on::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#4ade80;margin-right:7px}
+#chT,#qfT{font-size:13px;font-weight:600}#chT{display:none}
+:is(#chX,#qfX){color:var(--ink);background:none;border:0;min-width:44px;min-height:44px}
+#chQF{color:var(--ink)}
+#msgs,#chips,#chat .cin{width:100%;max-width:970px;margin-left:auto;margin-right:auto;background:transparent;border:0}
+#msgs{padding:28px 16px 8px}
+#chat .m.bot{position:relative;margin-left:58px;max-width:min(598px,calc(100% - 58px));background:var(--card);border:1px solid var(--line);border-radius:10px;color:var(--ink);padding:14px}
+#chat .m.bot::before{content:"";position:absolute;left:-58px;top:0;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:#233d8f url("data:image/svg+xml,%3Csvg xmlns='http%3A//www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='1.8' stroke-linecap='round'%3E%3Crect x='4' y='7' width='16' height='12' rx='5'/%3E%3Cpath d='M12 7V4M9 12v1M15 12v1'/%3E%3C/svg%3E") center/30px no-repeat}
+#chat .m.me{background:var(--me);color:var(--met);border-radius:10px;padding:14px}
+#chips{padding:4px 16px 8px 74px;gap:10px}
+#chips button{border-radius:99px;border:1px solid var(--ink);background:var(--card);color:var(--ink);min-height:36px;padding:0 14px}
+#chat .cin{display:flex;align-items:center;gap:4px;padding:8px 16px}
+#chat .cin::before{content:none}
+#inp{flex:1;min-width:0;height:50px;border-radius:99px;border:2px solid var(--ink);background:var(--card);color:var(--ink);padding:0 18px}
+#inp::placeholder{color:var(--mute)}
+#chat .cin .mic{background:none;border:0;color:var(--ink);width:40px;height:44px;flex:none}#chat .cin .mic svg{stroke:currentColor}
+#snd{flex:none;width:50px;height:50px;border-radius:50%;border:2px solid var(--ink);background:#fff url("data:image/svg+xml,%3Csvg xmlns='http%3A//www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23233d8f'%3E%3Cpath d='M3 20l18-8L3 4v6l11 2-11 2z'/%3E%3C/svg%3E") center/24px no-repeat!important;font-size:0!important;padding:0}
+.cu-ft{display:flex;justify-content:center;gap:22px;padding:2px 0 10px;font-size:12.5px}.cu-ft a{color:var(--ink);min-height:28px}
+#qfB{width:100%;max-width:760px;margin:0 auto;background:transparent;padding:18px 16px 40px}
+#qfB :is(input:not([type=checkbox]),select,textarea){background:var(--card)!important;color:var(--ink)!important;border:1px solid var(--line)!important;border-radius:10px}
+#qfB label,#qfB label span{color:var(--ink)}#qfB button{border-radius:99px}
+#qfB .sm{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+#qfB #qs{background:var(--wl-pri);color:var(--wl-pritxt)}
+.cu-h{font-size:15px;margin:18px 0 8px;border-bottom:1px solid var(--line);padding-bottom:6px}
+@media (min-width:900px){
+  #qfB{display:grid;grid-template-columns:1fr 1fr;gap:0 16px;align-content:start}
+  #qfB>*{grid-column:1/-1;margin-left:0;margin-right:0}
+  #qfB>label:has(#qt),#qfB>label:has(#qp){grid-column:auto}
+}
+#qf{background:linear-gradient(var(--bg),var(--bg)) top/100% calc(100% - 150px) no-repeat,var(--city) center bottom/min(100%,900px) auto no-repeat,var(--bg)!important}
+#qfB{padding-bottom:160px}
+.cu-pill{flex:1;min-width:0;display:flex;align-items:center;height:52px;border:2px solid var(--ink);border-radius:99px;background:var(--card);padding:0 8px}
+.cu-pill:focus-within{outline:3px solid #e8a317;outline-offset:2px}
+#chat .cin #inp{border:0;background:transparent;height:44px;padding:0 6px;outline:0;box-shadow:none}
+#chat .cin{gap:12px}
+@media (max-width:599px){
+  #chat .ch,#qf .ch{padding:8px 12px}
+  #chat .ch>.ls,#qf .ch>.ls{order:3;width:100%;margin:0 auto}
+  .cu-status{display:none}
+  .cu-brand{font-size:16px}
+  #chips{padding-left:16px}
+}
+@media (max-width:599px){#qfT{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}

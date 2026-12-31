@@ -1,0 +1,21 @@
+# Non-secret settings. Secrets are in the Secret "sarathi-secrets" (see secret.example.yaml).
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: sarathi-config
+  namespace: sarathi
+data:
+  ENV: "prod"
+  REDIS_URL: "redis://redis:6379/0"
+  ALLOWED_ORIGINS: "http://localhost:8081"
+  WEB_CONCURRENCY: "2"
+  # Keep EMPTY in k3d. No HTTP proxy sits in front of the app, so nothing adds a trustworthy
+  # X-Forwarded-For. Trusting the pod network would let any visitor fake their IP address.
+  TRUSTED_PROXIES: ""
+  # 5 + 5 database connections per process, so 4 api pods stay under Postgres max_connections.
+  DB_POOL_SIZE: "5"
+  DB_MAX_OVERFLOW: "5"
+  # Public map and open data: off until the team decides to publish.
+  PUBLIC_MAP_ENABLED: "false"
+  PUBLIC_MIN_CELL: "5"
+  PUBLIC_INCLUDE_CURRENT_MONTH: "false"   # demo only

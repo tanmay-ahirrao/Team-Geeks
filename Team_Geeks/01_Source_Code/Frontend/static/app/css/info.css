@@ -1,0 +1,8 @@
+/* Track 8: the "Help and information" card in Settings and the Help - Privacy - Terms row on the welcome screen. Tokens only. */
+.infP{font-size:14px;color:var(--mute);margin:0 0 12px}
+.infB{display:block;text-align:center;text-decoration:none;margin:0 0 8px}
+.infL,.wl-info{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:0 16px}
+.wl-info{justify-content:center}
+.infL li,.wl-info li{margin:0}
+.infL a,.wl-info a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;color:var(--gtxt);font-weight:600;font-size:14px;text-decoration:underline;text-underline-offset:3px}
+.infL a:focus-visible,.infB:focus-visible,.wl-info a:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-radius:4px}

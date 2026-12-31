@@ -1,0 +1,12 @@
+# TEMPLATE ONLY. Not served by the app. The hosting URL is unknown; replace <HOSTING_URL> when the team knows it (placeholder key: hosting).
+User-agent: *
+Allow: /about
+Allow: /how-it-works
+Allow: /help
+Allow: /contact
+Allow: /privacy
+Allow: /terms
+Allow: /accessibility
+Disallow: /api/
+Disallow: /staff
+Sitemap: <HOSTING_URL>/sitemap.xml

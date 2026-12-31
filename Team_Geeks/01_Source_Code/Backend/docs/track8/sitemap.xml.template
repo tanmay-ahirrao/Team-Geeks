@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TEMPLATE ONLY. Not served by the app. Replace <HOSTING_URL> when the hosting URL is known. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>&lt;HOSTING_URL&gt;/about</loc>
+    <xhtml:link rel="alternate" hreflang="mr" href="&lt;HOSTING_URL&gt;/about?lang=mr"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="&lt;HOSTING_URL&gt;/about?lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="&lt;HOSTING_URL&gt;/about?lang=en"/>
+  </url>
+  <url>
+    <loc>&lt;HOSTING_URL&gt;/how-it-works</loc>
+    <xhtml:link rel="alternate" hreflang="mr" href="&lt;HOSTING_URL&gt;/how-it-works?lang=mr"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="&lt;HOSTING_URL&gt;/how-it-works?lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="&lt;HOSTING_URL&gt;/how-it-works?lang=en"/>
+  </url>
+  <url>
+    <loc>&lt;HOSTING_URL&gt;/help</loc>
+    <xhtml:link rel="alternate" hreflang="mr" href="&lt;HOSTING_URL&gt;/help?lang=mr"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="&lt;HOSTING_URL&gt;/help?lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="&lt;HOSTING_URL&gt;/help?lang=en"/>
+  </url>
+  <url>
+    <loc>&lt;HOSTING_URL&gt;/contact</loc>
+    <xhtml:link rel="alternate" hreflang="mr" href="&lt;HOSTING_URL&gt;/contact?lang=mr"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="&lt;HOSTING_URL&gt;/contact?lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="&lt;HOSTING_URL&gt;/contact?lang=en"/>
+  </url>
+  <url>
+    <loc>&lt;HOSTING_URL&gt;/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="mr" href="&lt;HOSTING_URL&gt;/privacy?lang=mr"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="&lt;HOSTING_URL&gt;/privacy?lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="&lt;HOSTING_URL&gt;/privacy?lang=en"/>
+  </url>
+  <url>
+    <loc>&lt;HOSTING_URL&gt;/terms</loc>
+    <xhtml:link rel="alternate" hreflang="mr" href="&lt;HOSTING_URL&gt;/terms?lang=mr"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="&lt;HOSTING_URL&gt;/terms?lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="&lt;HOSTING_URL&gt;/terms?lang=en"/>
+  </url>
+  <url>
+    <loc>&lt;HOSTING_URL&gt;/accessibility</loc>
+    <xhtml:link rel="alternate" hreflang="mr" href="&lt;HOSTING_URL&gt;/accessibility?lang=mr"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="&lt;HOSTING_URL&gt;/accessibility?lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="&lt;HOSTING_URL&gt;/accessibility?lang=en"/>
+  </url>
+</urlset>

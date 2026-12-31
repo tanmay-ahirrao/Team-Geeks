@@ -1,0 +1,122 @@
+name: shikayat-sarathi
+
+# Settings shared by api, scheduler and worker. The image is built once, by "migrate".
+x-app: &app
+  image: shikayat-sarathi:local
+  pull_policy: never
+  restart: unless-stopped
+  env_file: .env
+
+x-env: &env
+  ENV: prod
+  DATABASE_URL: postgresql+psycopg2://grievance:${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}@db:5432/grievance
+  REDIS_URL: redis://redis:6379/0
+  TRUSTED_PROXIES: ${TRUSTED_PROXIES:-172.28.0.0/16}
+  # Per process. Keeps all processes together under Postgres's limit of 100 connections.
+  DB_POOL_SIZE: "5"
+  DB_MAX_OVERFLOW: "5"
+
+x-after-migrate: &after-migrate
+  db: {condition: service_healthy}
+  redis: {condition: service_healthy}
+  migrate: {condition: service_completed_successfully}
+
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: grievance
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: grievance
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      # -h 127.0.0.1: the temporary server used during first-time setup does not listen on TCP
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U grievance -d grievance"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  migrate:
+    <<: *app
+    build: .
+    pull_policy: build
+    restart: "no"
+    command: ["python", "-m", "scripts.prestart"]
+    environment: *env
+    depends_on:
+      db: {condition: service_healthy}
+    healthcheck:
+      disable: true
+
+  api:
+    <<: *app
+    command: ["gunicorn", "-c", "gunicorn.conf.py", "app.main:app"]
+    environment:
+      <<: *env
+      SCHEDULER_LEADER: "false"
+      WEB_CONCURRENCY: ${WEB_CONCURRENCY:-2}
+    # api also waits for the scheduler: on an empty database its single process creates the
+    # agent tables first. Several processes doing that at once crash with "duplicate key".
+    depends_on:
+      <<: *after-migrate
+      scheduler: {condition: service_healthy}
+    deploy:
+      replicas: 2
+    stop_grace_period: 35s
+
+  scheduler:
+    <<: *app
+    command: ["gunicorn", "-c", "gunicorn.conf.py", "app.main:app"]
+    environment:
+      <<: *env
+      SCHEDULER_LEADER: "true"
+      WEB_CONCURRENCY: "1"
+    depends_on: *after-migrate
+    deploy:
+      replicas: 1
+    stop_grace_period: 35s
+
+  worker:
+    <<: *app
+    command: ["python", "-m", "app.worker"]
+    environment: *env
+    depends_on: *after-migrate
+    stop_grace_period: 70s
+    healthcheck:
+      disable: true        # no web page to check
+
+  nginx:
+    # 1.28 or newer is required for "server ... resolve" in deploy/nginx.conf
+    image: nginx:1.28-alpine
+    restart: unless-stopped
+    ports:
+      - "8080:80"
+    volumes:
+      - ./deploy/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on:
+      api: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "wget", "-qO", "/dev/null", "http://127.0.0.1/nginx-health"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+
+networks:
+  default:
+    ipam:
+      config:
+        - subnet: 172.28.0.0/16
+
+volumes:
+  pgdata:

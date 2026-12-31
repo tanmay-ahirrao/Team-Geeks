@@ -1,0 +1,72 @@
+# Exactly one copy, and no Service, so it gets no user traffic.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: scheduler
+  namespace: sarathi
+spec:
+  replicas: 1
+  strategy:
+    type: Recreate          # the old one stops before the new one starts
+  selector:
+    matchLabels: {app: scheduler}
+  template:
+    metadata:
+      labels: {app: scheduler}
+    spec:
+      enableServiceLinks: false
+      serviceAccountName: migration-waiter
+      automountServiceAccountToken: false
+      initContainers:
+        - name: wait-for-migration
+          image: shikayat-sarathi:local
+          imagePullPolicy: IfNotPresent
+          command: ["python", "/opt/wait/wait.py"]
+          volumeMounts:
+            - {name: wait-script, mountPath: /opt/wait, readOnly: true}
+            - {name: api-token, mountPath: /var/run/sarathi-api, readOnly: true}
+          resources:
+            requests: {cpu: 10m, memory: 32Mi}
+      containers:
+        - name: scheduler
+          image: shikayat-sarathi:local
+          imagePullPolicy: IfNotPresent
+          command: ["gunicorn", "-c", "gunicorn.conf.py", "app.main:app"]
+          envFrom:
+            - configMapRef: {name: sarathi-config}
+            - secretRef: {name: sarathi-secrets}
+          env:
+            - name: POSTGRES_PASSWORD
+              valueFrom:
+                secretKeyRef: {name: sarathi-secrets, key: POSTGRES_PASSWORD}
+            - name: DATABASE_URL
+              value: postgresql+psycopg2://grievance:$(POSTGRES_PASSWORD)@db:5432/grievance
+            - {name: SCHEDULER_LEADER, value: "true"}
+            - {name: WEB_CONCURRENCY, value: "1"}
+          ports:
+            - containerPort: 8000
+          startupProbe:
+            httpGet: {path: /api/health, port: 8000}
+            periodSeconds: 5
+            failureThreshold: 36       # up to 3 minutes to start on a slow laptop
+          readinessProbe:
+            httpGet: {path: /api/ready, port: 8000}    # also checks the database
+            periodSeconds: 10
+            timeoutSeconds: 5
+          livenessProbe:
+            httpGet: {path: /api/health, port: 8000}
+            periodSeconds: 15
+            timeoutSeconds: 5
+            failureThreshold: 4
+          resources:
+            requests: {cpu: 100m, memory: 256Mi}
+      volumes:
+        - name: wait-script
+          configMap: {name: wait-for-migration}
+        - name: api-token            # mounted only in the init container, not in the app
+          projected:
+            sources:
+              - serviceAccountToken: {path: token, expirationSeconds: 3600}
+              - configMap:
+                  name: kube-root-ca.crt
+                  items: [{key: ca.crt, path: ca.crt}]

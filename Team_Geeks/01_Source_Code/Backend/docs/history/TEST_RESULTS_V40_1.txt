@@ -1,0 +1,6 @@
+One pytest process per test file, SQLite, Python 3.12.3. Not a single-process full run.
+
+v40 baseline, all 140 files: 3262 passed, 0 failed, 100 skipped, 0 errors.
+v40.1, 92 of 141 files (safety, privacy and intake related files first): 2220 passed, 0 failed, 97 skipped, 0 errors.
+The other 49 files were NOT run on v40.1. To finish: python -m pytest
+PostgreSQL: not run.

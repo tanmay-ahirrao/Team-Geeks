@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shikayat Sarathi — Nodal Officer &amp; Admin Workspace</title>
+  <link href="/static/vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
+  <link href="/static/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
+  <style>
+    :root { --trust: #123B67; --action: #15966A; --ice: #F4F8FB; --mint: #E8F7F1; }
+    body { background: var(--ice); color: var(--trust); font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+    .gov-bar { background: linear-gradient(135deg, #0E2F54, var(--trust)); color: #fff; }
+    .card-gov { border: 1px solid #e2e8f0; border-radius: 1.25rem; background: #fff; box-shadow: 0 1px 2px rgba(18,59,103,.05), 0 8px 24px -12px rgba(18,59,103,.12); }
+    .btn-trust { background: var(--trust); color: #fff; border: none; border-radius: .75rem; }
+    .btn-trust:hover { background: #0d2d4f; color: #fff; }
+    .btn-action { background: var(--action); color: #fff; border: none; border-radius: .75rem; }
+    .btn-action:hover { background: #117a56; color: #fff; }
+    .nav-tabs .nav-link { color: #64748b; border: none; font-weight: 500; }
+    .nav-tabs .nav-link.active { font-weight: 700; color: var(--trust); border-bottom: 3px solid var(--action); background: transparent; }
+    .badge-L6 { background: #991b1b; color: #fff; }
+    .badge-L5 { background: #dc2626; color: #fff; }
+    .badge-L4 { background: #ea580c; color: #fff; }
+    .badge-L3 { background: #0284c7; color: #fff; }
+    .badge-L2 { background: #64748b; color: #fff; }
+    .badge-L1 { background: #475569; color: #fff; }
+    .list-scroll { max-height: 70vh; overflow-y: auto; }
+    .queue-item { cursor: pointer; border-radius: .9rem; border: 1px solid #e2e8f0; transition: .15s; }
+    .queue-item:hover, .queue-item.selected { background: var(--mint); border-color: var(--action); }
+    .photo-thumb { max-height: 180px; border-radius: .75rem; border: 1px solid #cbd5e1; object-fit: cover; }
+    @media print { .gov-bar, #mainTabs, .col-lg-5, .btn, #resNote, input[type=file] { display: none !important; } .col-lg-7 { width: 100% !important; } }
+    @media (max-width: 575.98px) {
+      code { word-break: break-all; } .card-gov { padding: .75rem !important; } .list-scroll { max-height: 60vh; }
+      #userBar { flex-wrap: wrap; } .input-group { flex-wrap: wrap; }
+      .jobs thead { display: none; } .jobs, .jobs tbody, .jobs tr, .jobs td { display: block; width: 100%; }
+      .jobs tr { border: 1px solid #e2e8f0; border-radius: .75rem; padding: .5rem; margin-bottom: .5rem; }
+      .jobs td { border: 0; padding: .1rem 0; }
+    }
+    .heat-map { height: 440px; max-height: 70vh; border-radius: .75rem; }
+    .band { width: 14px; height: 14px; border-radius: 50%; } .band-g { background: #1a9641; } .band-y { background: #ffd000; } .band-r { background: #d7191c; }
+  #detailPanel { overflow-wrap: anywhere; min-width: 0; }   /* a long link in a complaint must not widen a phone page */
+</style>
+  <link rel="stylesheet" href="/static/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="/static/app/css/shared.css?v=1">
+  <link rel="stylesheet" href="/static/staff_ui.css?v=8">
+</head>
+<body class="st">
+<header class="gov-bar py-3 mb-4">
+  <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+    <div>
+      <div class="fw-bold fs-5"><i class="bi bi-shield-check me-2"></i>Shikayat Sarathi — Nodal Officer &amp; Admin Desk</div>
+      <div class="small opacity-75">Nanded District Grievance Redressal · Ranked by Urgency · Sector-Scoped</div>
+    </div>
+    <select id="langSel" class="form-select form-select-sm w-auto ms-auto" aria-label="Language" translate="no"><option value="en">English</option><option value="mr">मराठी</option><option value="hi">हिंदी</option></select>
+    <div id="userBar" class="d-none align-items-center gap-2">
+      <span class="badge bg-light text-dark px-3 py-2 rounded-pill" id="whoBadge"></span>
+      <a href="/" class="btn btn-sm btn-outline-light rounded-pill">Citizen Portal</a>
+      <button class="btn btn-sm btn-outline-light rounded-pill" data-click="logout">Sign out</button>
+    </div>
+  </div>
+</header>
+
+<main class="container pb-5">
+  <section id="authCard" class="mx-auto" style="max-width:440px">
+    <div class="card-gov p-4">
+      <h5 class="fw-bold mb-1">Nodal Officer / Admin Sign-In</h5>
+      <p class="small text-muted mb-3">Sign in with your Government ID and password to access your department's complaints.</p>
+      <div class="mb-3" id="rowUser">
+        <label class="form-label small fw-semibold" for="inUser">Government ID</label>
+        <input id="inUser" class="form-control rounded-3" placeholder="Your government ID" autocomplete="username">
+      </div>
+      <div class="mb-3" id="rowPass">
+        <label class="form-label small fw-semibold" for="inPass">Password</label>
+        <input id="inPass" type="password" class="form-control rounded-3" placeholder="Password" autocomplete="current-password">
+      </div>
+      <div id="authErr" class="alert alert-danger py-2 small d-none"></div>
+      <div id="mfaBox" class="d-none">
+        <p class="small mb-2" id="mfaHelp" role="status"></p>
+        <label class="form-label small fw-semibold" for="inCode">6-digit code from your email</label>
+        <input id="inCode" class="form-control form-control-lg text-center rounded-3 mb-2" inputmode="numeric" pattern="[0-9]*" maxlength="6" autocomplete="one-time-code" placeholder="••••••" style="letter-spacing:.4em" data-enter="doMfaVerify">
+        <button class="btn btn-trust w-100 py-2 fw-semibold mb-2" data-click="doMfaVerify">Verify and sign in</button>
+        <div class="d-flex justify-content-between small"><a href="#" data-click="doMfaResend" data-prevent="1">Send a new code</a><a href="#" data-click="cancelMfa" data-prevent="1">Back</a></div>
+      </div>
+      <button class="btn btn-trust w-100 py-2 fw-semibold" id="signBtn" data-click="doLogin">Sign In</button>
+    </div>
+  </section>
+
+  <section id="appPane" class="d-none">
+    <ul class="nav nav-tabs mb-4 flex-nowrap overflow-auto" id="mainTabs"></ul>
+    <div id="mainPane"></div>
+  </section>
+</main>
+
+<div id="lb" data-click="actHideSelf" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:3000;align-items:center;justify-content:center"><img alt="" style="max-width:94vw;max-height:90vh;border-radius:8px"></div>
+<div class="toast-container position-fixed bottom-0 end-0 p-3" id="toasts"></div>
+
+<script src="/static/vendor/leaflet/leaflet.js"></script>
+<script src="/static/staff_plugins/mapview.js?v=40"></script>
+<script src="/static/staff_i18n.js?v=40"></script>
+<script src="/static/staff_app.js?v=42"></script>
+<script src="/static/staff_plugins/urgency.js?v=40"></script>
+<script src="/static/staff_plugins/evidence.js?v=38"></script>
+<script src="/static/staff_plugins/dupai.js?v=38"></script>
+<script src="/static/staff_plugins/field.js?v=38"></script>
+<script src="/static/staff_plugins/caseview.js?v=38"></script>
+<script src="/static/staff_plugins/silent.js?v=38"></script>
+<script src="/static/staff_ui.js?v=8"></script>
+<script src="/static/staff_plugins/dashboard.js?v=41"></script>
+<script src="/static/app/js/shared.js?v=1"></script>
+</body>
+</html>

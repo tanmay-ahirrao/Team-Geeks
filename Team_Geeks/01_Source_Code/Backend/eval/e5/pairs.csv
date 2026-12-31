@@ -1,0 +1,48 @@
+split,type,lang_pair,same_incident,taluka_a,locality_a,taluka_b,locality_b,text_a,text_b
+tune,cross-language,en-en,1,Nanded,Shivaji Nagar,Nanded,Shivaji Nagar,No water supply in our lane at Shivaji Nagar for three days,Water has not come in Shivaji Nagar since 3 days
+tune,cross-language,en-mr,1,Nanded,Shivaji Nagar,Nanded,Shivaji Nagar,No water supply in our lane at Shivaji Nagar for three days,शिवाजी नगरमध्ये तीन दिवसांपासून पाणी आलेले नाही
+tune,cross-language,hi-rom,1,Nanded,Shivaji Nagar,Nanded,Shivaji Nagar,शिवाजी नगर में तीन दिन से पानी नहीं आया,Shivaji Nagar madhe tin divas zale pani nahi
+tune,cross-language,en-mr,1,Nanded,Bus Stand,Nanded,Bus Stand,Street light near the bus stand is not working,बस स्थानकाजवळचा पथदिवा बंद आहे
+tune,cross-language,en-hi,1,Nanded,Anand Nagar,Nanded,Anand Nagar,Garbage not collected in Anand Nagar for a week,आनंद नगर में एक हफ्ते से कचरा नहीं उठाया गया
+tune,cross-language,en-mr,1,Nanded,Vazirabad,Nanded,Vazirabad,Big pothole on the Vazirabad main road,वजिराबाद मुख्य रस्त्यावर मोठा खड्डा पडला आहे
+tune,cross-language,en-rom,1,Nanded,Hanuman Temple,Nanded,Hanuman Temple,Drain is overflowing near the Hanuman temple,hanuman mandir ke paas nali bhar ke beh rahi hai
+tune,cross-language,rom-en,1,Nanded,Station Road,Nanded,Station Road,rastyavar khadde padle aahet,Road has deep potholes
+tune,cross-language,rom-en,1,Nanded,Vazirabad,Nanded,Vazirabad,nalke me pani nahi aa raha hai,No water supply coming from the tap
+tune,cross-language,rom-en,1,Nanded,CIDCO,Nanded,CIDCO,kachryachi gadi aali nahi,Garbage collection vehicle has not come
+tune,different_locality,en-en,0,Nanded,Shivaji Nagar,Nanded,Anand Nagar,No water supply in our lane at Shivaji Nagar,No water supply in our lane at Anand Nagar
+tune,different_locality,en-en,0,Nanded,Vazirabad,Nanded,CIDCO,Broken water pipe in Vazirabad,Broken water pipe in CIDCO
+tune,negation,en-en,0,Nanded,Vazirabad,Nanded,Vazirabad,Water has not come for three days,Dirty water is coming from the tap
+tune,negation,en-en,0,Nanded,Bus Stand,Nanded,Bus Stand,Street light near the bus stand is not working,Street light near the bus stand stays on all day
+tune,negation,en-en,0,Nanded,Shivaji Nagar,Nanded,Shivaji Nagar,Water is coming in Shivaji Nagar today,No water is coming in Shivaji Nagar today
+tune,negation,en-en,0,Nanded,CIDCO,Nanded,CIDCO,The garbage van is coming regularly in CIDCO,The garbage van is not coming in CIDCO
+tune,different_issue,en-en,0,Nanded,Anand Nagar,Nanded,Anand Nagar,Garbage not collected in Anand Nagar,Stray dogs are attacking people in Anand Nagar
+tune,different_issue,mr-mr,0,Nanded,Station Road,Nanded,Station Road,रस्त्यावर मोठा खड्डा पडला आहे,रस्त्यावरील पथदिवा बंद आहे
+tune,different_issue,en-en,0,Nanded,Nanded,Nanded,Nanded,My old age pension has not been credited,My income certificate is delayed
+tune,different_issue,en-en,0,Nanded,Hanuman Temple,Nanded,Hanuman Temple,Drain is overflowing near the temple,Water pipeline is leaking near the temple
+tune,different_issue,rom-rom,0,Nanded,Taroda,Nanded,Taroda,bijli subah se band hai,bijli ka bill zyada aaya hai
+test,cross-language,en-mr,1,Nanded,Taroda Naka,Nanded,Taroda Naka,Electricity has been off in Taroda Naka since morning,तरोडा नाका येथे सकाळपासून वीज नाही
+test,cross-language,en-hi,1,Nanded,School Road,Nanded,School Road,Water pipe is leaking near the school,स्कूल के पास पानी का पाइप लीक हो रहा है
+test,cross-language,mr-en,1,Nanded,Vazirabad,Nanded,Vazirabad,कचरा गाडी चार दिवसांपासून आली नाही,The garbage van has not come for four days
+test,cross-language,en-hi,1,Nanded,Market,Nanded,Market,Ration shop is giving less grain than allowed,राशन दुकान वाला कम अनाज दे रहा है
+test,cross-language,rom-en,1,Nanded,Gandhi Nagar,Nanded,Gandhi Nagar,gali me street light band hai,The lane light is not working
+test,cross-language,en-mr,1,Nanded,Market,Nanded,Market,Open manhole in front of the market,बाजारासमोर गटाराचे झाकण उघडे आहे
+test,cross-language,en-mr,1,Nanded,Colony,Nanded,Colony,Stray dogs are biting children in our colony,आमच्या कॉलनीत भटकी कुत्री मुलांना चावत आहेत
+test,cross-language,rom-en,1,Nanded,Shivaji Nagar,Nanded,Shivaji Nagar,gali madhe pani bharle aahe,Drain water is flooding our lane
+test,cross-language,rom-en,1,Nanded,Sabji Mandi,Nanded,Sabji Mandi,sabji mandi ke paas kachra pada hai,Garbage pile lying near the vegetable market
+test,cross-language,rom-en,1,Nanded,CIDCO,Nanded,CIDCO,paani nahi aa raha hai subah se,No water coming since morning
+test,cross-language,hi-mr,1,Nanded,Vazirabad,Nanded,Vazirabad,सड़क पर बड़ा गड्ढा है और गाड़ी फिसल रही है,रस्त्यावर मोठा खड्डा आहे आणि गाड्या घसरत आहेत
+test,cross-language,rom-mr,1,Nanded,Taroda,Nanded,Taroda,paani gandha yetoy nalatun,नळातून घाणेरडे पाणी येत आहे
+test,negation,en-en,0,Nanded,Taroda Naka,Nanded,Taroda Naka,Electricity has been off since morning,The electricity bill amount is wrong
+test,negation,en-en,0,Nanded,School Road,Nanded,School Road,Water pipe is leaking near the school,There is no drinking water inside the school
+test,negation,en-en,0,Nanded,Vazirabad,Nanded,Vazirabad,Water is coming cleanly in Vazirabad now,No water is coming in Vazirabad
+test,negation,en-en,0,Nanded,Hanuman Temple,Nanded,Hanuman Temple,Streetlight is coming on every evening near the temple,Streetlight is not coming on near the temple
+test,negation,hi-hi,0,Nanded,CIDCO,Nanded,CIDCO,हमारे मोहल्ले में कचरा गाड़ी रोज़ आ रही है,हमारे मोहल्ले में कचरा गाड़ी तीन दिन से नहीं आई
+test,different_issue,mr-mr,0,Nanded,Market,Nanded,Market,कचरा गाडी आली नाही,बस वेळेवर आली नाही
+test,different_issue,en-en,0,Nanded,Market,Nanded,Market,Open manhole in front of the market,Illegal stalls are blocking the road in front of the market
+test,different_issue,en-en,0,Nanded,Market,Nanded,Market,Ration shop is giving less grain,My new ration card has not been issued
+test,different_issue,en-en,0,Nanded,Colony,Nanded,Colony,Stray dogs are biting children,Mosquitoes are breeding in our colony
+test,different_issue,rom-rom,0,Nanded,Station Road,Nanded,Station Road,rastyavar khadde padle aahet,rastyavar pathdiva band aahe
+test,different_issue,hi-en,0,Nanded,Bus Stand,Nanded,Bus Stand,नाली जाम होकर बदबू फैल रही है,Transformer near the bus stand is sparking loudly
+test,different_locality,en-en,0,Nanded,Station Road,Nanded,Airport Road,Big pothole on the station road,Big pothole on the airport road
+test,different_locality,en-en,0,Degloor,Main Road,Mukhed,Main Road,Drain overflowing in Degloor,Drain overflowing in Mukhed
+test,different_locality,en-mr,0,Kinwat,Bus Stand,Hadgaon,Bus Stand,Streetlight not working near Kinwat bus stand,हडगाव बस स्थानकाजवळ पथदिवा बंद आहे

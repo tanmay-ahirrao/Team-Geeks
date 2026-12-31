@@ -1,0 +1,20 @@
+/* Public map card (Reports tab). Tokens only. */
+#pmap{margin-top:14px}#pmap [hidden]{display:none}
+#pmap .seg{margin-bottom:10px}
+.pmapM{height:280px;border-radius:12px;margin-bottom:10px;position:relative;z-index:0}
+.pmapC{stroke:var(--blue);stroke-opacity:.35;fill:var(--blue)}
+.pmapC:hover{stroke-opacity:1}
+.pmapM .leaflet-heatmap-layer{pointer-events:none}
+.pmapKey{display:flex;align-items:center;gap:8px;font-size:13px}
+.pmapBar{flex:1;height:10px;border-radius:5px;background:linear-gradient(90deg,#1a9641,#ffd000,#d7191c)}
+.pmapDone{margin:6px 0 10px;color:var(--mute);font-size:14px}
+.pmapW{overflow-x:auto}
+.pmapW:focus-visible,.pmapL a:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.pmapTb{width:100%;border-collapse:collapse;font-size:14px}
+.pmapTb th,.pmapTb td{padding:8px 4px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.pmapTb thead th{color:var(--mute);font-weight:600}
+.pmapTb tbody th{font-weight:600}
+.pmapTb th:nth-child(n+3),.pmapTb td:nth-child(n+3){text-align:right}
+.pmapDl{margin:12px 0 6px;color:var(--mute);font-size:14px}
+.pmapL{display:flex;gap:8px}
+.pmapL a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:72px;text-decoration:none}

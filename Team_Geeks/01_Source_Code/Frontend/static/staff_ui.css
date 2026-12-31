@@ -1,0 +1,44 @@
+/* v7: staff sign-in and dashboard in the citizen design. Light and dark follow data-bs-theme. */
+html{--sf-bg:#fbf8f0;--sf-card:#fff;--sf-ink:#12203a;--sf-line:#dcdfe8;--sf-nav:#1e3a8a;--sf-pri:#233d8f;--sf-city:url(/static/app/img/city-light.png)}
+html[data-bs-theme=dark]{--sf-bg:#1e3a8a;--sf-card:#27439a;--sf-ink:#fff;--sf-line:#5069b4;--sf-nav:#1b347c;--sf-pri:#3f68dc;--sf-city:url(/static/app/img/city-dark.png)}
+html body.st{background:var(--sf-city) bottom center/min(100%,1100px) auto no-repeat fixed,var(--sf-bg)!important;color:var(--sf-ink);min-height:100vh}
+html .gov-bar{background:var(--sf-nav)}
+html .card-gov{background:var(--sf-card);border-color:var(--sf-line);border-radius:10px;color:var(--sf-ink)}
+html .btn-trust{background:var(--sf-pri);color:#fff}
+html[data-bs-theme=dark] :is(.card-gov,.modal-content) :is(.text-muted,h5,h6){color:#dbe4ff!important}
+html[data-bs-theme=dark] .bg-light{background:#35519f!important;color:#fff!important}
+html[data-bs-theme=dark] :is(.form-control,.form-select){background-color:#1e3a8a;color:#fff;border-color:var(--sf-line)}
+#authCard{margin-top:24px}
+.sf-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-bottom:14px}.sf-stats>div{padding:16px;font-size:13px}.sf-stats b{display:block;font-size:28px}
+.sf-grid{display:grid;gap:14px;margin-bottom:14px}.sf-grid>div{padding:16px;min-width:0}.sf-grid svg{display:block;width:100%;height:auto}.sf-grid text{fill:currentColor;font-size:11px}
+.sf-top button{display:flex;justify-content:space-between;gap:10px;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--sf-line);color:inherit;padding:10px 0}
+.sf-why{border:1px solid var(--sf-line);border-left:4px solid var(--sf-pri);border-radius:8px;padding:10px 12px;margin-bottom:10px;font-size:13.5px}.sf-why dl{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;margin:6px 0 0}.sf-why dd{margin:0}
+@media (min-width:992px){
+  .sf-grid{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+  body.sf-in main.container{max-width:none;padding-left:254px;padding-right:24px}
+  body.sf-in #mainTabs{position:fixed;left:0;top:0;bottom:0;width:230px;flex-direction:column;flex-wrap:nowrap;overflow-y:auto;background:var(--sf-nav);padding:100px 12px 16px;gap:4px;border:0;margin:0;z-index:5}
+  body.sf-in #mainTabs .nav-link{width:100%;text-align:left;color:#fff;border:0;border-radius:8px}
+  body.sf-in #mainTabs .nav-link.active{background:#fff;color:#1e3a8a}
+  body.sf-in .gov-bar{position:relative;z-index:6}
+}
+@media (min-width:992px){body.sf-in #mainTabs{padding-top:136px}body.sf-in #mainTabs .nav-link{white-space:normal}body.sf-in #mainTabs .nav-item{flex:none;width:100%}}
+@media (min-width:992px){body.sf-in #mainTabs .nav-link{white-space:normal!important}}
+html[data-bs-theme=dark] #shFoot a{color:#fff}
+html[data-bs-theme=dark] .nav-tabs .nav-link{color:#dbe4ff}
+html[data-bs-theme=dark] .nav-tabs .nav-link.active{color:#fff;border-bottom-color:#fff}
+html[data-bs-theme=dark] #mainPane :is(.btn-outline-secondary,.btn-outline-primary){color:#dbe4ff;border-color:#8ea3dc}
+html[data-bs-theme=dark] #detailPanel :is(.rounded-3,.border,.alert):not(.badge):not(.btn){background-color:#1e3a8a!important;color:#fff!important;border-color:var(--sf-line)!important}
+html[data-bs-theme=dark] :is(.queue-item,.list-group-item){background:#27439a!important;color:#fff!important;border-color:var(--sf-line)!important}
+
+/* v8: analysis, small map */
+.sf-an{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;align-items:start}.sf-an svg{display:block;width:100%}
+.sf-map{height:280px;border-radius:8px}
+html[data-bs-theme=dark] .table{--bs-table-bg:transparent;--bs-table-color:#fff;--bs-table-border-color:#5069b4}
+html[data-bs-theme=dark] .modal-content{background:#27439a;color:#fff}
+.sf-near{padding-left:18px;margin:4px 0 0}.sf-near li{margin-bottom:6px;overflow-wrap:anywhere}
+/* one accent per sign-in page */
+html body[data-portal=junior]{--sf-nav:#1e3a8a;--sf-pri:#233d8f}
+html body[data-portal=senior]{--sf-nav:#5b2a86;--sf-pri:#6d35a0}
+html body[data-portal=admin]{--sf-nav:#7f1d1d;--sf-pri:#991b1b}
+body[data-portal] #authCard .card-gov{border-top:6px solid var(--sf-nav)}
+body[data-portal] #signBtn{background:var(--sf-pri)}

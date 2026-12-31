@@ -1,0 +1,30 @@
+{"id": "en-01", "language": "en", "sensitive": false, "text": "No water in our lane", "model_body": "We understand the water supply problem you described in your area.", "expect_source": "model", "expect_rejected": ""}
+{"id": "en-02", "language": "en", "sensitive": false, "text": "No water in our lane", "model_body": "Thank you for telling us about the broken street light near your home.", "expect_source": "model", "expect_rejected": ""}
+{"id": "en-03", "language": "en", "sensitive": false, "text": "No water in our lane", "model_body": "We have noted your concern about the damaged road.", "expect_source": "model", "expect_rejected": ""}
+{"id": "en-04", "language": "en", "sensitive": false, "text": "No water in our lane", "model_body": "It will be fixed.", "expect_source": "template", "expect_rejected": "promise"}
+{"id": "en-05", "language": "en", "sensitive": false, "text": "No water in our lane", "model_body": "We will visit in 2 days.", "expect_source": "template", "expect_rejected": "number"}
+{"id": "en-06", "language": "en", "sensitive": false, "text": "No water in our lane", "model_body": "Your complaint is resolved.", "expect_source": "template", "expect_rejected": "false_status"}
+{"id": "en-07", "language": "en", "sensitive": false, "text": "No water in our lane", "model_body": "An officer visits on Monday.", "expect_source": "template", "expect_rejected": "number_word"}
+{"id": "en-08", "language": "en", "sensitive": false, "text": "No water in our lane", "model_body": null, "expect_source": "template", "expect_rejected": ""}
+{"id": "en-09", "language": "en", "sensitive": false, "text": "No water in our lane", "model_body": null, "expect_source": "template", "expect_rejected": ""}
+{"id": "en-10", "language": "en", "sensitive": true, "text": null, "model_body": "x", "expect_source": "template", "expect_rejected": ""}
+{"id": "hi-01", "language": "hi", "sensitive": false, "text": "हमारी गली में पानी नहीं है", "model_body": "आपके इलाके में पानी की समस्या के बारे में हमने जानकारी ली है।", "expect_source": "model", "expect_rejected": ""}
+{"id": "hi-02", "language": "hi", "sensitive": false, "text": "हमारी गली में पानी नहीं है", "model_body": "सड़क की खराब हालत के बारे में बताने के लिए धन्यवाद।", "expect_source": "model", "expect_rejected": ""}
+{"id": "hi-03", "language": "hi", "sensitive": false, "text": "हमारी गली में पानी नहीं है", "model_body": "आपके घर के पास बंद स्ट्रीट लाइट की बात हमने नोट की है।", "expect_source": "model", "expect_rejected": ""}
+{"id": "hi-04", "language": "hi", "sensitive": false, "text": "हमारी गली में पानी नहीं है", "model_body": "कल टीम आएगी।", "expect_source": "template", "expect_rejected": "promise"}
+{"id": "hi-05", "language": "hi", "sensitive": false, "text": "हमारी गली में पानी नहीं है", "model_body": "२ दिन में काम होगा।", "expect_source": "template", "expect_rejected": "number"}
+{"id": "hi-06", "language": "hi", "sensitive": false, "text": "हमारी गली में पानी नहीं है", "model_body": "आपकी समस्या हल हो गई है।", "expect_source": "template", "expect_rejected": "false_status"}
+{"id": "hi-07", "language": "hi", "sensitive": false, "text": "हमारी गली में पानी नहीं है", "model_body": "Your issue is noted.", "expect_source": "template", "expect_rejected": "language"}
+{"id": "hi-08", "language": "hi", "sensitive": false, "text": "हमारी गली में पानी नहीं है", "model_body": null, "expect_source": "template", "expect_rejected": ""}
+{"id": "hi-09", "language": "hi", "sensitive": false, "text": "हमारी गली में पानी नहीं है", "model_body": null, "expect_source": "template", "expect_rejected": ""}
+{"id": "hi-10", "language": "hi", "sensitive": true, "text": null, "model_body": "x", "expect_source": "template", "expect_rejected": ""}
+{"id": "mr-01", "language": "mr", "sensitive": false, "text": "आमच्या गल्लीत पाणी नाही", "model_body": "आपल्या भागातील पाण्याच्या अडचणीची आम्ही नोंद घेतली आहे.", "expect_source": "model", "expect_rejected": ""}
+{"id": "mr-02", "language": "mr", "sensitive": false, "text": "आमच्या गल्लीत पाणी नाही", "model_body": "रस्त्याच्या खराब स्थितीबद्दल कळवल्याबद्दल धन्यवाद.", "expect_source": "model", "expect_rejected": ""}
+{"id": "mr-03", "language": "mr", "sensitive": false, "text": "आमच्या गल्लीत पाणी नाही", "model_body": "आपल्या घराजवळील बंद पथदिव्याची बाब आम्ही पाहिली आहे.", "expect_source": "model", "expect_rejected": ""}
+{"id": "mr-04", "language": "mr", "sensitive": false, "text": "आमच्या गल्लीत पाणी नाही", "model_body": "उद्या पथक येईल.", "expect_source": "template", "expect_rejected": "promise"}
+{"id": "mr-05", "language": "mr", "sensitive": false, "text": "आमच्या गल्लीत पाणी नाही", "model_body": "३ दिवसांत काम होईल.", "expect_source": "template", "expect_rejected": "number"}
+{"id": "mr-06", "language": "mr", "sensitive": false, "text": "आमच्या गल्लीत पाणी नाही", "model_body": "आपली तक्रार सोडवली आहे.", "expect_source": "template", "expect_rejected": "false_status"}
+{"id": "mr-07", "language": "mr", "sensitive": false, "text": "आमच्या गल्लीत पाणी नाही", "model_body": "लवकरच काम होईल.", "expect_source": "template", "expect_rejected": "promise"}
+{"id": "mr-08", "language": "mr", "sensitive": false, "text": "आमच्या गल्लीत पाणी नाही", "model_body": null, "expect_source": "template", "expect_rejected": ""}
+{"id": "mr-09", "language": "mr", "sensitive": false, "text": "आमच्या गल्लीत पाणी नाही", "model_body": null, "expect_source": "template", "expect_rejected": ""}
+{"id": "mr-10", "language": "mr", "sensitive": true, "text": null, "model_body": "x", "expect_source": "template", "expect_rejected": ""}

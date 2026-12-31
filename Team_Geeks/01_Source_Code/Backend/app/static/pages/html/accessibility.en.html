@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Accessibility | Shikayat Sarathi</title>
+<meta name="description" content="Which accessibility features the app has today, the gaps found in testing, and how to ask for help.">
+<meta name="theme-color" content="#123B67">
+<link rel="canonical" href="/accessibility">
+<link rel="alternate" hreflang="mr" href="/accessibility?lang=mr">
+<link rel="alternate" hreflang="hi" href="/accessibility?lang=hi">
+<link rel="alternate" hreflang="en" href="/accessibility?lang=en">
+<link rel="icon" href="/static/app/icons/icon-192.png">
+<script src="/static/app/js/theme.js?v=27.10"></script>
+<script src="/static/pages/js/pages-boot.js?v=1"></script>
+<link rel="stylesheet" href="/static/app/css/tokens.css?v=27.10">
+<link rel="stylesheet" href="/static/pages/css/pages.css?v=1">
+<link rel="stylesheet" href="/static/app/css/accessibility.css?v=27.10">
+</head>
+<body class="pg" data-page="accessibility" data-tk="acc.title" data-dk="acc.desc">
+<a class="skip" href="#main" data-k="skip">Skip to main content</a>
+<header class="pg-head"><div class="pg-in">
+<a class="brand" href="/"><img src="/static/app/icons/icon-192.png" alt="" width="40" height="40"><span data-k="brand">Shikayat Sarathi</span></a>
+<div class="lgs" role="group" data-ka="aria-label:langgroup" aria-label="Choose language"><a class="lg" href="?lang=mr" data-l="mr" lang="mr" hreflang="mr">मराठी</a><a class="lg" href="?lang=hi" data-l="hi" lang="hi" hreflang="hi">हिन्दी</a><a class="lg" href="?lang=en" data-l="en" lang="en" hreflang="en" aria-current="true">English</a></div>
+<a class="back" href="/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 6l-6 6 6 6"/></svg><span data-k="back">Back to the app</span></a>
+</div></header>
+<main id="main" tabindex="-1" class="pg-main">
+<nav class="crumbs" aria-label="You are here" data-ka="aria-label:crumbs"><ol><li><a href="/" data-k="home">Home</a></li><li><span aria-current="page" data-k="acc.h1">Accessibility</span></li></ol></nav>
+<h1 data-k="acc.h1">Accessibility</h1>
+
+
+<p class="lead" data-k="acc.lead">This page says what the app offers today and which gaps testing found. It does not claim conformance with any accessibility standard or level.</p>
+<h2 id="today" data-k="acc.h.today">What is available today</h2>
+<ul><li data-k="acc.today.0">Large text: can be switched on in Settings.</li><li data-k="acc.today.1">High contrast: can be switched on in Settings.</li><li data-k="acc.today.2">Theme: Auto, Light or Dark.</li><li data-k="acc.today.3">Language: Marathi, Hindi and English; these information pages are in all three.</li><li data-k="acc.today.4">Reduced motion: when your phone asks for less motion, the app turns animations off.</li><li data-k="acc.today.5">Keyboard: a &quot;Skip to main content&quot; link, a visible focus outline, and controls that work with a keyboard (tested on these information pages).</li><li data-k="acc.today.6">Touch targets of at least 44 pixels (tested on these information pages).</li><li data-k="acc.today.7">Listen and translate: replies can be read aloud and translated; a complaint can be dictated by voice.</li></ul>
+<h2 id="gaps" data-k="acc.h.gaps">Gaps found in testing</h2>
+<p data-k="acc.gaps.intro">These gaps were found in our own testing. The list is not claimed to be complete.</p>
+<ul><li data-k="acc.gap.0">Some links in the app (for example &quot;Skip to main content&quot;, the staff sign-in link and Call 112) use the browser&#x27;s thin default focus outline; the app draws its own outline only for buttons and fields.</li><li data-k="acc.gap.1">The app&#x27;s closed panels (Quick form, notices, chat) are parked off-screen but can still be reached with the Tab key; in our test 33 of the first 60 tab stops were inside them.</li><li data-k="acc.gap.2">Automatic testing (axe) found in the app: the notices and Quick form panels have no accessible name, some text on Home has low colour contrast, some content is outside landmarks, some screens have no main heading, and the timeline&#x27;s spoken name does not match its visible text.</li><li data-k="acc.gap.3">The text fields in the Quick form are about 38 pixels high and its checkboxes are 13 pixels wide; both are smaller than 44 pixels.</li><li data-k="acc.gap.4">With JavaScript off, these information pages show in Marathi; use the language link at the top for another language.</li><li data-k="acc.gap.5">We have not tested with screen readers, on real phones or with real users. Large text uses CSS &quot;zoom&quot; and was tested only in Chrome.</li></ul>
+<h2 id="help" data-k="acc.h.help">How to ask for help</h2>
+<p class="ph-row"><span class="ph-l" data-k="lbl.acccontact">Accessibility contact:</span> <span class="ph" data-cfg="accessibilityContact">To be supplied by the team</span></p>
+</main>
+<footer class="pg-foot"><div class="pg-in">
+<nav aria-labelledby="ft-t"><h2 class="sr" id="ft-t" data-k="footnav">Information pages</h2><ul class="ftl"><li><a href="/about" data-k="p.about">About</a></li><li><a href="/how-it-works" data-k="p.how">How it works</a></li><li><a href="/help" data-k="p.help">Help and FAQ</a></li><li><a href="/contact" data-k="p.contact">Contact and emergency</a></li><li><a href="/privacy" data-k="p.privacy">Privacy</a></li><li><a href="/terms" data-k="p.terms">Terms of use</a></li><li><a href="/accessibility" data-k="p.access">Accessibility</a></li><li><a href="/staff" data-k="staff">Officer or admin? Staff sign-in</a></li></ul></nav>
+<p class="ft-sos"><a href="tel:112" data-k="sos.line">In an emergency, call 112</a></p>
+</div></footer>
+<p class="sr" id="live" role="status"></p>
+<script src="/static/pages/js/site-config.js?v=1"></script>
+<script src="/static/pages/js/pages-content.js?v=1"></script>
+<script src="/static/pages/js/pages.js?v=1"></script>
+</body>
+</html>

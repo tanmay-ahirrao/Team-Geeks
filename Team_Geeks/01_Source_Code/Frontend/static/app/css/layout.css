@@ -1,0 +1,46 @@
+/* Wider screens (v27.5, Track 4). Phones (below 600px) use none of this.
+   600-899px: the same single column, wider (720px).
+   900px and up: top navigation in a blue bar, content up to 1200px, two columns on Home and My complaints.
+   Rules here that fight accessibility.css (loaded after this file) use body> or an id so they still win. */
+@media (min-width:600px) and (max-width:899px){
+ body,#bg,#top,#lgw,nav,#chat,#auth,#np,#qf,#lp{max-width:720px}
+}
+@media (min-width:900px){
+ /* frame */
+ body{max-width:1200px;padding-bottom:48px}
+ #bg{display:none}
+ #top{max-width:1200px;height:64px;padding:0 24px;gap:12px;color:#fff;background:none;z-index:20}
+ #top::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);background:var(--blue);box-shadow:0 1px 0 rgba(255,255,255,.12);z-index:-1}
+ #lgw{max-width:1200px}
+ #pill3{display:grid;width:260px;flex:none}
+ .hero .pill,#lgph{display:none}
+ /* top navigation: the same four buttons as the phone's bottom bar, to the right of the logo */
+ body>nav{--navx:210px;top:0;bottom:auto;max-width:1200px;height:64px;padding:0 24px 0 var(--navx);background:none;border:0;display:flex;align-items:stretch;gap:2px;pointer-events:none}
+ body>nav b{display:none}
+ body>nav button{pointer-events:auto;flex-direction:row;justify-content:center;align-items:center;gap:8px;min-height:64px;padding:0 12px;font-size:15px;white-space:nowrap;color:rgba(255,255,255,.9);overflow-wrap:normal}
+ body>nav button span{max-height:none;overflow:visible}
+ body>nav button:hover{color:#fff}
+ body>nav button.on{color:#fff;box-shadow:inset 0 -3px 0 #7be0b8}
+ body>nav svg{width:20px;height:20px}
+ /* 900-1099px: no icons in the bar and a narrower language switch, so the four labels never touch it */
+ @media (max-width:1099px){#pill3{width:220px}body>nav{gap:0}body>nav button{padding:0 9px;font-size:14px}body>nav svg{display:none}}
+ /* content width */
+ .pad{max-width:1200px;margin:0 auto;padding:96px 24px 32px}
+ /* Home: blue band with the heading and the two actions side by side, then two columns of cards */
+ .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);column-gap:56px;min-height:0;padding:112px 24px 56px;background:var(--blue);box-shadow:0 0 0 100vmax var(--blue);clip-path:inset(0 -100vmax -1px);will-change:auto}
+ .hero h1{grid-column:1;grid-row:1;align-self:end;margin:0;font-size:clamp(34px,3.6vw,46px);max-width:20ch}
+ .hero p{grid-column:1;grid-row:2;align-self:start;margin:14px 0 0;font-size:18px;max-width:52ch}
+ .hero .btn{grid-column:2;margin:0}
+ #bReg{grid-row:1;align-self:end;margin-bottom:6px}#bTrk{grid-row:2;align-self:start;margin-top:6px}
+ .sheet{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:0 24px;align-items:start;margin-top:0;border-radius:0;padding:32px 24px 24px;min-height:0}
+ .hc{display:flex;flex-direction:column;min-width:0}
+ /* My complaints: the list on the left, the selected complaint on the right */
+ #v1 .pad{display:grid;grid-template-columns:minmax(260px,360px) minmax(0,1fr);grid-template-rows:auto 1fr auto auto;column-gap:24px;align-items:start}
+ #hiT{grid-column:1;grid-row:1}#lst{grid-column:1;grid-row:2}
+ #tlCard{grid-column:2;grid-row:1/span 2}#qz{grid-column:2;grid-row:3}#disp{grid-column:2;grid-row:4}
+ /* Reports, Settings */
+ #rep{grid-template-columns:repeat(3,1fr)}
+ #v3 .pad>.card{max-width:720px}
+ /* dialogs stay bottom sheets, a little wider */
+ #chat,#auth,#np,#qf,#lp{max-width:560px}
+}

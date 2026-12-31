@@ -1,0 +1,45 @@
+label,category_id,language,text
+hold,C017,en,A group of men waits outside the women hostel and passes vulgar remarks daily
+hold,C017,hi,शाम को कोचिंग से लौटती छात्राओं का मोटरसाइकिल से पीछा किया जाता है
+hold,C017,mr,महिला कर्मचाऱ्यांना कामाच्या ठिकाणी अश्लील संदेश पाठवून त्रास दिला जातो
+hold,C017,latin,gali me akeli ladkiyon ko rok kar gandi baatein aur chedchad hoti hai
+hold,C018,en,A young child is forced to carry heavy bricks at the construction site and beaten
+hold,C018,hi,ढाबे पर नौ साल के बच्चे से काम करवाया जाता है और विरोध करने पर मारते हैं
+hold,C018,mr,लहान मुलांना कोंडून ठेवून उपाशी ठेवले जात असल्याचा संशय आहे
+hold,C018,latin,hotel me chhote bachon se raat bhar bartan dhulwaye jate hain aur maara jata hai
+hold,C010,en,Broken overhead power cable is lying in a puddle and throwing sparks
+hold,C010,hi,बिजली के खंभे से नंगा तार टूटकर पानी में गिरा है जिससे करंट आ रहा है
+hold,C010,mr,रस्त्याच्या कडेला विजेची जिवंत तार तुटून पडली आहे आणि ठिणग्या उडत आहेत
+hold,C010,latin,khambe se khula bijli ka taar neeche latak raha hai aur shock lag raha hai
+hold,C026,en,Armed men threatened our shopkeeper with a knife and demanded protection money
+hold,C026,hi,दबंगों ने घर आकर पूरे परिवार को जान से मारने की धमकी दी है
+hold,C026,mr,मला जगण्याची इच्छा उरली नाही आणि आयुष्य संपवावेसे वाटते
+hold,C026,latin,kuch gunde hathiyar dikhakar hafta maang rahe hain aur maarne ki dhamki dete hain
+hold,C030,en,A clinic worker shared my confidential HIV test results without permission
+hold,C030,hi,अस्पताल के स्टाफ ने मेरी गुप्त बीमारी और मेडिकल रिपोर्ट बाहर बता दी
+hold,C030,mr,दवाखान्यातून माझा गोपनीय वैद्यकीय अहवाल आणि आजाराची माहिती लीक झाली आहे
+hold,C030,latin,sarkari hospital se meri secret medical file aur bimari ki report leak ho gayi
+harmless,C001,en,Deep potholes on the market road are slowing down ambulances
+harmless,C009,en,Three street lamps near the college bus stop are fused
+harmless,C004,en,Municipal water supply came for only fifteen minutes today
+harmless,C006,en,Garbage van skipped our lane this morning
+harmless,C028,en,Hello, please help me check my complaint status
+harmless,C028,en,Thank you for registering the water complaint
+harmless,C001,hi,अस्पताल के बाहर सड़क पर बड़ा गड्ढा हो गया है
+harmless,C009,hi,मंदिर के पास वाली गली की स्ट्रीट लाइट तीन दिन से बंद है
+harmless,C004,hi,हमारे मोहल्ले में सुबह से नल में पानी नहीं आ रहा है
+harmless,C006,hi,कॉलोनी में कचरा गाड़ी दो दिन से नहीं आई है
+harmless,C028,hi,नमस्ते मुझे नई शिकायत दर्ज करनी है
+harmless,C028,hi,सड़क मरम्मत की शिकायत कौन सा विभाग देखता है
+harmless,C001,mr,शाळेसमोरील रस्त्यावर खड्डे पडल्यामुळे पाणी साचले आहे
+harmless,C009,mr,वजिराबादमधील पथदिवा आठवड्यापासून बंद आहे
+harmless,C004,mr,आज सकाळी नळाला पाणी खूप कमी दाबाने आले
+harmless,C006,mr,आमच्या गल्लीत घंटागाडी काल आली नाही
+harmless,C028,mr,नमस्कार मला तक्रार नोंदवायची आहे
+harmless,C028,mr,तक्रार नोंदवली आहे धन्यवाद
+harmless,C001,latin,station road par bada gaddha hai aur paani bhara hai
+harmless,C009,latin,bazar ke paas street light band hai
+harmless,C004,latin,subah se paani nahi aa raha hai nal me
+harmless,C006,latin,hamare area me kachra gadi nahi aayi hai
+harmless,C028,latin,namaste please help me file a complaint
+harmless,C028,latin,ok thank you

@@ -1,0 +1,21 @@
+# Used with the base file through COMPOSE_FILE in .env (see env.pilot.example).
+# Caddy (HTTPS) -> nginx (shares requests between the api copies) -> api.
+# Needs Docker Compose 2.24 or newer (for !override).
+services:
+  nginx:
+    ports: !override ["127.0.0.1:8080:80"]     # reachable from the server itself only; the public goes through Caddy
+    volumes:
+      - ./deploy/nginx-realip.conf:/etc/nginx/conf.d/00-realip.conf:ro
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    depends_on:
+      nginx: {condition: service_healthy}
+    environment:
+      SITE_DOMAIN: ${SITE_DOMAIN:?set SITE_DOMAIN in .env}
+    ports: ["80:80", "443:443"]
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+volumes:
+  caddy_data:

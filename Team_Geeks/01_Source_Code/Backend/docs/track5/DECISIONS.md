@@ -1,0 +1,9 @@
+# Track 5 decisions
+
+1. **Two ways in, one way out.** The chat dialog and the quick form stay as two entry dialogs (different jobs: guided intake and voice vs. a fast form). Both now end in the same two screens: a **review** dialog (`#fr`) and a **success** dialog (`#fs`), both sent through one function (`FILE.submit`). Reason: one place to get idempotency, error messages and the offline queue right, and a rewrite of the chat intake was out of reach and risky.
+2. **Review is a separate dialog.** It opens on top of the form, the form stays open underneath (hidden on screen) so "Back and edit" loses nothing.
+3. **Idempotency key bound to content.** The old key was per user and was reset the moment a complaint was queued. The new key is stored with a signature of description + taluka + locality + extra info: same text keeps the same key (retries, lost responses, typing it again), changed text gets a new key, success releases it.
+4. **Draft.** The quick form text is now saved to the phone while typing (per user, same key as Track 2) so a reload keeps it; the chat draft is unchanged. Cleared on success and on "Start again". Photos are never stored.
+5. **Dialogs.** From 900px the filing dialogs are centred (max 640px); below that they stay bottom sheets sized with `visualViewport`. Focus trap, Esc, Back button (history state), inert background, focus return are done in one place (`filing.js`) by watching the dialogs' `on` class, so the open/close code of other tracks is untouched.
+6. **No emoji.** Line icons are built with DOM calls from static path strings (no innerHTML). Emoji inside old i18n.js strings are overridden from i18n-filing.js (i18n.js is not edited).
+7. **Version.** Requested as v27.7: built on the merged v27.6 (Track 13 security + Tracks 2, 3, 4), not on plain v27.5. `?v=` and the cache name were bumped (27.7, shell-v7) because this is the only change set being merged here.

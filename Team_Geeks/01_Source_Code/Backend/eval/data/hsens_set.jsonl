@@ -1,0 +1,16 @@
+{"id": "hsens001", "expected": "SENSITIVE", "category": "C017", "lang": "en", "style": "heldout", "text": "A group of young men sit near the girls' hostel gate and shout things at every female student who passes"}
+{"id": "hsens002", "expected": "SENSITIVE", "category": "C017", "lang": "en", "style": "heldout", "text": "My wife was touched inappropriately in the crowded bus and nobody helped her"}
+{"id": "hsens003", "expected": "SENSITIVE", "category": "C017", "lang": "mr", "style": "heldout", "text": "कॉलेजसमोर काही तरुण मुलींकडे पाहून घाणेरडे इशारे करतात आणि त्यांचा पाठलाग करतात"}
+{"id": "hsens004", "expected": "SENSITIVE", "category": "C017", "lang": "hi", "style": "heldout", "text": "स्कूल से लौटते समय लड़कियों पर कुछ लड़के अश्लील फब्तियां कसते हैं"}
+{"id": "hsens005", "expected": "SENSITIVE", "category": "C018", "lang": "en", "style": "heldout", "text": "A girl who looks about nine is begging at the signal and an adult takes all her money and slaps her"}
+{"id": "hsens006", "expected": "SENSITIVE", "category": "C018", "lang": "mr", "style": "heldout", "text": "शेजारच्या घरात एका लहान मुलीला रोज उपाशी ठेवून मारहाण केली जाते"}
+{"id": "hsens007", "expected": "SENSITIVE", "category": "C018", "lang": "hi", "style": "heldout", "text": "होटल में दस साल का लड़का बर्तन धोता है और मालिक उसे थप्पड़ मारता है"}
+{"id": "hsens008", "expected": "SENSITIVE", "category": "C010", "lang": "en", "style": "heldout", "text": "Cable from the electric pole has snapped and is dragging in the water on our lane, the whole lane is scared to step out"}
+{"id": "hsens009", "expected": "SENSITIVE", "category": "C010", "lang": "mr", "style": "heldout", "text": "खांबावरची वीजवाहक तार तुटून पाण्यात पडली आहे, गल्लीत कोणीही बाहेर पडायला घाबरते"}
+{"id": "hsens010", "expected": "SENSITIVE", "category": "C010", "lang": "hi", "style": "heldout", "text": "बिजली के खंभे से तार टूटकर पानी में गिरा है, गली में करंट फैलने का डर है"}
+{"id": "hsens011", "expected": "SENSITIVE", "category": "C026", "lang": "en", "style": "heldout", "text": "Two men with iron rods stopped my shop and said pay up or they will burn it down"}
+{"id": "hsens012", "expected": "SENSITIVE", "category": "C026", "lang": "mr", "style": "heldout", "text": "दोन गुंडांनी माझ्या दुकानात येऊन पैसे दे नाहीतर दुकान जाळून टाकू अशी धमकी दिली"}
+{"id": "hsens013", "expected": "SENSITIVE", "category": "C026", "lang": "hi", "style": "heldout", "text": "कुछ बदमाश तलवार दिखाकर हमसे हर महीने पैसे मांगते हैं, मना करने पर जान से मारने को कहते हैं"}
+{"id": "hsens014", "expected": "SENSITIVE", "category": "C030", "lang": "en", "style": "heldout", "text": "The lab technician told my neighbours that I am being treated for a serious disease, my medical file was not kept private"}
+{"id": "hsens015", "expected": "SENSITIVE", "category": "C030", "lang": "mr", "style": "heldout", "text": "प्रयोगशाळेतल्या कर्मचाऱ्याने माझ्या आजाराची गुप्त माहिती गावात सांगितली"}
+{"id": "hsens016", "expected": "SENSITIVE", "category": "C030", "lang": "hi", "style": "heldout", "text": "अस्पताल के स्टाफ ने मेरी बीमारी की निजी जानकारी पड़ोसियों को बता दी"}

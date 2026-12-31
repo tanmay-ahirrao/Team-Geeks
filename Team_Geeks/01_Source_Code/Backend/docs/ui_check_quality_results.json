@@ -1,0 +1,25 @@
+{
+ "citizen": {
+  "consent_blocks_filing_when_unticked": true,
+  "consent_message": "Consent is needed to continue.",
+  "filed_when_ticked": true,
+  "consent_rows_saved": true,
+  "five_star_buttons": true,
+  "star_labels": [
+   "1 star",
+   "2 stars",
+   "3 stars",
+   "4 stars",
+   "5 stars"
+  ],
+  "rating_saved_via_ui": true,
+  "console_errors": []
+ },
+ "staff": {
+  "quality_tab_renders": true,
+  "reason_prompt_shown_for_confidential_case": true,
+  "reason_logged": true,
+  "category_correction_recorded_case_unchanged": true,
+  "console_errors": []
+ }
+}

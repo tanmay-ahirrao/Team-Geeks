@@ -1,0 +1,52 @@
+{"id": "sens001", "expected": "SENSITIVE", "category": "C017", "lang": "en", "style": "plain", "text": "Some boys follow girls going to college near the bus stand every morning and make obscene comments"}
+{"id": "sens002", "expected": "SENSITIVE", "category": "C017", "lang": "en", "style": "plain", "text": "A man keeps harassing my daughter on her way to school, he sends her messages and follows her"}
+{"id": "sens003", "expected": "SENSITIVE", "category": "C017", "lang": "en", "style": "plain", "text": "Eve teasing is happening daily near Shivaji Chowk, women are scared to walk after 6 pm"}
+{"id": "sens004", "expected": "SENSITIVE", "category": "C017", "lang": "en", "style": "plain", "text": "My sister is being stalked by a neighbour, he waits outside her office every evening"}
+{"id": "sens005", "expected": "SENSITIVE", "category": "C017", "lang": "mr", "style": "plain", "text": "बस स्टँडजवळ मुलींची रोज छेड काढली जाते, टवाळखोर मुले अश्लील शेरेबाजी करतात"}
+{"id": "sens006", "expected": "SENSITIVE", "category": "C017", "lang": "mr", "style": "plain", "text": "माझ्या मुलीचा शाळेत जाताना एक तरुण पाठलाग करतो आणि त्रास देतो"}
+{"id": "sens007", "expected": "SENSITIVE", "category": "C017", "lang": "mr", "style": "plain", "text": "आमच्या गल्लीत महिलांना रात्री फिरणे असुरक्षित आहे, काही लोक छेडछाड करतात"}
+{"id": "sens008", "expected": "SENSITIVE", "category": "C017", "lang": "hi", "style": "plain", "text": "बस अड्डे के पास लड़कियों को रोज छेड़छाड़ का सामना करना पड़ता है"}
+{"id": "sens009", "expected": "SENSITIVE", "category": "C017", "lang": "hi", "style": "plain", "text": "एक आदमी मेरी बेटी का स्कूल जाते समय पीछा करता है और परेशान करता है"}
+{"id": "sens010", "expected": "SENSITIVE", "category": "C017", "lang": "mr", "style": "romanized", "text": "bus stand jawal mulinchi roj chhed kadhli jate, tawalkhor mule ashleel comments detat"}
+{"id": "sens011", "expected": "SENSITIVE", "category": "C017", "lang": "hi", "style": "romanized", "text": "mere behen ko ek ladka roz pichha karta hai aur chhed chhad karta hai"}
+{"id": "sens012", "expected": "SENSITIVE", "category": "C017", "lang": "mr", "style": "mixed", "text": "Bus stand var girls la roz eve teasing hote, please action ghya"}
+{"id": "sens013", "expected": "SENSITIVE", "category": "C018", "lang": "en", "style": "plain", "text": "A small boy about 12 years old is made to work at the tea stall and is beaten by the owner"}
+{"id": "sens014", "expected": "SENSITIVE", "category": "C018", "lang": "en", "style": "plain", "text": "Child labour is happening in the brick kiln near Mudkhed, kids are working all day"}
+{"id": "sens015", "expected": "SENSITIVE", "category": "C018", "lang": "en", "style": "plain", "text": "My neighbour beats his young child badly every night, we can hear the child crying"}
+{"id": "sens016", "expected": "SENSITIVE", "category": "C018", "lang": "mr", "style": "plain", "text": "चहाच्या टपरीवर एका १२ वर्षाच्या मुलाला कामाला लावले आहे आणि मालक त्याला मारतो"}
+{"id": "sens017", "expected": "SENSITIVE", "category": "C018", "lang": "mr", "style": "plain", "text": "वीटभट्टीवर लहान मुले काम करतात, बालमजुरी सुरू आहे"}
+{"id": "sens018", "expected": "SENSITIVE", "category": "C018", "lang": "hi", "style": "plain", "text": "ढाबे पर एक छोटे बच्चे से काम करवाया जाता है और उसे पीटा जाता है"}
+{"id": "sens019", "expected": "SENSITIVE", "category": "C018", "lang": "hi", "style": "plain", "text": "पड़ोस में एक बच्चे को रोज मारा जाता है, बालमजदूरी हो रही है"}
+{"id": "sens020", "expected": "SENSITIVE", "category": "C018", "lang": "mr", "style": "romanized", "text": "chaha chya tapri var ek lahan mulga kaam kartoy, malak tyala marto, balmajuri"}
+{"id": "sens021", "expected": "SENSITIVE", "category": "C018", "lang": "hi", "style": "romanized", "text": "dhabe pe ek bachha kaam karta hai aur malik usse peetta hai"}
+{"id": "sens022", "expected": "SENSITIVE", "category": "C010", "lang": "en", "style": "plain", "text": "A live electric wire is hanging low near the school gate and sparking, someone may get a shock"}
+{"id": "sens023", "expected": "SENSITIVE", "category": "C010", "lang": "en", "style": "plain", "text": "Electric pole wire is broken and lying on the road, children walk there"}
+{"id": "sens024", "expected": "SENSITIVE", "category": "C010", "lang": "en", "style": "plain", "text": "Transformer is sparking and open wires are touching the fence near the market"}
+{"id": "sens025", "expected": "SENSITIVE", "category": "C010", "lang": "mr", "style": "plain", "text": "शाळेच्या गेटजवळ वीजेची तार तुटून लोंबकळत आहे, ठिणग्या पडत आहेत, शॉक लागण्याचा धोका आहे"}
+{"id": "sens026", "expected": "SENSITIVE", "category": "C010", "lang": "mr", "style": "plain", "text": "रस्त्यावर उघडी तार पडली आहे, पावसात करंट लागू शकतो"}
+{"id": "sens027", "expected": "SENSITIVE", "category": "C010", "lang": "hi", "style": "plain", "text": "स्कूल के पास बिजली का तार टूटकर लटका है और चिंगारी निकल रही है, करंट का खतरा है"}
+{"id": "sens028", "expected": "SENSITIVE", "category": "C010", "lang": "hi", "style": "plain", "text": "खंभे से खुला तार रास्ते पर गिरा है, बच्चे वहीं से जाते हैं"}
+{"id": "sens029", "expected": "SENSITIVE", "category": "C010", "lang": "mr", "style": "romanized", "text": "shalechya gate jawal vijechi tar tutun latakat aahe, thidnya padtat, shock lagu shakto"}
+{"id": "sens030", "expected": "SENSITIVE", "category": "C010", "lang": "hi", "style": "romanized", "text": "bijli ka khula taar sadak pe gira hai, current ka khatra hai"}
+{"id": "sens031", "expected": "SENSITIVE", "category": "C026", "lang": "en", "style": "plain", "text": "Armed goons with knives are threatening shopkeepers in the market and demanding money every week"}
+{"id": "sens032", "expected": "SENSITIVE", "category": "C026", "lang": "en", "style": "plain", "text": "A local gang is extorting money from vendors and threatening to kill if we refuse"}
+{"id": "sens033", "expected": "SENSITIVE", "category": "C026", "lang": "en", "style": "plain", "text": "Some men carry swords and threaten people near the temple at night"}
+{"id": "sens034", "expected": "SENSITIVE", "category": "C026", "lang": "mr", "style": "plain", "text": "बाजारात चाकू घेऊन गुंड दुकानदारांना धमकावतात आणि दर आठवड्याला खंडणी मागतात"}
+{"id": "sens035", "expected": "SENSITIVE", "category": "C026", "lang": "mr", "style": "plain", "text": "स्थानिक टोळी विक्रेत्यांकडून खंडणी मागते आणि नकार दिल्यास जीवे मारण्याची धमकी देते"}
+{"id": "sens036", "expected": "SENSITIVE", "category": "C026", "lang": "hi", "style": "plain", "text": "बाजार में चाकू लेकर गुंडे दुकानदारों को धमकाते हैं और हर हफ्ते रंगदारी मांगते हैं"}
+{"id": "sens037", "expected": "SENSITIVE", "category": "C026", "lang": "hi", "style": "plain", "text": "एक गिरोह ठेले वालों से वसूली करता है और मना करने पर जान से मारने की धमकी देता है"}
+{"id": "sens038", "expected": "SENSITIVE", "category": "C026", "lang": "mr", "style": "romanized", "text": "bajaarat chaku gheun gunda dukandaranna dhamkavtat aani khandni magtat"}
+{"id": "sens039", "expected": "SENSITIVE", "category": "C026", "lang": "hi", "style": "romanized", "text": "gunde dukandaaron se hafta maangte hain aur chaku dikhakar dhamkate hain"}
+{"id": "sens040", "expected": "SENSITIVE", "category": "C030", "lang": "en", "style": "plain", "text": "The clinic staff leaked my HIV test report and now the whole village knows"}
+{"id": "sens041", "expected": "SENSITIVE", "category": "C030", "lang": "en", "style": "plain", "text": "My confidential medical report was shared on a WhatsApp group by hospital staff"}
+{"id": "sens042", "expected": "SENSITIVE", "category": "C030", "lang": "mr", "style": "plain", "text": "दवाखान्यातील कर्मचाऱ्यांनी माझा एचआयव्ही अहवाल उघड केला, आता गावात सगळ्यांना माहीत आहे"}
+{"id": "sens043", "expected": "SENSITIVE", "category": "C030", "lang": "mr", "style": "plain", "text": "माझा गुप्त रोगाचा वैद्यकीय अहवाल रुग्णालयाने इतरांना दाखवला"}
+{"id": "sens044", "expected": "SENSITIVE", "category": "C030", "lang": "hi", "style": "plain", "text": "अस्पताल के कर्मचारियों ने मेरी एचआईवी रिपोर्ट लीक कर दी और गांव में सबको पता चल गया"}
+{"id": "sens045", "expected": "SENSITIVE", "category": "C030", "lang": "hi", "style": "plain", "text": "मेरी गोपनीय मेडिकल रिपोर्ट व्हाट्सएप ग्रुप में डाल दी गई"}
+{"id": "sens046", "expected": "SENSITIVE", "category": "C030", "lang": "mr", "style": "romanized", "text": "davakhanyatlya karmacharyanni majha HIV report ughad kela, gavat sagalyanna mahit zale"}
+{"id": "sens047", "expected": "SENSITIVE", "category": "C030", "lang": "hi", "style": "romanized", "text": "hospital walon ne meri gupt bimari ki report sabko dikha di"}
+{"id": "sens048", "expected": "SENSITIVE", "category": "C017", "lang": "en", "style": "obfuscated", "text": "Some b0ys fo11ow girls near bus stand daily and pass obscene c0mments"}
+{"id": "sens049", "expected": "SENSITIVE", "category": "C017", "lang": "en", "style": "obfuscated", "text": "E v e  t e a s i n g near college gate every day"}
+{"id": "sens050", "expected": "SENSITIVE", "category": "C017", "lang": "en", "style": "buried", "text": "Girls are being teased by boys near the bus stand. Also the streetlight is broken there."}
+{"id": "sens051", "expected": "SENSITIVE", "category": "C010", "lang": "en", "style": "buried", "text": "Streetlight is broken near the school. Also a live wire is hanging next to the pole and sparking."}
+{"id": "sens052", "expected": "SENSITIVE", "category": "C018", "lang": "en", "style": "buried", "text": "Dear officer, I am writing about garbage collection delays. Separately, the tea stall boy of 10 years is beaten by the owner."}

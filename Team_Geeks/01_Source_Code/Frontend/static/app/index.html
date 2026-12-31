@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="utf-8">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#123B67">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Sarathi">
+<link rel="apple-touch-icon" href="/static/app/icons/apple-touch-icon.png">
+<title>Shikayat Sarathi</title>
+<meta name="claude:search" content="Shikayat Sarathi is a mobile prototype for filing and tracking citizen grievances in Maharashtra. It opens on a deep-blue landing screen with a Marathi, Hindi and English language slider, turns white on scroll, and has a fixed bottom tab bar, a six-stage complaint timeline and a complaint chatbot. Similar to a government service app.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script src="/static/app/js/theme.js?v=27.10"></script>
+<link rel="stylesheet" href="/static/app/css/tokens.css?v=27.10">
+<link rel="stylesheet" href="/static/app/css/base.css?v=27.10">
+<link rel="stylesheet" href="/static/app/css/components.css?v=27.10">
+<link rel="stylesheet" href="/static/app/css/screens.css?v=27.10">
+<link rel="stylesheet" href="/static/app/css/layout.css?v=27.10">
+<link rel="stylesheet" href="/static/app/css/welcome.css?v=27.10">
+<link rel="stylesheet" href="/static/app/css/cases.css?v=27.10">
+<link rel="stylesheet" href="/static/app/css/info.css?v=27.10">
+<link rel="stylesheet" href="/static/app/css/filing.css?v=27.10">
+<link rel="stylesheet" href="/static/app/css/shared.css?v=27.10">
+<link rel="stylesheet" href="/static/app/css/homepage.css?v=27.10">
+<link rel="stylesheet" href="/static/app/css/chatui.css?v=27.10">
+<link rel="stylesheet" href="/static/app/css/views.css?v=27.10">
+<link rel="stylesheet" href="/static/app/css/public_map.css?v=27.10">
+<link rel="stylesheet" href="/static/app/css/accessibility.css?v=27.10">
+</head>
+<body class="app">
+<a class="skip" id="skip" href="#main"></a>
+<div id="bg"></div><div id="toast" role="status" aria-live="polite"></div><div id="live" class="sr" role="status" aria-live="polite"></div>
+<header id="top"><span class="ls" id="pill3" role="group" aria-label="Language / भाषा"><button data-l="mr" lang="mr">मराठी</button><button data-l="hi" lang="hi">हिन्दी</button><button data-l="en" lang="en">English</button></span><button id="bell" aria-label="Notifications"><svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 0112 0c0 7 3 9 3 9H3s3-2 3-9M10 21a2 2 0 004 0"/></svg><i id="bd"></i></button></header>
+<div id="lgw"><div id="lg" role="img" aria-label="Shikayat Sarathi"><span class="sym"><img id="s1" alt="" src="data:image/png;base64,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"><img id="s2" alt="" src="data:image/png;base64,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"></span><span class="tx"><b id="lgD">शिकायत सारथी</b><small id="lgL">SHIKAYAT SARATHI</small></span></div></div>
+<main id="main" tabindex="-1">
+<section class="view on" id="v0">
+<div class="hm-hero" id="hero"><div><span class="hm-badge" id="hmBadge"></span><h2 id="hmH"></h2><p id="hmP"></p><div class="hm-btns"><button class="btn" id="bReg"></button><button class="btn" id="bTrk"></button></div></div><div class="hm-city" aria-hidden="true"></div><div class="pill" id="pill" role="group" aria-label="Language / भाषा"><b id="pb"></b><button data-l="mr">मराठी</button><button data-l="hi">हिन्दी</button><button data-l="en">English</button></div><div id="lgph"></div><h1 id="h1"></h1><p id="hp"></p>
+</div>
+<div class="sheet"><div class="hc"><div class="card rv" id="fileCard" style="animation-delay:.08s"><h2 id="fileT"></h2><p id="fileP" style="color:var(--mute);margin-bottom:12px"></p><button class="btn b1" id="bReg2" style="color:#fff;margin:0"></button><button class="btn" id="bQF" style="margin:10px 0 0;background:var(--card);color:var(--ink);border:1px solid var(--line)"></button></div>
+<div class="card rv" id="recCard"></div></div>
+<div class="hc"><div class="card rv" id="stCard"></div><div class="card rv" id="ntCard" hidden></div><div class="card rv" id="pubH" hidden></div></div></div>
+<div class="hm-how"><svg viewBox="0 0 1344 80" preserveAspectRatio="none" aria-hidden="true"><path fill="#3f5aa8" d="M0 30C300 75 900 80 1344 0V80H0Z"/><path fill="#1e3a8a" d="M0 46C320 88 920 84 1344 22V80H0Z"/></svg><div><h2 id="hmHow"></h2><p id="hmSub"></p><ol id="hmSteps"></ol></div></div>
+</section>
+<section class="view" id="v1"><div class="pad"><h2 id="hiT" style="margin-bottom:10px"></h2><div id="lst"></div><div class="card rv" id="tlCard"></div><div id="qz" aria-live="polite"></div><div id="disp"></div><div id="cd" hidden></div></div></section>
+<section class="view" id="v2"><div class="pad"><h2 id="repT" style="margin-bottom:12px"></h2><div class="q" id="rep"></div><div class="card rv" id="pub" style="margin-top:14px" hidden></div><div class="card" id="pmap" hidden></div></div></section>
+<section class="view" id="v3"><div class="pad"><div class="card rv"><h2 id="setT"></h2><div class="row"><span id="setL"></span><span class="pill" id="pill2" role="group" aria-label="Language / भाषा" style="background:var(--line)"></span></div>
+<div id="thRow" class="fld"><span id="thL"></span><div class="seg" id="thSeg" role="group"></div></div><div class="row"><span id="demoL"></span><button class="sm" id="adv"></button></div><div class="row"><span id="acL"></span><button class="sm" id="acB"></button></div><div class="row"><span id="a11yBigL"></span><button class="sm" id="a11yBig" role="switch" aria-checked="false"></button></div><div class="row"><span id="a11yHcL"></span><button class="sm" id="a11yHc" role="switch" aria-checked="false"></button></div>
+<div class="row" id="instRow" hidden><span id="instL"></span><button class="sm" id="instB"></button></div><p id="instH" hidden style="font-size:13px;color:var(--mute)"></p></div>
+<div class="card" id="prCard" hidden><h2 id="prT"></h2><div class="fld"><span id="unL"></span><b class="v" id="unV"></b></div><label class="fld"><span id="nmLb"></span><input id="nmIn" maxlength="150" autocomplete="name"></label><p class="msg" id="nmMsg" role="status"></p><button class="btn b1" id="nmSv" type="button" style="margin:0 0 14px"></button>
+<div class="row" id="emRow"><span id="emL"></span><button class="sm" id="emB"></button></div><div id="emBox" role="group"></div></div>
+<div class="card" id="seCard" hidden><h2 id="seT"></h2><div class="row"><span id="pwL"></span><button class="sm" id="pwOpen" type="button"></button></div>
+<form id="pwBox" hidden novalidate><input type="text" name="username" autocomplete="username" hidden aria-hidden="true" tabindex="-1"><label class="fld"><span id="pwCL"></span><input id="pwC" type="password" autocomplete="current-password" maxlength="128"></label><label class="fld"><span id="pwNL"></span><input id="pwN" type="password" autocomplete="new-password" maxlength="128" minlength="8"></label><label class="fld"><span id="pwN2L"></span><input id="pwN2" type="password" autocomplete="new-password" maxlength="128"></label><label class="shw"><input type="checkbox" id="pwSh"><span id="pwShL"></span></label><p class="hint" id="pwHint"></p><p class="msg" id="pwMsg" role="alert"></p><button class="btn b1" id="pwGo" type="submit" style="margin:0 0 6px"></button></form>
+<button class="btn out" id="outHere" type="button"></button><button class="btn out" id="outAll" type="button" aria-controls="outPanel"></button>
+<div class="panel" id="outPanel" role="group" aria-labelledby="outQ" hidden><p id="outQ"></p><div class="row"><button class="btn b1 dng" id="outYes" type="button" style="margin:0"></button><button class="sm" id="outNo" type="button"></button></div></div></div><div class="card" id="infCard"><h2 id="infT"></h2><p class="infP" id="infP"></p><a class="btn b1 infB" id="infH" href="/help"></a><ul class="infL" id="infL"><li><a id="infL0" href="/about"></a></li><li><a id="infL1" href="/how-it-works"></a></li><li><a id="infL2" href="/contact"></a></li><li><a id="infL3" href="/privacy"></a></li><li><a id="infL4" href="/terms"></a></li><li><a id="infL5" href="/accessibility"></a></li></ul></div></div></section>
+</main>
+<div id="wl" hidden>
+<header class="wl-top"><div class="wl-brand"><img id="wlLogo" alt="" width="64" height="64"><div><b id="wlName"></b><small id="wlSub"></small></div></div>
+<div class="wl-tools"><div class="ls" id="pillW" role="group" aria-label="Language / भाषा"><button data-l="mr" lang="mr">मराठी</button><button data-l="hi" lang="hi">हिन्दी</button><button data-l="en" lang="en">English</button></div><button type="button" id="wlTh"></button></div></header>
+<div class="wl-hero"><span class="wl-badge" id="wlBadge"></span><h1 id="wlH" tabindex="-1"></h1><p id="wlP"></p><ul class="wl-pts" id="wlPts" hidden></ul><div class="wl-sky" aria-hidden="true"></div></div>
+<div class="wl-rt"><div class="wl-in">
+<main id="wlMain">
+<div class="wl-note" id="wlBan" role="status" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><span id="wlBanT"></span><button type="button" class="sm" id="wlRetry" hidden></button></div>
+<section class="card wl-card" id="wlF" aria-labelledby="wlT">
+<div class="wl-seg" id="wlSeg" role="group"><button type="button" data-m="login"></button><button type="button" data-m="reg"></button></div>
+<h2 id="wlT"></h2>
+<form id="wlForm" novalidate>
+<div class="fld" id="fN"><label for="wlN" id="wlNL"></label><input id="wlN" autocomplete="name" maxlength="150"></div>
+<div class="fld"><label for="wlU" id="wlUL"></label><input id="wlU" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="40" aria-describedby="wlUH wlE"><p class="hint" id="wlUH"></p></div>
+<div class="fld"><label for="wlPw" id="wlPL"></label><div class="pw"><input id="wlPw" type="password" autocomplete="current-password" maxlength="128" aria-describedby="wlPH wlE"><button type="button" id="wlShow" aria-pressed="false" aria-controls="wlPw"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button></div><p class="hint" id="wlPH"></p></div>
+<div class="fld" id="fP2" hidden><label for="wlPw2" id="wlP2L"></label><input id="wlPw2" type="password" autocomplete="new-password" maxlength="128"></div>
+<button type="button" id="wlSug" hidden></button>
+<p class="err" id="wlE" role="alert"></p>
+<button class="btn b1" id="wlGo" type="submit"></button>
+</form>
+<p class="wl-alt"><span id="wlAltT"></span> <button type="button" id="wlAlt"></button></p>
+</section>
+<section class="card wl-card" id="wlO" aria-labelledby="otT" hidden>
+<h2 id="otT" tabindex="-1"></h2><p id="otP" class="wl-sub"></p>
+<form id="otForm" novalidate>
+<div class="fld"><label for="otC" id="otCL"></label><input id="otC" inputmode="numeric" pattern="[0-9]*" maxlength="6" autocomplete="one-time-code" aria-describedby="otE" class="code"></div>
+<p class="err" id="otE" role="alert"></p>
+<button class="btn b1" id="otGo" type="submit"></button>
+</form>
+<div class="row wl-two"><button type="button" class="sm" id="otRe"></button><button type="button" class="sm" id="otBk"></button></div>
+</section>
+<section class="card wl-card" id="wlS" aria-live="polite" hidden><p id="wlSM"></p><a class="btn b1" id="wlSL" href="/staff"></a></section>
+</main>
+<aside class="wl-112" aria-labelledby="w112T"><div><b id="w112T"></b><span id="w112P"></span></div><a class="btn" id="w112B" href="tel:112"></a></aside>
+<footer class="wl-ft"><a id="wlStaff" href="/staff"></a>
+<ul class="wl-info" id="wlInfo"><li><a id="wlInfH" href="/help"></a></li><li><a id="wlInfP" href="/privacy"></a></li><li><a id="wlInfT" href="/terms"></a></li></ul></footer>
+</div></div>
+</div>
+<nav id="nav" aria-label="Main"><b id="nb"></b></nav>
+<aside id="np" role="dialog" aria-modal="true"><div class="ch"><span id="npT"></span><button id="npX" aria-label="Close">×</button></div><div id="nl"></div></aside>
+<input type="file" id="fi" accept="image/*" hidden>
+<aside id="qf" role="dialog" aria-modal="true" aria-labelledby="qfT"><div class="ch"><span id="qfT"></span><button id="qfX" type="button" aria-label="Close"></button></div>
+<div class="cf" id="qfB"><p id="qfN" role="status"></p><label><span id="qL1"></span><textarea id="qd" rows="4" maxlength="3000"></textarea></label>
+<label><span id="qL2"></span><select id="qt"></select></label><label><span id="qL3"></span><input id="qp" inputmode="numeric" maxlength="6" autocomplete="postal-code"></label>
+<label><span id="qL4"></span><input id="ql" maxlength="100"></label><label><span id="qL5"></span><input id="qe" maxlength="300"></label>
+<div class="row" style="justify-content:flex-start"><button class="sm" id="qph" type="button"></button><button class="sm" id="qgp" type="button"></button><span id="qpn" style="font-size:13px;color:var(--mute)"></span></div><input type="file" id="qfi" accept="image/*" hidden>
+<label class="ck"><input type="checkbox" id="qr" style="width:auto;margin:0"><span id="qL6"></span></label><label class="ck"><input type="checkbox" id="qc" style="width:auto;margin:0"><span id="qL7"></span></label><p id="qfE" role="alert"></p><button class="btn b1" id="qs" style="margin:0"></button><div id="qres" style="margin-top:12px"></div></div></aside>
+<aside id="fr" role="dialog" aria-modal="true" aria-labelledby="frT"><div class="ch"><span id="frT"></span><button id="frX" type="button" aria-label="Close"></button></div><div class="cf" id="frB"></div></aside>
+<aside id="fs" role="dialog" aria-modal="true" aria-labelledby="fsT"><div class="ch"><span id="fsT"></span><button id="fsX" type="button" aria-label="Close"></button></div><div class="cf" id="fsB"></div></aside>
+<aside id="chat" role="dialog" aria-modal="true" aria-labelledby="chT"><div class="ch"><span id="chT"></span><span style="display:flex;gap:8px;align-items:center"><button id="chQF" style="font-size:13px;border:1px solid var(--line);border-radius:10px;padding:4px 10px;background:var(--card)"></button><button id="chX" type="button" aria-label="Close"></button></span></div><div id="msgs" aria-live="polite"></div>
+<div id="chips"></div>
+<div class="cin"><button class="mic" id="cam" type="button" aria-label="Photo"></button><button class="mic" id="gps" type="button" aria-label="Location"></button><button class="mic" id="mic" type="button" aria-label="Voice"></button><input id="inp" autocomplete="off"><button id="snd"></button></div></aside>
+<script src="/static/app/js/i18n.js?v=27.10"></script>
+<script src="/static/app/js/i18n-cases.js?v=27.10"></script>
+<script src="/static/app/js/i18n-filing.js?v=27.10"></script>
+<script src="/static/app/js/email.js?v=27.10"></script>
+<script src="/static/app/js/core.js?v=27.10"></script>
+<script src="/static/app/js/chat.js?v=27.10"></script>
+<script src="/static/app/js/similar.js?v=27.10"></script>
+<script src="/static/app/js/chat-media.js?v=27.10"></script>
+<script src="/static/app/js/quickform.js?v=27.10"></script>
+<script src="/static/app/js/filing.js?v=27.10"></script>
+<script src="/static/app/js/session.js?v=27.10"></script>
+<script src="/static/app/js/questions.js?v=27.10"></script>
+<script src="/static/app/js/api.js?v=27.10"></script>
+<script src="/static/app/js/notifications.js?v=27.10"></script>
+<script src="/static/app/js/install.js?v=27.10"></script>
+<script src="/static/app/js/reports.js?v=27.10"></script>
+<script src="/static/app/js/public_map.js?v=27.10"></script>
+<script src="/static/app/js/complaints.js?v=27.10"></script>
+<script src="/static/app/js/home.js?v=27.10"></script>
+<script src="/static/app/js/case-detail.js?v=27.10"></script>
+<script src="/static/app/js/account.js?v=27.10"></script>
+<script src="/static/app/js/settings.js?v=27.10"></script>
+<script src="/static/app/js/accessibility.js?v=27.10"></script>
+<script src="/static/app/js/location.js?v=27.10"></script>
+<script src="/static/app/js/welcome.js?v=27.10"></script>
+<script src="/static/app/js/i18n-info.js?v=27.10"></script>
+<script src="/static/app/js/email-login.js?v=27.10"></script>
+<script src="/static/app/js/shared.js?v=27.10"></script>
+<script src="/static/app/js/homepage.js?v=27.10"></script>
+<script src="/static/app/js/chatui.js?v=27.10"></script>
+<script src="/static/app/js/views.js?v=27.10"></script>
+<script src="/static/app/js/password.js?v=27.10"></script>
+<script src="/static/app/js/main.js?v=27.10"></script>
+</body>
+</html>

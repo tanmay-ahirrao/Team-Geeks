@@ -1,0 +1,2 @@
+# Only for the load test on your own computer. Not part of the app image.
+locust>=2.32

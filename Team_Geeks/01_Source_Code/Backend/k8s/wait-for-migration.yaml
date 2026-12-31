@@ -1,0 +1,60 @@
+# api, scheduler and worker have an init container that runs this script. It asks Kubernetes whether
+# the Job "migrate" has succeeded. The account below may only read that one Job.
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: migration-waiter
+  namespace: sarathi
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: read-migrate-job
+  namespace: sarathi
+rules:
+  - apiGroups: ["batch"]
+    resources: ["jobs"]
+    resourceNames: ["migrate"]
+    verbs: ["get"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: read-migrate-job
+  namespace: sarathi
+subjects:
+  - kind: ServiceAccount
+    name: migration-waiter
+    namespace: sarathi
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: read-migrate-job
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: wait-for-migration
+  namespace: sarathi
+data:
+  wait.py: |
+    import json, os, ssl, time, urllib.request
+
+    AUTH = os.environ.get("AUTH_DIR", "/var/run/sarathi-api")
+    API = os.environ.get("API_URL", "https://kubernetes.default.svc")
+    URL = API + "/apis/batch/v1/namespaces/sarathi/jobs/migrate"
+
+    while True:
+        try:
+            ctx = ssl.create_default_context(cafile=AUTH + "/ca.crt")
+            with open(AUTH + "/token") as f:
+                token = f.read().strip()
+            req = urllib.request.Request(URL, headers={"Authorization": "Bearer " + token})
+            with urllib.request.urlopen(req, context=ctx, timeout=5) as resp:
+                if json.load(resp).get("status", {}).get("succeeded", 0) >= 1:
+                    print("Migration succeeded.", flush=True)
+                    break
+            print("Migration not finished yet.", flush=True)
+        except (OSError, ValueError) as exc:
+            print("Cannot read the migrate Job yet:", exc, flush=True)
+        time.sleep(3)

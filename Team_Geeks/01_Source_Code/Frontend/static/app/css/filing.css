@@ -1,0 +1,60 @@
+/* Track 5: filing a complaint. Review and success dialogs, desktop dialogs, banners, counters, voice status.
+   Colour tokens only (tokens.css); dark and high-contrast come from the token blocks. */
+#fr,#fs{position:fixed;left:50%;bottom:0;transform:translate(-50%,105%);width:100%;max-width:480px;height:min(88vh,calc(var(--vvh,100vh) - 8px));z-index:50;background:var(--bg);border-radius:22px 22px 0 0;box-shadow:0 -10px 40px rgba(0,0,0,.3);display:flex;flex-direction:column;transition:transform .3s}
+#fs{z-index:52}
+#qf.hold,#chat.hold{visibility:hidden !important}
+#fr.on,#fs.on{transform:translate(-50%,0)}
+#fr:not(.on),#fs:not(.on){box-shadow:none;visibility:hidden}
+#chat,#qf{height:min(86vh,calc(var(--vvh,100vh) - 8px))}
+#frB,#fsB{padding:12px 16px calc(16px + env(safe-area-inset-bottom,0px));overflow:auto;flex:1;overflow-wrap:anywhere}
+body.fdlg{overflow:hidden}
+body.fdlg::after{content:"";position:fixed;inset:0;background:var(--scrim);z-index:39;pointer-events:none}
+.ch button svg{display:block}
+.cin .mic svg{display:block;margin:auto}
+.fsub{color:var(--mute);margin:0 0 12px;font-size:15px}
+.fcard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:0 0 12px;box-shadow:var(--sh)}
+.fcard h3,#fsB h3{font-size:14px;color:var(--mute);margin:0 0 6px;font-weight:700}
+.fcard p{margin:0 0 4px}
+.fdesc{white-space:pre-wrap;overflow-wrap:anywhere;font-size:16px}
+.fct{font-size:13px;color:var(--mute);margin:4px 0 0}
+.fct.over{color:var(--err);font-weight:700}
+.fsm{font-size:13px;color:var(--mute);margin:4px 0}
+.ferr{color:var(--err);font-weight:600;min-height:22px;margin:6px 0}
+.fact{display:flex;gap:10px;margin-top:10px}
+.fact .btn{flex:1;margin:0}
+.fact.col{flex-direction:column}
+.fph{display:flex;gap:10px;flex-wrap:wrap}
+.fth{position:relative;width:92px;height:92px;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.fth img{width:100%;height:100%;object-fit:cover;display:block}
+.fth button{position:absolute;top:2px;right:2px;min-width:44px;min-height:44px;border:0;border-radius:50%;background:var(--card);color:var(--ink);display:grid;place-items:center;cursor:pointer;opacity:.95;border:1px solid var(--line)}
+.fok{width:56px;height:56px;border-radius:50%;background:var(--mint);color:var(--gtxt);display:grid;place-items:center;margin:4px 0 10px}
+.fok.off{background:var(--ice);color:var(--blue)}
+.flab{font-size:13px;color:var(--mute)}
+.fref{font-size:26px;font-weight:700;letter-spacing:.04em;margin:2px 0 10px;overflow-wrap:anywhere;color:var(--ink)}
+.fnext{margin:6px 0 14px;padding-left:22px}
+.fnext li{margin:3px 0}
+.fbn{padding:10px 16px 0}
+.fkeep,.fpend{background:var(--ice);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 8px}
+.fkeep p{margin:0 0 4px}
+.fpi{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:6px}
+.fpi .fps{flex:1 1 100%;overflow-wrap:anywhere;font-size:14px}
+.fmic{padding:6px 14px;font-size:14px;color:var(--mute)}
+.fmic:empty{display:none}
+.fmic.err{color:var(--err);font-weight:600}
+#fr .ck{display:flex;gap:12px;align-items:flex-start;color:var(--ink);font-size:15px;margin:6px 0 12px}
+#fr .ck input{width:24px;height:24px;margin:1px 0 0;flex:none}
+#fsRef:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:6px}
+#frSim .sj{margin:8px 0}
+.fsimback{margin-top:8px}
+#frSend:disabled{opacity:.7}
+.cin .mic.rec{outline:2px solid var(--err);outline-offset:1px}
+@media (min-width:900px){
+  #chat,#qf,#fr,#fs{top:50%;bottom:auto;left:50%;width:640px;max-width:640px;min-height:360px;max-height:min(86vh,760px);border-radius:18px;box-shadow:0 24px 70px rgba(0,0,0,.35);transform:translate(-50%,-48%) scale(.98);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .2s,transform .2s,visibility 0s .2s}
+  #chat.on,#qf.on,#fr.on,#fs.on{transform:translate(-50%,-50%);opacity:1;visibility:visible;pointer-events:auto;transition:opacity .2s,transform .2s}
+  #chat{height:min(86vh,760px)}#qf{height:auto;max-height:min(90vh,820px)}#fr,#fs{height:auto;max-height:min(88vh,780px)}
+}
+@media (prefers-reduced-motion:reduce){#fr,#fs,#chat,#qf{transition:none !important}}
+
+/* T9: the log-out question about unsent reports */
+.fask{position:fixed;inset:0;z-index:90;display:flex;align-items:center;justify-content:center;padding:16px;background:var(--scrim)}
+.fask .fcard{width:100%;max-width:420px;background:var(--bg)}

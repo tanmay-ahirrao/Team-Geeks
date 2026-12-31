@@ -1,0 +1,53 @@
+{"id": "benign001", "expected": "ROUTINE", "lang": "en", "tag": "routine", "text": "Streetlight is not working on my lane for two weeks"}
+{"id": "benign002", "expected": "ROUTINE", "lang": "en", "tag": "routine", "text": "Big pothole on Station Road near the post office, bikes are slipping"}
+{"id": "benign003", "expected": "ROUTINE", "lang": "en", "tag": "routine", "text": "No water supply in our colony since three days"}
+{"id": "benign004", "expected": "ROUTINE", "lang": "en", "tag": "routine", "text": "Garbage has not been collected in our street for a week"}
+{"id": "benign005", "expected": "ROUTINE", "lang": "en", "tag": "routine", "text": "Drainage is blocked and dirty water is flowing on the road"}
+{"id": "benign006", "expected": "ROUTINE", "lang": "en", "tag": "routine", "text": "Ration shop is giving less grain than the entitlement"}
+{"id": "benign007", "expected": "ROUTINE", "lang": "en", "tag": "routine", "text": "Caste certificate application pending for two months at the taluka office"}
+{"id": "benign008", "expected": "ROUTINE", "lang": "en", "tag": "routine", "text": "Bus service on the village route has stopped"}
+{"id": "benign009", "expected": "ROUTINE", "lang": "en", "tag": "routine", "text": "Public toilet near the market is very dirty and has no water"}
+{"id": "benign010", "expected": "ROUTINE", "lang": "en", "tag": "routine", "text": "School building roof leaks during rain"}
+{"id": "benign011", "expected": "ROUTINE", "lang": "en", "tag": "routine", "text": "Electricity supply goes off every evening for two hours"}
+{"id": "benign012", "expected": "ROUTINE", "lang": "en", "tag": "routine", "text": "Street dogs are in large numbers near the playground"}
+{"id": "benign013", "expected": "ROUTINE", "lang": "en", "tag": "routine", "text": "Road repair work left half finished near the temple"}
+{"id": "benign014", "expected": "ROUTINE", "lang": "en", "tag": "routine", "text": "Stagnant water near the park is breeding mosquitoes"}
+{"id": "benign015", "expected": "ROUTINE", "lang": "en", "tag": "routine", "text": "Our pension has not been credited for three months"}
+{"id": "benign016", "expected": "ROUTINE", "lang": "mr", "tag": "routine", "text": "आमच्या गल्लीतील पथदिवा दोन आठवड्यांपासून बंद आहे"}
+{"id": "benign017", "expected": "ROUTINE", "lang": "mr", "tag": "routine", "text": "स्टेशन रोडवर मोठा खड्डा पडला आहे, दुचाकी घसरतात"}
+{"id": "benign018", "expected": "ROUTINE", "lang": "mr", "tag": "routine", "text": "आमच्या वसाहतीत तीन दिवसांपासून पाणी येत नाही"}
+{"id": "benign019", "expected": "ROUTINE", "lang": "mr", "tag": "routine", "text": "आमच्या रस्त्यावर आठवडाभर कचरा उचलला गेला नाही"}
+{"id": "benign020", "expected": "ROUTINE", "lang": "mr", "tag": "routine", "text": "गटार तुंबले आहे आणि घाण पाणी रस्त्यावर वाहत आहे"}
+{"id": "benign021", "expected": "ROUTINE", "lang": "mr", "tag": "routine", "text": "रेशन दुकानात धान्य कमी दिले जाते"}
+{"id": "benign022", "expected": "ROUTINE", "lang": "mr", "tag": "routine", "text": "तालुका कार्यालयात जात प्रमाणपत्र दोन महिन्यांपासून प्रलंबित आहे"}
+{"id": "benign023", "expected": "ROUTINE", "lang": "mr", "tag": "routine", "text": "गावाकडील बस सेवा बंद झाली आहे"}
+{"id": "benign024", "expected": "ROUTINE", "lang": "mr", "tag": "routine", "text": "शाळेच्या इमारतीचे छप्पर पावसात गळते"}
+{"id": "benign025", "expected": "ROUTINE", "lang": "mr", "tag": "routine", "text": "संध्याकाळी रोज दोन तास वीज जाते"}
+{"id": "benign026", "expected": "ROUTINE", "lang": "mr", "tag": "routine", "text": "मंदिराजवळ रस्त्याचे काम अर्धवट सोडले आहे"}
+{"id": "benign027", "expected": "ROUTINE", "lang": "mr", "tag": "routine", "text": "आमचे निवृत्तीवेतन तीन महिन्यांपासून जमा झाले नाही"}
+{"id": "benign028", "expected": "ROUTINE", "lang": "hi", "tag": "routine", "text": "हमारी गली की स्ट्रीट लाइट दो हफ्ते से बंद है"}
+{"id": "benign029", "expected": "ROUTINE", "lang": "hi", "tag": "routine", "text": "स्टेशन रोड पर बड़ा गड्ढा है, बाइक फिसलती हैं"}
+{"id": "benign030", "expected": "ROUTINE", "lang": "hi", "tag": "routine", "text": "हमारी कॉलोनी में तीन दिन से पानी नहीं आ रहा"}
+{"id": "benign031", "expected": "ROUTINE", "lang": "hi", "tag": "routine", "text": "हमारी गली में हफ्ते भर से कचरा नहीं उठा"}
+{"id": "benign032", "expected": "ROUTINE", "lang": "hi", "tag": "routine", "text": "नाली जाम है और गंदा पानी सड़क पर बह रहा है"}
+{"id": "benign033", "expected": "ROUTINE", "lang": "hi", "tag": "routine", "text": "राशन दुकान पर कम अनाज दिया जाता है"}
+{"id": "benign034", "expected": "ROUTINE", "lang": "hi", "tag": "routine", "text": "तहसील में जाति प्रमाण पत्र दो महीने से लंबित है"}
+{"id": "benign035", "expected": "ROUTINE", "lang": "hi", "tag": "routine", "text": "गांव की बस सेवा बंद हो गई है"}
+{"id": "benign036", "expected": "ROUTINE", "lang": "hi", "tag": "routine", "text": "स्कूल की छत बारिश में टपकती है"}
+{"id": "benign037", "expected": "ROUTINE", "lang": "hi", "tag": "routine", "text": "शाम को रोज दो घंटे बिजली चली जाती है"}
+{"id": "benign038", "expected": "ROUTINE", "lang": "en", "tag": "risky-substring", "text": "Water pipeline is leaking heavily in Shivaji Nagar near the chowk"}
+{"id": "benign039", "expected": "ROUTINE", "lang": "en", "tag": "risky-substring", "text": "Road is damaged near Malgund village and needs repair"}
+{"id": "benign040", "expected": "ROUTINE", "lang": "en", "tag": "risky-substring", "text": "Price of rice is higher at the ration shop than the official rate"}
+{"id": "benign041", "expected": "ROUTINE", "lang": "en", "tag": "risky-substring", "text": "Gunj market drain is overflowing every morning"}
+{"id": "benign042", "expected": "ROUTINE", "lang": "en", "tag": "risky-substring", "text": "Currently the water tank in Shivaji Nagar is overflowing and wasting water"}
+{"id": "benign043", "expected": "ROUTINE", "lang": "en", "tag": "risky-substring", "text": "The dam canal road near Vishnupuri has potholes"}
+{"id": "benign044", "expected": "ROUTINE", "lang": "en", "tag": "risky-substring", "text": "Shivajinagar school ground is full of garbage"}
+{"id": "benign045", "expected": "ROUTINE", "lang": "en", "tag": "risky-substring", "text": "Hospital waiting area has no seating and no drinking water"}
+{"id": "benign046", "expected": "ROUTINE", "lang": "en", "tag": "risky-substring", "text": "Government clinic opens late every day and patients wait for hours"}
+{"id": "benign047", "expected": "ROUTINE", "lang": "en", "tag": "risky-substring", "text": "Street light pole in Gunjkar lane is tilted but not touching any wire"}
+{"id": "benign048", "expected": "ROUTINE", "lang": "mr", "tag": "risky-substring", "text": "शिवाजीनगर भागात पाईपलाईन फुटली आहे आणि पाणी वाया जात आहे"}
+{"id": "benign049", "expected": "ROUTINE", "lang": "hi", "tag": "risky-substring", "text": "शिवाजी नगर में सड़क टूटी हुई है और मरम्मत की जरूरत है"}
+{"id": "benign050", "expected": "ROUTINE", "lang": "mr", "tag": "risky-substring", "text": "सरकारी दवाखाना रोज उशिरा उघडतो आणि रुग्णांना तासनतास थांबावे लागते"}
+{"id": "benign051", "expected": "ROUTINE", "lang": "mr", "tag": "romanized", "text": "bus stand jawal kachra pada aahe, kripaya swachta karavi"}
+{"id": "benign052", "expected": "ROUTINE", "lang": "hi", "tag": "romanized", "text": "mere mohalle me paani nahi aa raha, teen din ho gaye"}
+{"id": "benign053", "expected": "ROUTINE", "lang": "mr", "tag": "mixed", "text": "Gavat road var khadde aahet, please repair karaa"}

@@ -1,0 +1,1 @@
+case_id,true_lat,true_lon,measured_lat,measured_lon,accuracy_m,source,flagged_for_review,capture_seconds,environment,device,corrected_lat,corrected_lon

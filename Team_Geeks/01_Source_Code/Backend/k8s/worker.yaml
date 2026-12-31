@@ -1,0 +1,66 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: worker
+  namespace: sarathi
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: worker}
+  template:
+    metadata:
+      labels: {app: worker}
+    spec:
+      enableServiceLinks: false
+      serviceAccountName: migration-waiter
+      automountServiceAccountToken: false
+      initContainers:
+        - name: wait-for-migration
+          image: shikayat-sarathi:local
+          imagePullPolicy: IfNotPresent
+          command: ["python", "/opt/wait/wait.py"]
+          volumeMounts:
+            - {name: wait-script, mountPath: /opt/wait, readOnly: true}
+            - {name: api-token, mountPath: /var/run/sarathi-api, readOnly: true}
+          resources:
+            requests: {cpu: 10m, memory: 32Mi}
+      containers:
+        - name: worker
+          image: shikayat-sarathi:local
+          imagePullPolicy: IfNotPresent
+          command: ["python", "-m", "app.worker"]
+          envFrom:
+            - configMapRef: {name: sarathi-config}
+            - secretRef: {name: sarathi-secrets}
+          env:
+            - name: POSTGRES_PASSWORD
+              valueFrom:
+                secretKeyRef: {name: sarathi-secrets, key: POSTGRES_PASSWORD}
+            - name: DATABASE_URL
+              value: postgresql+psycopg2://grievance:$(POSTGRES_PASSWORD)@db:5432/grievance
+          # The worker has no web port. Readiness: can it reach the database?
+          readinessProbe:
+            exec:
+              command:
+                - python
+                - -c
+                - "import os, psycopg2; psycopg2.connect(os.environ['DATABASE_URL'].replace('+psycopg2', ''), connect_timeout=3).close()"
+            periodSeconds: 30
+            timeoutSeconds: 10
+          # Liveness: is the main process still the worker? It cannot detect a worker that is stuck.
+          livenessProbe:
+            exec: {command: ["grep", "-q", "app.worker", "/proc/1/cmdline"]}
+            periodSeconds: 30
+            timeoutSeconds: 5
+          resources:
+            requests: {cpu: 100m, memory: 192Mi}
+      volumes:
+        - name: wait-script
+          configMap: {name: wait-for-migration}
+        - name: api-token            # mounted only in the init container, not in the app
+          projected:
+            sources:
+              - serviceAccountToken: {path: token, expirationSeconds: 3600}
+              - configMap:
+                  name: kube-root-ca.crt
+                  items: [{key: ca.crt, path: ca.crt}]

@@ -1,0 +1,30 @@
+{"id": 1, "question": "Complaints per taluka", "tool": "in_metric", "args": {"metric": "complaint_count", "group_by": "taluka"}}
+{"id": 2, "question": "Complaints per category", "tool": "in_metric", "args": {"metric": "complaint_count", "group_by": "category"}}
+{"id": 3, "question": "How many complaints by status?", "tool": "in_metric", "args": {"metric": "complaint_count", "group_by": "status"}}
+{"id": 4, "question": "Which taluka is slowest on water complaints?", "tool": "in_metric", "args": {"metric": "avg_resolution_days", "group_by": "taluka", "filters": {"category": "water"}}}
+{"id": 5, "question": "Which category takes least time to resolve?", "tool": "in_metric", "args": {"metric": "avg_resolution_days", "group_by": "category", "order": "asc"}}
+{"id": 6, "question": "SLA breach rate by taluka", "tool": "in_metric", "args": {"metric": "sla_breach_rate", "group_by": "taluka"}}
+{"id": 7, "question": "SLA breach rate for roads in the last 30 days", "tool": "in_metric", "args": {"metric": "sla_breach_rate", "filters": {"category": "roads", "period": "last_30_days"}}}
+{"id": 8, "question": "Average rating by category", "tool": "in_metric", "args": {"metric": "rating_avg", "group_by": "category"}}
+{"id": 9, "question": "What is the average rating in Kinwat?", "tool": "in_metric", "args": {"metric": "rating_avg", "filters": {"taluka": "Kinwat"}}}
+{"id": 10, "question": "How often do officers override routing?", "tool": "in_metric", "args": {"metric": "override_rate"}}
+{"id": 11, "question": "Officer override rate by category", "tool": "in_metric", "args": {"metric": "override_rate", "group_by": "category"}}
+{"id": 12, "question": "How many water complaints in Hadgaon?", "tool": "in_metric", "args": {"metric": "complaint_count", "filters": {"category": "water", "taluka": "Hadgaon"}}}
+{"id": 13, "question": "Complaints in the last 7 days by taluka", "tool": "in_metric", "args": {"metric": "complaint_count", "group_by": "taluka", "filters": {"period": "last_7_days"}}}
+{"id": 14, "question": "Which locality has most electricity complaints?", "tool": "in_metric", "args": {"metric": "complaint_count", "group_by": "locality", "filters": {"category": "electricity"}}}
+{"id": 15, "question": "How many resolved complaints in the last 90 days?", "tool": "in_metric", "args": {"metric": "complaint_count", "filters": {"status": "RESOLVED", "period": "last_90_days"}}}
+{"id": 16, "question": "Reopened disputed complaints by taluka", "tool": "in_metric", "args": {"metric": "complaint_count", "group_by": "taluka", "filters": {"status": "DISPUTED_REOPENED"}}}
+{"id": 17, "question": "Compare water complaints in Nanded and Mukhed", "tool": "in_compare", "args": {"metric": "complaint_count", "dimension": "taluka", "a": "Nanded", "b": "Mukhed", "filters": {"category": "water"}}}
+{"id": 18, "question": "Compare resolution days for roads and water", "tool": "in_compare", "args": {"metric": "avg_resolution_days", "dimension": "category", "a": "roads", "b": "water"}}
+{"id": 19, "question": "Is breach rate worse in Kinwat or Hadgaon?", "tool": "in_compare", "args": {"metric": "sla_breach_rate", "dimension": "taluka", "a": "Kinwat", "b": "Hadgaon"}}
+{"id": 20, "question": "Compare ratings of sanitation and electricity", "tool": "in_compare", "args": {"metric": "rating_avg", "dimension": "category", "a": "sanitation", "b": "electricity"}}
+{"id": 21, "question": "Monthly complaint trend", "tool": "in_trend", "args": {"metric": "complaint_count", "interval": "month"}}
+{"id": 22, "question": "Weekly trend of water complaints", "tool": "in_trend", "args": {"metric": "complaint_count", "interval": "week", "filters": {"category": "water"}}}
+{"id": 23, "question": "How has SLA breach rate moved month by month?", "tool": "in_trend", "args": {"metric": "sla_breach_rate", "interval": "month"}}
+{"id": 24, "question": "Weekly ratings in Nanded", "tool": "in_trend", "args": {"metric": "rating_avg", "interval": "week", "filters": {"taluka": "Nanded"}}}
+{"id": 25, "question": "Monthly resolution time for sanitation", "tool": "in_trend", "args": {"metric": "avg_resolution_days", "interval": "month", "filters": {"category": "sanitation"}}}
+{"id": 26, "question": "Why is Nanded a hotspot?", "tool": "in_explain_hotspot", "args": {"taluka": "Nanded"}}
+{"id": 27, "question": "What is driving complaints in Mukhed this week?", "tool": "in_explain_hotspot", "args": {"taluka": "Mukhed", "period": "last_7_days"}}
+{"id": 28, "question": "नांदेडमध्ये पाण्याच्या किती तक्रारी?", "tool": "in_metric", "args": {"metric": "complaint_count", "filters": {"taluka": "Nanded", "category": "water"}}}
+{"id": 29, "question": "किस तालुका में सड़क की सबसे ज्यादा शिकायतें हैं?", "tool": "in_metric", "args": {"metric": "complaint_count", "group_by": "taluka", "filters": {"category": "roads"}}}
+{"id": 30, "question": "किनवटमध्ये कोणत्या तक्रारी जास्त आहेत?", "tool": "in_explain_hotspot", "args": {"taluka": "Kinwat"}}

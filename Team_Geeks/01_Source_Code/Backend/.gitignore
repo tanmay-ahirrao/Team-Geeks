@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+.env
+*.db
+*.db-wal
+*.db-shm
+.pytest_cache/
+
+# caches
+data/.cache/
+data/models/
+data/.embedding_cache/
+.chroma_store/
+frontend/dist/
+backups/
+
+k8s/secret.yaml
+
+scripts/proof/results/
+.monitor_state
+
+.venv/

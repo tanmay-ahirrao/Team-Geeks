@@ -1,0 +1,784 @@
+{
+ "matrix": [
+  {
+   "viewport": "390x844",
+   "lang": "mr",
+   "checks": {
+    "bg_opacity_by_scroll": [
+     1.0,
+     0.75,
+     0.5,
+     0.25,
+     0.0,
+     0.0
+    ],
+    "bg_monotonic_continuous": true,
+    "header_switches_to_blue_after_midpoint": true,
+    "lang_switch_no_reload": true,
+    "lang_attr_updated": true,
+    "aria_live_announced": true,
+    "lang_persisted": true,
+    "no_layout_jump_pill_nav": true,
+    "tabs": {
+     "home": {
+      "hscroll": false,
+      "scrollW": 390,
+      "clientW": 390,
+      "navTop": 764,
+      "lastBottom": 748,
+      "covered": -16,
+      "small": [],
+      "aria_current": [
+       "page",
+       null,
+       null,
+       null
+      ]
+     },
+     "complaints": {
+      "hscroll": false,
+      "scrollW": 390,
+      "clientW": 390,
+      "navTop": 764,
+      "lastBottom": 748,
+      "covered": -16,
+      "small": [],
+      "aria_current": [
+       null,
+       "page",
+       null,
+       null
+      ]
+     },
+     "reports": {
+      "hscroll": false,
+      "scrollW": 390,
+      "clientW": 390,
+      "navTop": 764,
+      "lastBottom": 576,
+      "covered": -188,
+      "small": [],
+      "aria_current": [
+       null,
+       null,
+       "page",
+       null
+      ]
+     },
+     "settings": {
+      "hscroll": false,
+      "scrollW": 390,
+      "clientW": 390,
+      "navTop": 764,
+      "lastBottom": 406,
+      "covered": -358,
+      "small": [],
+      "aria_current": [
+       null,
+       null,
+       null,
+       "page"
+      ]
+     }
+    },
+    "no_horizontal_scroll": true,
+    "nav_never_covers_content": true,
+    "aria_current_on_active_tab": true,
+    "touch_targets_lt_44": {},
+    "timeline_6_stages": true,
+    "timeline_single_pulse": true,
+    "timeline_keyboard_ready": true,
+    "timeline_titles": [
+     "तक्रार नोंदवली",
+     "तक्रारीचे पुनरावलोकन",
+     "विभागाकडे पाठवली",
+     "चौकशी सुरू",
+     "निराकरण प्रक्रियेत",
+     "निराकरण झाले"
+    ],
+    "timeline_stage_classes": [
+     "st d",
+     "st d",
+     "st d",
+     "st c",
+     "st u",
+     "st u"
+    ],
+    "ref_is_latin": true,
+    "devanagari_digits_in_dates": true,
+    "stage_expands_by_keyboard": true,
+    "console_errors": []
+   }
+  },
+  {
+   "viewport": "390x844",
+   "lang": "hi",
+   "checks": {
+    "bg_opacity_by_scroll": [
+     1.0,
+     0.75,
+     0.5,
+     0.25,
+     0.0,
+     0.0
+    ],
+    "bg_monotonic_continuous": true,
+    "header_switches_to_blue_after_midpoint": true,
+    "lang_switch_no_reload": true,
+    "lang_attr_updated": true,
+    "aria_live_announced": true,
+    "lang_persisted": true,
+    "no_layout_jump_pill_nav": true,
+    "tabs": {
+     "home": {
+      "hscroll": false,
+      "scrollW": 390,
+      "clientW": 390,
+      "navTop": 764,
+      "lastBottom": 748,
+      "covered": -16,
+      "small": [],
+      "aria_current": [
+       "page",
+       null,
+       null,
+       null
+      ]
+     },
+     "complaints": {
+      "hscroll": false,
+      "scrollW": 390,
+      "clientW": 390,
+      "navTop": 764,
+      "lastBottom": 748,
+      "covered": -16,
+      "small": [],
+      "aria_current": [
+       null,
+       "page",
+       null,
+       null
+      ]
+     },
+     "reports": {
+      "hscroll": false,
+      "scrollW": 390,
+      "clientW": 390,
+      "navTop": 764,
+      "lastBottom": 576,
+      "covered": -188,
+      "small": [],
+      "aria_current": [
+       null,
+       null,
+       "page",
+       null
+      ]
+     },
+     "settings": {
+      "hscroll": false,
+      "scrollW": 390,
+      "clientW": 390,
+      "navTop": 764,
+      "lastBottom": 406,
+      "covered": -358,
+      "small": [],
+      "aria_current": [
+       null,
+       null,
+       null,
+       "page"
+      ]
+     }
+    },
+    "no_horizontal_scroll": true,
+    "nav_never_covers_content": true,
+    "aria_current_on_active_tab": true,
+    "touch_targets_lt_44": {},
+    "timeline_6_stages": true,
+    "timeline_single_pulse": true,
+    "timeline_keyboard_ready": true,
+    "timeline_titles": [
+     "शिकायत दर्ज हुई",
+     "शिकायत की समीक्षा",
+     "विभाग को भेजी गई",
+     "जाँच जारी",
+     "समाधान प्रक्रिया में",
+     "समाधान हो गया"
+    ],
+    "timeline_stage_classes": [
+     "st d",
+     "st d",
+     "st d",
+     "st c",
+     "st u",
+     "st u"
+    ],
+    "ref_is_latin": true,
+    "devanagari_digits_in_dates": true,
+    "stage_expands_by_keyboard": true,
+    "console_errors": []
+   }
+  },
+  {
+   "viewport": "390x844",
+   "lang": "en",
+   "checks": {
+    "bg_opacity_by_scroll": [
+     1.0,
+     0.75,
+     0.5,
+     0.25,
+     0.0,
+     0.0
+    ],
+    "bg_monotonic_continuous": true,
+    "header_switches_to_blue_after_midpoint": true,
+    "lang_switch_no_reload": true,
+    "lang_attr_updated": true,
+    "aria_live_announced": true,
+    "lang_persisted": true,
+    "no_layout_jump_pill_nav": true,
+    "tabs": {
+     "home": {
+      "hscroll": false,
+      "scrollW": 390,
+      "clientW": 390,
+      "navTop": 764,
+      "lastBottom": 748,
+      "covered": -16,
+      "small": [],
+      "aria_current": [
+       "page",
+       null,
+       null,
+       null
+      ]
+     },
+     "complaints": {
+      "hscroll": false,
+      "scrollW": 390,
+      "clientW": 390,
+      "navTop": 764,
+      "lastBottom": 748,
+      "covered": -16,
+      "small": [],
+      "aria_current": [
+       null,
+       "page",
+       null,
+       null
+      ]
+     },
+     "reports": {
+      "hscroll": false,
+      "scrollW": 390,
+      "clientW": 390,
+      "navTop": 764,
+      "lastBottom": 576,
+      "covered": -188,
+      "small": [],
+      "aria_current": [
+       null,
+       null,
+       "page",
+       null
+      ]
+     },
+     "settings": {
+      "hscroll": false,
+      "scrollW": 390,
+      "clientW": 390,
+      "navTop": 764,
+      "lastBottom": 406,
+      "covered": -358,
+      "small": [],
+      "aria_current": [
+       null,
+       null,
+       null,
+       "page"
+      ]
+     }
+    },
+    "no_horizontal_scroll": true,
+    "nav_never_covers_content": true,
+    "aria_current_on_active_tab": true,
+    "touch_targets_lt_44": {},
+    "timeline_6_stages": true,
+    "timeline_single_pulse": true,
+    "timeline_keyboard_ready": true,
+    "timeline_titles": [
+     "Complaint registered",
+     "Reviewed",
+     "Forwarded to department",
+     "Under investigation",
+     "Resolution in progress",
+     "Resolved"
+    ],
+    "timeline_stage_classes": [
+     "st d",
+     "st d",
+     "st d",
+     "st c",
+     "st u",
+     "st u"
+    ],
+    "ref_is_latin": true,
+    "stage_expands_by_keyboard": true,
+    "console_errors": []
+   }
+  },
+  {
+   "viewport": "1280x800",
+   "lang": "mr",
+   "checks": {
+    "bg_opacity_by_scroll": [
+     1.0,
+     0.75,
+     0.5,
+     0.25,
+     0.0,
+     0.0
+    ],
+    "bg_monotonic_continuous": true,
+    "header_switches_to_blue_after_midpoint": true,
+    "lang_switch_no_reload": true,
+    "lang_attr_updated": true,
+    "aria_live_announced": true,
+    "lang_persisted": true,
+    "no_layout_jump_pill_nav": true,
+    "tabs": {
+     "home": {
+      "hscroll": false,
+      "scrollW": 1280,
+      "clientW": 1280,
+      "navTop": 720,
+      "lastBottom": 704,
+      "covered": -16,
+      "small": [],
+      "aria_current": [
+       "page",
+       null,
+       null,
+       null
+      ]
+     },
+     "complaints": {
+      "hscroll": false,
+      "scrollW": 1280,
+      "clientW": 1280,
+      "navTop": 720,
+      "lastBottom": 704,
+      "covered": -16,
+      "small": [],
+      "aria_current": [
+       null,
+       "page",
+       null,
+       null
+      ]
+     },
+     "reports": {
+      "hscroll": false,
+      "scrollW": 1280,
+      "clientW": 1280,
+      "navTop": 720,
+      "lastBottom": 576,
+      "covered": -144,
+      "small": [],
+      "aria_current": [
+       null,
+       null,
+       "page",
+       null
+      ]
+     },
+     "settings": {
+      "hscroll": false,
+      "scrollW": 1280,
+      "clientW": 1280,
+      "navTop": 720,
+      "lastBottom": 406,
+      "covered": -314,
+      "small": [],
+      "aria_current": [
+       null,
+       null,
+       null,
+       "page"
+      ]
+     }
+    },
+    "no_horizontal_scroll": true,
+    "nav_never_covers_content": true,
+    "aria_current_on_active_tab": true,
+    "touch_targets_lt_44": {},
+    "timeline_6_stages": true,
+    "timeline_single_pulse": true,
+    "timeline_keyboard_ready": true,
+    "timeline_titles": [
+     "तक्रार नोंदवली",
+     "तक्रारीचे पुनरावलोकन",
+     "विभागाकडे पाठवली",
+     "चौकशी सुरू",
+     "निराकरण प्रक्रियेत",
+     "निराकरण झाले"
+    ],
+    "timeline_stage_classes": [
+     "st d",
+     "st d",
+     "st d",
+     "st c",
+     "st u",
+     "st u"
+    ],
+    "ref_is_latin": true,
+    "devanagari_digits_in_dates": true,
+    "stage_expands_by_keyboard": true,
+    "console_errors": []
+   }
+  },
+  {
+   "viewport": "1280x800",
+   "lang": "hi",
+   "checks": {
+    "bg_opacity_by_scroll": [
+     1.0,
+     0.75,
+     0.5,
+     0.25,
+     0.0,
+     0.0
+    ],
+    "bg_monotonic_continuous": true,
+    "header_switches_to_blue_after_midpoint": true,
+    "lang_switch_no_reload": true,
+    "lang_attr_updated": true,
+    "aria_live_announced": true,
+    "lang_persisted": true,
+    "no_layout_jump_pill_nav": true,
+    "tabs": {
+     "home": {
+      "hscroll": false,
+      "scrollW": 1280,
+      "clientW": 1280,
+      "navTop": 720,
+      "lastBottom": 704,
+      "covered": -16,
+      "small": [],
+      "aria_current": [
+       "page",
+       null,
+       null,
+       null
+      ]
+     },
+     "complaints": {
+      "hscroll": false,
+      "scrollW": 1280,
+      "clientW": 1280,
+      "navTop": 720,
+      "lastBottom": 704,
+      "covered": -16,
+      "small": [],
+      "aria_current": [
+       null,
+       "page",
+       null,
+       null
+      ]
+     },
+     "reports": {
+      "hscroll": false,
+      "scrollW": 1280,
+      "clientW": 1280,
+      "navTop": 720,
+      "lastBottom": 552,
+      "covered": -168,
+      "small": [],
+      "aria_current": [
+       null,
+       null,
+       "page",
+       null
+      ]
+     },
+     "settings": {
+      "hscroll": false,
+      "scrollW": 1280,
+      "clientW": 1280,
+      "navTop": 720,
+      "lastBottom": 406,
+      "covered": -314,
+      "small": [],
+      "aria_current": [
+       null,
+       null,
+       null,
+       "page"
+      ]
+     }
+    },
+    "no_horizontal_scroll": true,
+    "nav_never_covers_content": true,
+    "aria_current_on_active_tab": true,
+    "touch_targets_lt_44": {},
+    "timeline_6_stages": true,
+    "timeline_single_pulse": true,
+    "timeline_keyboard_ready": true,
+    "timeline_titles": [
+     "शिकायत दर्ज हुई",
+     "शिकायत की समीक्षा",
+     "विभाग को भेजी गई",
+     "जाँच जारी",
+     "समाधान प्रक्रिया में",
+     "समाधान हो गया"
+    ],
+    "timeline_stage_classes": [
+     "st d",
+     "st d",
+     "st d",
+     "st c",
+     "st u",
+     "st u"
+    ],
+    "ref_is_latin": true,
+    "devanagari_digits_in_dates": true,
+    "stage_expands_by_keyboard": true,
+    "console_errors": []
+   }
+  },
+  {
+   "viewport": "1280x800",
+   "lang": "en",
+   "checks": {
+    "bg_opacity_by_scroll": [
+     1.0,
+     0.75,
+     0.5,
+     0.25,
+     0.0,
+     0.0
+    ],
+    "bg_monotonic_continuous": true,
+    "header_switches_to_blue_after_midpoint": true,
+    "lang_switch_no_reload": true,
+    "lang_attr_updated": true,
+    "aria_live_announced": true,
+    "lang_persisted": true,
+    "no_layout_jump_pill_nav": true,
+    "tabs": {
+     "home": {
+      "hscroll": false,
+      "scrollW": 1280,
+      "clientW": 1280,
+      "navTop": 720,
+      "lastBottom": 704,
+      "covered": -16,
+      "small": [],
+      "aria_current": [
+       "page",
+       null,
+       null,
+       null
+      ]
+     },
+     "complaints": {
+      "hscroll": false,
+      "scrollW": 1280,
+      "clientW": 1280,
+      "navTop": 720,
+      "lastBottom": 704,
+      "covered": -16,
+      "small": [],
+      "aria_current": [
+       null,
+       "page",
+       null,
+       null
+      ]
+     },
+     "reports": {
+      "hscroll": false,
+      "scrollW": 1280,
+      "clientW": 1280,
+      "navTop": 720,
+      "lastBottom": 576,
+      "covered": -144,
+      "small": [],
+      "aria_current": [
+       null,
+       null,
+       "page",
+       null
+      ]
+     },
+     "settings": {
+      "hscroll": false,
+      "scrollW": 1280,
+      "clientW": 1280,
+      "navTop": 720,
+      "lastBottom": 406,
+      "covered": -314,
+      "small": [],
+      "aria_current": [
+       null,
+       null,
+       null,
+       "page"
+      ]
+     }
+    },
+    "no_horizontal_scroll": true,
+    "nav_never_covers_content": true,
+    "aria_current_on_active_tab": true,
+    "touch_targets_lt_44": {},
+    "timeline_6_stages": true,
+    "timeline_single_pulse": true,
+    "timeline_keyboard_ready": true,
+    "timeline_titles": [
+     "Complaint registered",
+     "Reviewed",
+     "Forwarded to department",
+     "Under investigation",
+     "Resolution in progress",
+     "Resolved"
+    ],
+    "timeline_stage_classes": [
+     "st d",
+     "st d",
+     "st d",
+     "st c",
+     "st u",
+     "st u"
+    ],
+    "ref_is_latin": true,
+    "stage_expands_by_keyboard": true,
+    "console_errors": []
+   }
+  }
+ ],
+ "partC": {
+  "ai_timeout": {
+   "seconds_until_fallback": 12.4,
+   "within_12_to_14s": true,
+   "text_preserved": true,
+   "banner": "The AI assistant is unavailable. Your text is kept and is in the Quick form below; check it and submit.",
+   "chat_closed": true
+  },
+  "empty_and_5000": {
+   "empty_ignored": true,
+   "5000_text_kept_unchanged": true,
+   "reply": "संदेश २००० अक्षरांपेक्षा मोठा आहे. कृपया थोडक्यात लिहा किंवा जलद फॉर्म वापरा; तु",
+   "reply_is_marathi": true
+  },
+  "leave_and_return": {
+   "user_message_restored": true,
+   "restored_notice": true,
+   "bubbles_before": 4,
+   "bubbles_after": 5
+  },
+  "offline_queue": {
+   "queued_message_shown": true,
+   "no_invented_reference": true,
+   "pending_before": [
+    1
+   ],
+   "pending_after_online": [
+    0
+   ],
+   "filed_once_after_reconnect": true,
+   "reference_from_server": "GRV-2026-804256"
+  }
+ },
+ "contrast": [
+  {
+   "pair": "white on button green #0F7F5A",
+   "ratio": 5.0,
+   "aa_text": true
+  },
+  {
+   "pair": "white on old green #15966A (must NOT be used for text)",
+   "ratio": 3.75,
+   "aa_text": false
+  },
+  {
+   "pair": "button green on mint #E9F6EF (NOT used for small text)",
+   "ratio": 4.49,
+   "aa_text": false
+  },
+  {
+   "pair": "text green #0A5C40 on mint #E9F6EF",
+   "ratio": 7.22,
+   "aa_text": true
+  },
+  {
+   "pair": "text green #0A5C40 on ice #EAF4F8",
+   "ratio": 7.18,
+   "aa_text": true
+  },
+  {
+   "pair": "old green on mint (must NOT be used for text)",
+   "ratio": 3.37,
+   "aa_text": false
+  },
+  {
+   "pair": "ink #14263A on ice #EAF4F8",
+   "ratio": 13.74,
+   "aa_text": true
+  },
+  {
+   "pair": "muted #5B6B7C on ice #EAF4F8",
+   "ratio": 4.9,
+   "aa_text": true
+  },
+  {
+   "pair": "muted #5B6B7C on mint #E9F6EF",
+   "ratio": 4.92,
+   "aa_text": true
+  },
+  {
+   "pair": "muted #5B6B7C on white",
+   "ratio": 5.47,
+   "aa_text": true
+  },
+  {
+   "pair": "white on trust blue #123B67",
+   "ratio": 11.37,
+   "aa_text": true
+  },
+  {
+   "pair": "blue #123B67 on page #F6FAFC",
+   "ratio": 10.83,
+   "aa_text": true
+  },
+  {
+   "pair": "chip text #0A5C40 on #E0F4EC",
+   "ratio": 7.0,
+   "aa_text": true
+  }
+ ],
+ "notes": [],
+ "partD_sensitive": {
+  "titles": [
+   "Complaint registered",
+   "Under officer review",
+   "Under officer review",
+   "Under officer review",
+   "Under officer review",
+   "Resolved"
+  ],
+  "descs": [
+   "Your complaint is recorded in the system.",
+   "An officer is reviewing your complaint.",
+   "An officer is reviewing your complaint.",
+   "An officer is reviewing your complaint.",
+   "An officer is reviewing your complaint.",
+   "The work is marked complete. Please confirm."
+  ],
+  "neutral": true,
+  "console_errors": []
+ },
+ "partD_sensitive_ok": true
+}

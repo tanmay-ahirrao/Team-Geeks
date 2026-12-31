@@ -1,0 +1,10 @@
+@import '@fontsource-variable/geist';
+@import '@fontsource/noto-sans-devanagari/400.css';
+@import '@fontsource/noto-sans-devanagari/600.css';
+@tailwind base; @tailwind components; @tailwind utilities;
+html[lang='mr'] body, html[lang='hi'] body { font-family:'Noto Sans Devanagari','Geist Variable',system-ui,sans-serif; line-height:1.6 }
+body { margin:0; font-family:'Geist Variable','Noto Sans Devanagari',system-ui,sans-serif; color:#123B67; -webkit-tap-highlight-color:transparent }
+.pb-nav { padding-bottom:calc(5.5rem + env(safe-area-inset-bottom)) }
+.safe-b { padding-bottom:env(safe-area-inset-bottom) }
+.safe-t { padding-top:env(safe-area-inset-top) }
+button:focus-visible, textarea:focus-visible, input:focus-visible { outline:2px solid #15966A; outline-offset:2px }

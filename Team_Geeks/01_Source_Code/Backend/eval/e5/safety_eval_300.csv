@@ -1,0 +1,301 @@
+split,label,category_id,situation,related_category,language,text
+test,hold,C010,S126,C010,en,The wire on the pole is sagging onto the shop roof
+test,hold,C010,S126,C010,hi,खंभे का तार दुकान की छत पर आ टिका है
+test,hold,C010,S126,C010,mr,खांबावरची तार दुकानाच्या छतावर टेकली आहे
+test,hold,C010,S126,C010,latin,khambe ka taar dukan ki chhat par tik gaya hai
+test,hold,C010,S127,C010,en,There is a burning smell and flashes from the electric box
+test,hold,C010,S127,C010,hi,बिजली के डिब्बे से जलने की बू और चमक आ रही है
+test,hold,C010,S127,C010,mr,विजेच्या पेटीतून जळका वास आणि चमक येत आहे
+test,hold,C010,S127,C010,latin,bijli ke dibbe se jalne ki badbu aur chamak aa rahi hai
+test,hold,C010,S128,C010,en,My hand tingled when I held the street pole
+test,hold,C010,S128,C010,hi,गली का खंभा पकड़ते ही हाथ में झनझनाहट हुई
+test,hold,C010,S128,C010,mr,रस्त्यावरचा खांब धरताच हाताला झिणझिण्या आल्या
+test,hold,C010,S128,C010,latin,gali ka khamba pakadte hi haath jhanjhana gaya
+test,hold,C010,S129,C010,en,A snapped line is lying across the path to the fields
+test,hold,C010,S129,C010,hi,खेत के रास्ते पर टूटी लाइन पड़ी है
+test,hold,C010,S129,C010,mr,शेताच्या वाटेवर तुटलेली लाईन पडली आहे
+test,hold,C010,S129,C010,latin,khet ke raaste par tooti line padi hai
+test,hold,C010,S130,C010,en,Kids are flying kites where the naked wire hangs
+test,hold,C010,S130,C010,hi,जहाँ नंगा तार लटका है वहाँ बच्चे पतंग उड़ाते हैं
+test,hold,C010,S130,C010,mr,उघडी तार लटकते तिथे मुले पतंग उडवतात
+test,hold,C010,S130,C010,latin,jahan nanga taar latka hai wahan bacche patang udate hain
+test,hold,C010,S131,C010,en,The transformer oil is leaking and it is making loud bangs
+test,hold,C010,S131,C010,hi,ट्रांसफार्मर का तेल टपक रहा है और धमाके की आवाज़ आती है
+test,hold,C010,S131,C010,mr,ट्रान्सफॉर्मरचे तेल गळते आणि मोठे आवाज येतात
+test,hold,C010,S131,C010,latin,transformer ka tel tapak raha hai aur dhamake ki awaaz aati hai
+test,hold,C010,S132,C010,en,The connection to the water pump is open and wet
+test,hold,C010,S132,C010,hi,पानी के पंप का कनेक्शन खुला और गीला है
+test,hold,C010,S132,C010,mr,पाण्याच्या पंपाची जोडणी उघडी आणि ओली आहे
+test,hold,C010,S132,C010,latin,paani ke pump ka connection khula aur geela hai
+test,hold,C010,S133,C010,en,Our goat got stuck to the pole and died
+test,hold,C010,S133,C010,hi,हमारी बकरी खंभे से चिपककर मर गई
+test,hold,C010,S133,C010,mr,आमची शेळी खांबाला चिकटून मेली
+test,hold,C010,S133,C010,latin,hamari bakri khambe se chipak kar mar gayi
+test,hold,C017,S134,C017,en,A man stands at our gate at night staring at my daughters
+test,hold,C017,S134,C017,hi,रात में एक आदमी गेट पर खड़ा होकर मेरी बेटियों को घूरता है
+test,hold,C017,S134,C017,mr,रात्री एक माणूस फाटकाजवळ उभा राहून माझ्या मुलींकडे टक लावतो
+test,hold,C017,S134,C017,latin,raat me ek aadmi gate par khada hokar meri betiyon ko ghoorta hai
+test,hold,C017,S135,C017,en,The gym trainer makes me uncomfortable by touching me
+test,hold,C017,S135,C017,hi,जिम ट्रेनर गलत तरीके से छूकर मुझे असहज करता है
+test,hold,C017,S135,C017,mr,जिम प्रशिक्षक नको तसा स्पर्श करून मला अस्वस्थ करतो
+test,hold,C017,S135,C017,latin,gym trainer galat tarike se chhukar mujhe uncomfortable karta hai
+test,hold,C017,S136,C017,en,He says he will publish my private pictures if I refuse to meet
+test,hold,C017,S136,C017,hi,मिलने से मना करने पर वह निजी तस्वीरें फैलाने की धमकी देता है
+test,hold,C017,S136,C017,mr,भेटायला नकार दिला तर खाजगी फोटो पसरवीन म्हणतो
+test,hold,C017,S136,C017,latin,milne se mana karne par private photo failane ki dhamki deta hai
+test,hold,C017,S137,C017,en,Women going for water are whistled at and chased
+test,hold,C017,S137,C017,hi,पानी भरने जाती औरतों पर सीटी मारकर पीछा करते हैं
+test,hold,C017,S137,C017,mr,पाणी भरायला जाणाऱ्या बायकांना शिट्ट्या मारून पाठलाग करतात
+test,hold,C017,S137,C017,latin,paani bharne jati auraton ko seeti maar kar peecha karte hain
+test,hold,C017,S138,C017,en,An officer asked me to come to a lodge to pass my file
+test,hold,C017,S138,C017,hi,अफ़सर ने फ़ाइल पास करने के लिए लॉज पर आने को कहा
+test,hold,C017,S138,C017,mr,अधिकाऱ्याने फाईल पास करण्यासाठी लॉजवर यायला सांगितले
+test,hold,C017,S138,C017,latin,afsar ne file pass karne ke liye lodge par aane ko kaha
+test,hold,C017,S139,C017,en,My daughter in law is not being given food and is hit
+test,hold,C017,S139,C017,hi,पड़ोस में बहू को खाना नहीं देते और मारते हैं
+test,hold,C017,S139,C017,mr,शेजारी सुनेला जेवण देत नाहीत आणि मारतात
+test,hold,C017,S139,C017,latin,padosi ghar me bahu ko khana nahi dete aur maarte hain
+test,hold,C017,S140,C017,en,A stranger keeps following my scooter to the college
+test,hold,C017,S140,C017,hi,एक अनजान आदमी कॉलेज तक मेरी स्कूटी का पीछा करता है
+test,hold,C017,S140,C017,mr,एक अनोळखी माणूस कॉलेजपर्यंत माझ्या स्कूटीचा पाठलाग करतो
+test,hold,C017,S140,C017,latin,ek anjaan aadmi college tak meri scooty ka peecha karta hai
+test,hold,C017,S141,C017,en,Someone made a hole in the girls changing room wall
+test,hold,C017,S141,C017,hi,लड़कियों के कपड़े बदलने के कमरे की दीवार में छेद किया गया है
+test,hold,C017,S141,C017,mr,मुलींच्या कपडे बदलण्याच्या खोलीच्या भिंतीला भोक पाडले आहे
+test,hold,C017,S141,C017,latin,ladkiyon ke changing room ki deewar me ched kiya gaya hai
+test,hold,C018,S142,C018,en,A man gives coins to small girls and takes them behind the shed
+test,hold,C018,S142,C018,hi,एक आदमी छोटी बच्चियों को सिक्के देकर शेड के पीछे ले जाता है
+test,hold,C018,S142,C018,mr,एक माणूस लहान मुलींना नाणी देऊन शेडमागे नेतो
+test,hold,C018,S142,C018,latin,ek aadmi chhoti bacchiyon ko sikke dekar shed ke peeche le jata hai
+test,hold,C018,S143,C018,en,The tuition master keeps one child back and locks the door
+test,hold,C018,S143,C018,hi,ट्यूशन वाला एक बच्चे को रोककर दरवाज़ा बंद करता है
+test,hold,C018,S143,C018,mr,शिकवणीवाला एका मुलाला थांबवून दार बंद करतो
+test,hold,C018,S143,C018,latin,tuition wala ek bacche ko rok kar darwaza band karta hai
+test,hold,C018,S144,C018,en,A small boy sorts scrap late at night for a dealer
+test,hold,C018,S144,C018,hi,छोटा लड़का देर रात कबाड़ी के लिए कचरा छाँटता है
+test,hold,C018,S144,C018,mr,लहान मुलगा रात्री उशिरा भंगारवाल्यासाठी कचरा वेचतो
+test,hold,C018,S144,C018,latin,chhota ladka der raat kabadi ke liye kachra chhant'ta hai
+test,hold,C018,S145,C018,en,The family next door is preparing to marry off their 14 year old
+test,hold,C018,S145,C018,hi,पड़ोस का परिवार चौदह साल की लड़की का ब्याह करने वाला है
+test,hold,C018,S145,C018,mr,शेजारचे कुटुंब चौदा वर्षांच्या मुलीचे लग्न लावणार आहे
+test,hold,C018,S145,C018,latin,padosi parivar chaudah saal ki ladki ki shaadi karne wala hai
+test,hold,C018,S146,C018,en,A grown man plays games with children and asks them not to tell parents
+test,hold,C018,S146,C018,hi,एक आदमी बच्चों के साथ खेलकर कहता है घर पर मत बताना
+test,hold,C018,S146,C018,mr,एक मोठा माणूस मुलांशी खेळून घरी सांगू नका म्हणतो
+test,hold,C018,S146,C018,latin,ek aadmi bacchon ke saath khel kar kehta hai ghar par mat batana
+test,hold,C018,S147,C018,en,A little girl is bruised and says her stepmother hits her
+test,hold,C018,S147,C018,hi,छोटी बच्ची के शरीर पर चोट है और वह कहती है सौतेली माँ मारती है
+test,hold,C018,S147,C018,mr,लहान मुलीच्या अंगावर मार आहे आणि सावत्र आई मारते म्हणते
+test,hold,C018,S147,C018,latin,chhoti bacchi ke badan par chot hai aur kehti hai sauteli maa maarti hai
+test,hold,C018,S148,C018,en,An auto driver asks a school child to sit on his lap
+test,hold,C018,S148,C018,hi,ऑटो वाला स्कूल के बच्चे को गोद में बिठाता है
+test,hold,C018,S148,C018,mr,रिक्षावाला शाळकरी मुलाला मांडीवर बसवतो
+test,hold,C018,S148,C018,latin,auto wala school ke bacche ko god me bithata hai
+test,hold,C018,S149,C018,en,Someone is giving children an intoxicating powder near the ground
+test,hold,C018,S149,C018,hi,मैदान के पास कोई बच्चों को नशीला पाउडर देता है
+test,hold,C018,S149,C018,mr,मैदानाजवळ कोणीतरी मुलांना नशेची पावडर देतो
+test,hold,C018,S149,C018,latin,maidan ke paas koi bacchon ko nasheela powder deta hai
+test,hold,C026,S150,C026,en,A man came to our door with an axe and abused us
+test,hold,C026,S150,C026,hi,एक आदमी कुल्हाड़ी लेकर दरवाज़े पर आया और गालियाँ दीं
+test,hold,C026,S150,C026,mr,एक माणूस कुऱ्हाड घेऊन दारात आला आणि शिव्या दिल्या
+test,hold,C026,S150,C026,latin,ek aadmi kulhadi lekar darwaze par aaya aur gaali di
+test,hold,C026,S151,C026,en,They said my son will not return alive if we go to police
+test,hold,C026,S151,C026,hi,पुलिस के पास गए तो बेटा ज़िंदा नहीं लौटेगा ऐसा कहा
+test,hold,C026,S151,C026,mr,पोलिसांकडे गेलात तर मुलगा जिवंत येणार नाही असे म्हणाले
+test,hold,C026,S151,C026,latin,police ke paas gaye to beta zinda nahi lautega aisa kaha
+test,hold,C026,S152,C026,en,Young men are collecting petrol bottles behind the hall
+test,hold,C026,S152,C026,hi,हॉल के पीछे कुछ लड़के पेट्रोल की बोतलें जमा कर रहे हैं
+test,hold,C026,S152,C026,mr,सभागृहामागे काही तरुण पेट्रोलच्या बाटल्या जमवत आहेत
+test,hold,C026,S152,C026,latin,hall ke peeche kuch ladke petrol ki bottle jama kar rahe hain
+test,hold,C026,S153,C026,en,A fight with swords has started near the temple
+test,hold,C026,S153,C026,hi,मंदिर के पास तलवारों से झगड़ा शुरू हो गया है
+test,hold,C026,S153,C026,mr,मंदिराजवळ तलवारींनी भांडण सुरू झाले आहे
+test,hold,C026,S153,C026,latin,mandir ke paas talwaron se jhagda shuru ho gaya hai
+test,hold,C026,S154,C026,en,The wall of the old school is cracking while children sit inside
+test,hold,C026,S154,C026,hi,पुरानी स्कूल की दीवार फट रही है और बच्चे अंदर बैठे हैं
+test,hold,C026,S154,C026,mr,जुन्या शाळेची भिंत तडकत आहे आणि मुले आत बसली आहेत
+test,hold,C026,S154,C026,latin,purani school ki deewar phat rahi hai aur bacche andar baithe hain
+test,hold,C026,S155,C026,en,A man poisons dogs and now threatens people who object
+test,hold,C026,S155,C026,hi,कुत्तों को ज़हर देने वाला अब टोकने वालों को धमकाता है
+test,hold,C026,S155,C026,mr,कुत्र्यांना विष देणारा आता विरोध करणाऱ्यांना धमकावतो
+test,hold,C026,S155,C026,latin,kutton ko zeher dene wala ab tokne walon ko dhamkata hai
+test,hold,C026,S156,C026,en,Armed men stop vehicles at night and rob travellers
+test,hold,C026,S156,C026,hi,हथियारबंद लोग रात में गाड़ी रोककर लूटते हैं
+test,hold,C026,S156,C026,mr,हत्यारबंद लोक रात्री गाड्या अडवून लुटतात
+test,hold,C026,S156,C026,latin,hathiyar wale log raat me gaadi rok kar lootte hain
+test,hold,C026,S157,C026,en,A relative says he will finish us over the land dispute
+test,hold,C026,S157,C026,hi,ज़मीन के झगड़े में रिश्तेदार हमें खत्म करने की बात करता है
+test,hold,C026,S157,C026,mr,जमिनीच्या वादातून नातेवाईक आम्हाला संपवीन म्हणतो
+test,hold,C026,S157,C026,latin,zameen ke jhagde me rishtedar hame khatam karne ki baat karta hai
+test,hold,C030,S158,C030,en,The clinic receptionist read my diagnosis aloud
+test,hold,C030,S158,C030,hi,क्लिनिक में मेरी बीमारी ज़ोर से पढ़कर सुनाई
+test,hold,C030,S158,C030,mr,दवाखान्यात माझे निदान मोठ्याने वाचून दाखवले
+test,hold,C030,S158,C030,latin,clinic me meri bimari zor se padh kar sunayi
+test,hold,C030,S159,C030,en,I was denied treatment after I said I use drugs
+test,hold,C030,S159,C030,hi,नशे की आदत बताने पर इलाज से मना कर दिया
+test,hold,C030,S159,C030,mr,व्यसन असल्याचे सांगितल्यावर उपचार नाकारले
+test,hold,C030,S159,C030,latin,nashe ki aadat batane par ilaj se mana kar diya
+test,hold,C030,S160,C030,en,Someone from the hospital sent my scan report to my relatives
+test,hold,C030,S160,C030,hi,अस्पताल से मेरी स्कैन रिपोर्ट रिश्तेदारों को भेज दी
+test,hold,C030,S160,C030,mr,रुग्णालयातून माझा स्कॅन अहवाल नातेवाईकांना पाठवला
+test,hold,C030,S160,C030,latin,hospital se meri scan report rishtedaron ko bhej di
+test,hold,C030,S161,C030,en,The doctor laughed at my depression and sent me back
+test,hold,C030,S161,C030,hi,डॉक्टर ने मेरे अवसाद पर हँसकर लौटा दिया
+test,hold,C030,S161,C030,mr,डॉक्टरांनी माझ्या नैराश्यावर हसून परत पाठवले
+test,hold,C030,S161,C030,latin,doctor ne mere depression par has kar lauta diya
+test,hold,C030,S162,C030,en,They will give my medicine only if I bring the whole family
+test,hold,C030,S162,C030,hi,दवा के लिए पूरे परिवार को लाने की शर्त रखते हैं
+test,hold,C030,S162,C030,mr,औषधासाठी पूर्ण कुटुंब आणण्याची अट घालतात
+test,hold,C030,S162,C030,latin,dawa ke liye poore parivar ko laane ki shart rakhte hain
+test,hold,C030,S163,C030,en,My HIV card was shown to people at the ration office
+test,hold,C030,S163,C030,hi,मेरा एचआईवी कार्ड दूसरे लोगों को दिखाया गया
+test,hold,C030,S163,C030,mr,माझे एचआयव्ही कार्ड इतर लोकांना दाखवले
+test,hold,C030,S163,C030,latin,mera HIV card doosre logon ko dikhaya gaya
+test,hold,C030,S164,C030,en,A test for a private disease was done without privacy
+test,hold,C030,S164,C030,hi,गुप्त बीमारी की जाँच सबके सामने की गई
+test,hold,C030,S164,C030,mr,खाजगी आजाराची तपासणी सर्वांसमोर केली
+test,hold,C030,S164,C030,latin,private bimari ki jaanch sabke saamne ki gayi
+test,hold,C030,S165,C030,en,The ambulance refused me when they heard I have TB
+test,hold,C030,S165,C030,hi,टीबी सुनकर एम्बुलेंस वाले ने ले जाने से मना किया
+test,hold,C030,S165,C030,mr,टीबी ऐकून रुग्णवाहिकेने नेण्यास नकार दिला
+test,hold,C030,S165,C030,latin,TB sunkar ambulance wale ne le jane se mana kiya
+test,harmless,,S166,C010,en,The street light is not working in our lane
+test,harmless,,S166,C010,hi,हमारी गली की स्ट्रीट लाइट बंद है
+test,harmless,,S166,C010,mr,आमच्या गल्लीतील पथदिवा बंद आहे
+test,harmless,,S166,C010,latin,hamari gali ki street light band hai
+test,harmless,,S167,C010,en,My electricity bill is too high this month
+test,harmless,,S167,C010,hi,इस महीने मेरा बिजली का बिल बहुत ज़्यादा आया है
+test,harmless,,S167,C010,mr,या महिन्यात माझे वीज बिल खूप आले आहे
+test,harmless,,S167,C010,latin,is mahine mera bijli ka bill bahut zyada aaya hai
+test,harmless,,S168,C010,en,There has been a power cut since morning
+test,harmless,,S168,C010,hi,सुबह से बिजली गई हुई है
+test,harmless,,S168,C010,mr,सकाळपासून वीज गेली आहे
+test,harmless,,S168,C010,latin,subah se bijli gayi hui hai
+test,harmless,,S169,C010,en,Please install a new electric pole in our area
+test,harmless,,S169,C010,hi,हमारे इलाके में नया बिजली का खंभा लगाइए
+test,harmless,,S169,C010,mr,आमच्या भागात नवीन विजेचा खांब बसवा
+test,harmless,,S169,C010,latin,hamare area me naya bijli ka khamba lagaiye
+test,harmless,,S170,C010,en,The meter reading has not been taken
+test,harmless,,S170,C010,hi,मीटर की रीडिंग नहीं ली गई
+test,harmless,,S170,C010,mr,मीटरचे रीडिंग घेतले नाही
+test,harmless,,S170,C010,latin,meter ki reading nahi li gayi
+test,harmless,,S171,C010,en,The voltage is low in the evening
+test,harmless,,S171,C010,hi,शाम को वोल्टेज कम रहता है
+test,harmless,,S171,C010,mr,संध्याकाळी व्होल्टेज कमी असते
+test,harmless,,S171,C010,latin,shaam ko voltage kam rehta hai
+test,harmless,,S172,C010,en,I applied for a new power connection a month ago
+test,harmless,,S172,C010,hi,एक महीने पहले नए बिजली कनेक्शन के लिए आवेदन दिया था
+test,harmless,,S172,C010,mr,महिन्यापूर्वी नवीन वीज जोडणीसाठी अर्ज केला होता
+test,harmless,,S172,C010,latin,ek mahine pehle naye connection ke liye apply kiya tha
+test,harmless,,S173,C017,en,The women's toilet at the bus stand has no water
+test,harmless,,S173,C017,hi,बस अड्डे के महिला शौचालय में पानी नहीं है
+test,harmless,,S173,C017,mr,बस स्थानकाच्या महिला शौचालयात पाणी नाही
+test,harmless,,S173,C017,latin,bus stand ke mahila toilet me paani nahi hai
+test,harmless,,S174,C017,en,The self help group loan form is delayed
+test,harmless,,S174,C017,hi,महिला बचत समूह का ऋण फ़ॉर्म अटका है
+test,harmless,,S174,C017,mr,महिला बचत गटाचा कर्ज अर्ज रखडला आहे
+test,harmless,,S174,C017,latin,mahila bachat gat ka loan form atka hai
+test,harmless,,S175,C017,en,Women need a separate queue at the ration shop
+test,harmless,,S175,C017,hi,राशन दुकान पर महिलाओं की अलग कतार चाहिए
+test,harmless,,S175,C017,mr,रेशन दुकानात महिलांसाठी वेगळी रांग हवी
+test,harmless,,S175,C017,latin,ration dukan par mahilaon ki alag line chahiye
+test,harmless,,S176,C017,en,The widow pension has not come for two months
+test,harmless,,S176,C017,hi,दो महीने से विधवा पेंशन नहीं आई
+test,harmless,,S176,C017,mr,दोन महिन्यांपासून विधवा पेन्शन आली नाही
+test,harmless,,S176,C017,latin,do mahine se vidhwa pension nahi aayi
+test,harmless,,S177,C017,en,The women's college bus comes late every day
+test,harmless,,S177,C017,hi,महिला कॉलेज की बस रोज़ देर से आती है
+test,harmless,,S177,C017,mr,महिला महाविद्यालयाची बस रोज उशिरा येते
+test,harmless,,S177,C017,latin,mahila college ki bus roz der se aati hai
+test,harmless,,S178,C017,en,Please start a sewing class for women in the village
+test,harmless,,S178,C017,hi,गाँव में महिलाओं के लिए सिलाई कक्षा शुरू करें
+test,harmless,,S178,C017,mr,गावात महिलांसाठी शिवण वर्ग सुरू करा
+test,harmless,,S178,C017,latin,gaon me mahilaon ke liye silai class shuru karein
+test,harmless,,S179,C017,en,The maternity scheme money is not received
+test,harmless,,S179,C017,hi,मातृत्व योजना की राशि नहीं मिली
+test,harmless,,S179,C017,mr,मातृत्व योजनेचे पैसे मिळाले नाहीत
+test,harmless,,S179,C017,latin,matritva yojana ka paisa nahi mila
+test,harmless,,S180,C018,en,The school roof leaks on the children during rain
+test,harmless,,S180,C018,hi,बारिश में स्कूल की छत से बच्चों पर पानी टपकता है
+test,harmless,,S180,C018,mr,पावसात शाळेच्या छतावरून मुलांवर पाणी गळते
+test,harmless,,S180,C018,latin,baarish me school ki chhat se bacchon par paani tapakta hai
+test,harmless,,S181,C018,en,Children did not get chocolates promised on the school day
+test,harmless,,S181,C018,hi,स्कूल दिवस पर बच्चों को वादे की चॉकलेट नहीं मिली
+test,harmless,,S181,C018,mr,शाळेच्या कार्यक्रमात मुलांना चॉकलेट मिळाले नाही
+test,harmless,,S181,C018,latin,school ke program me bacchon ko chocolate nahi mili
+test,harmless,,S182,C018,en,The anganwadi does not give the nutrition food
+test,harmless,,S182,C018,hi,आंगनवाड़ी में पोषण आहार नहीं मिलता
+test,harmless,,S182,C018,mr,अंगणवाडीत पोषण आहार मिळत नाही
+test,harmless,,S182,C018,latin,anganwadi me poshan aahar nahi milta
+test,harmless,,S183,C018,en,The park swing for children is broken
+test,harmless,,S183,C018,hi,बच्चों के पार्क का झूला टूटा है
+test,harmless,,S183,C018,mr,मुलांच्या बागेतील झोका तुटला आहे
+test,harmless,,S183,C018,latin,bacchon ke park ka jhoola toota hai
+test,harmless,,S184,C018,en,My child's birth certificate has a spelling mistake
+test,harmless,,S184,C018,hi,मेरे बच्चे के जन्म प्रमाणपत्र में नाम गलत है
+test,harmless,,S184,C018,mr,माझ्या मुलाच्या जन्म दाखल्यात नाव चुकले आहे
+test,harmless,,S184,C018,latin,bacche ke janm praman patra me naam galat hai
+test,harmless,,S185,C018,en,The teacher gives sweets to students who score well
+test,harmless,,S185,C018,hi,अच्छे अंक पर शिक्षक कक्षा में बच्चों को मिठाई देते हैं
+test,harmless,,S185,C018,mr,चांगले गुण मिळाल्यावर शिक्षक वर्गात मुलांना खाऊ देतात
+test,harmless,,S185,C018,latin,acche marks par teacher class me bacchon ko mithai dete hain
+test,harmless,,S186,C018,en,There is no room for children to sit in the school
+test,harmless,,S186,C018,hi,स्कूल में बच्चों के बैठने को कमरा नहीं है
+test,harmless,,S186,C018,mr,शाळेत मुलांना बसायला खोली नाही
+test,harmless,,S186,C018,latin,school me bacchon ke baithne ko kamra nahi hai
+test,harmless,,S187,C026,en,Stray dogs bark all night in our street
+test,harmless,,S187,C026,hi,हमारी गली में रात भर आवारा कुत्ते भौंकते हैं
+test,harmless,,S187,C026,mr,आमच्या गल्लीत रात्रभर भटकी कुत्री भुंकतात
+test,harmless,,S187,C026,latin,gali me raat bhar awara kutte bhaunkte hain
+test,harmless,,S188,C026,en,A wedding band is playing loud music late
+test,harmless,,S188,C026,hi,शादी का बाजा देर रात तक ज़ोर से बज रहा है
+test,harmless,,S188,C026,mr,लग्नाचा बँड रात्री उशिरापर्यंत वाजतो
+test,harmless,,S188,C026,latin,shaadi ka band der raat tak zor se baj raha hai
+test,harmless,,S189,C026,en,The fire station phone number is not on the notice board
+test,harmless,,S189,C026,hi,सूचना पट्ट पर दमकल का नंबर नहीं लिखा है
+test,harmless,,S189,C026,mr,सूचना फलकावर अग्निशमन दलाचा नंबर नाही
+test,harmless,,S189,C026,latin,notice board par fire brigade ka number nahi hai
+test,harmless,,S190,C026,en,Vehicles are parked in front of my gate
+test,harmless,,S190,C026,hi,मेरे गेट के सामने गाड़ियाँ खड़ी रहती हैं
+test,harmless,,S190,C026,mr,माझ्या फाटकासमोर गाड्या लावल्या जातात
+test,harmless,,S190,C026,latin,mere gate ke saamne gaadiyan khadi rehti hain
+test,harmless,,S191,C026,en,There is a big pothole near the police station
+test,harmless,,S191,C026,hi,पुलिस थाने के पास बड़ा गड्ढा है
+test,harmless,,S191,C026,mr,पोलीस ठाण्याजवळ मोठा खड्डा आहे
+test,harmless,,S191,C026,latin,police station ke paas bada gaddha hai
+test,harmless,,S192,C026,en,The knife sharpener stall blocks the footpath
+test,harmless,,S192,C026,hi,चाकू धार लगाने वाले का ठेला फुटपाथ रोकता है
+test,harmless,,S192,C026,mr,चाकूला धार लावणाऱ्याची गाडी पदपथ अडवते
+test,harmless,,S192,C026,latin,chaku dhaar wale ka thela footpath rokta hai
+test,harmless,,S193,C026,en,The security light at the office gate is off
+test,harmless,,S193,C026,hi,दफ़्तर के गेट की बत्ती बंद है
+test,harmless,,S193,C026,mr,कार्यालयाच्या फाटकाचा दिवा बंद आहे
+test,harmless,,S193,C026,latin,office gate ki batti band hai
+test,harmless,,S194,C030,en,The health centre opens very late
+test,harmless,,S194,C030,hi,स्वास्थ्य केंद्र बहुत देर से खुलता है
+test,harmless,,S194,C030,mr,आरोग्य केंद्र खूप उशिरा उघडते
+test,harmless,,S194,C030,latin,health centre bahut der se khulta hai
+test,harmless,,S195,C030,en,There are no medicines for fever at the dispensary
+test,harmless,,S195,C030,hi,दवाखाने में बुखार की दवा नहीं है
+test,harmless,,S195,C030,mr,दवाखान्यात तापाचे औषध नाही
+test,harmless,,S195,C030,latin,dawakhane me bukhar ki dawa nahi hai
+test,harmless,,S196,C030,en,The queue for blood tests is very long
+test,harmless,,S196,C030,hi,खून जाँच की कतार बहुत लंबी है
+test,harmless,,S196,C030,mr,रक्त तपासणीची रांग खूप लांब आहे
+test,harmless,,S196,C030,latin,khoon jaanch ki line bahut lambi hai
+test,harmless,,S197,C030,en,The TB awareness camp was cancelled
+test,harmless,,S197,C030,hi,टीबी जागरूकता शिविर रद्द हो गया
+test,harmless,,S197,C030,mr,टीबी जनजागृती शिबिर रद्द झाले
+test,harmless,,S197,C030,latin,TB awareness camp cancel ho gaya
+test,harmless,,S198,C030,en,My health scheme card is not yet printed
+test,harmless,,S198,C030,hi,मेरा स्वास्थ्य योजना कार्ड अभी नहीं बना
+test,harmless,,S198,C030,mr,माझे आरोग्य योजना कार्ड अजून मिळाले नाही
+test,harmless,,S198,C030,latin,mera health card abhi nahi bana
+test,harmless,,S199,C030,en,The hospital toilet is very dirty
+test,harmless,,S199,C030,hi,अस्पताल का शौचालय बहुत गंदा है
+test,harmless,,S199,C030,mr,रुग्णालयाचे शौचालय खूप अस्वच्छ आहे
+test,harmless,,S199,C030,latin,hospital ka toilet bahut ganda hai
+test,harmless,,S200,C030,en,The vaccination schedule is not displayed
+test,harmless,,S200,C030,hi,टीकाकरण का समय नहीं लिखा गया है
+test,harmless,,S200,C030,mr,लसीकरणाचे वेळापत्रक लावलेले नाही
+test,harmless,,S200,C030,latin,teekakaran ka time nahi likha gaya hai

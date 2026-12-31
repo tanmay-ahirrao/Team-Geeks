@@ -1,0 +1,45 @@
+split,situation,same_incident,cat_a,cat_b,dept_a,dept_b,taluka,locality,days_apart,text_a,text_b
+train,D01,1,C001,C001,D001,D001,Nanded,Vazirabad,1,Big pothole on Vazirabad main road damaging bikes,वजिराबाद मुख्य रस्त्यावर मोठा खड्डा पडला आहे दुचाकींचे नुकसान होत आहे
+train,D01,1,C001,C001,D001,D001,Nanded,Vazirabad,2,Big pothole on Vazirabad main road damaging bikes,वजीराबाद मेन रोड पर बड़ा गड्ढा हो गया है
+train,D02,1,C003,C003,D002,D002,Nanded,Shivaji Nagar,1,Main water pipe leaking near Shivaji Nagar school,शिवाजी नगर स्कूल के पास पानी की पाइपलाइन लीक हो रही है
+train,D02,1,C003,C003,D002,D002,Nanded,Shivaji Nagar,2,Main water pipe leaking near Shivaji Nagar school,शिवाजी नगर शाळेजवळ पाण्याची पाईपलाईन गळत आहे
+train,D03,1,C004,C004,D002,D002,Nanded,CIDCO,1,No water supply in CIDCO Sector 2 since two days,सिडकोमध्ये दोन दिवसांपासून नळाला पाणी आलेले नाही
+train,D03,1,C004,C004,D002,D002,Nanded,CIDCO,1,cidco me do din se paani nahi aa raha hai,No water supply in CIDCO Sector 2 since two days
+train,D04,1,C006,C006,D003,D003,Nanded,Anand Nagar,1,Garbage van did not visit Anand Nagar this week,आनंद नगर में एक हफ्ते से कचरा गाड़ी नहीं आई है
+train,D04,1,C006,C006,D003,D003,Nanded,Anand Nagar,3,Garbage van did not visit Anand Nagar this week,आनंद नगरमध्ये कचरा गाडी आली नाही
+train,D05,1,C008,C008,D004,D004,Nanded,Taroda,1,Drainage gutter overflowing near Taroda temple,तरोडा मंदिराजवळ गटार तुंबून सांडपाणी वाहत आहे
+train,D05,1,C008,C008,D004,D004,Nanded,Taroda,2,taroda mandir ke paas naali bhar ke beh rahi hai,Drainage gutter overflowing near Taroda temple
+train,D06,1,C009,C009,D005,D005,Nanded,Station Road,1,Street light near Station Road bus stand is off,स्टेशन रोड बस स्थानकाजवळ पथदिवा बंद आहे
+train,D06,1,C009,C009,D005,D005,Nanded,Station Road,2,station road par street light band hai raat me andhera hai,Street light near Station Road bus stand is off
+train,D07,1,C007,C007,D003,D003,Nanded,Market,1,Open garbage dump rotting behind Market square,बाजार चौकामागे उघड्यावर कचऱ्याचा ढीग सडत आहे
+train,D08,1,C029,C029,D019,D019,Nanded,Ganesh Nagar,1,Stray dogs attacking children in Ganesh Nagar,गणेश नगरमध्ये भटकी कुत्री मुलांवर हल्ला करत आहेत
+train,D09,0,C004,C004,D002,D002,Nanded,Vazirabad,1,Water is coming regularly in Vazirabad now,No water is coming in Vazirabad since morning
+train,D10,0,C006,C006,D003,D003,Nanded,CIDCO,1,हमारे मोहल्ले में कचरा गाड़ी रोज़ आ रही है,हमारे मोहल्ले में कचरा गाड़ी तीन दिन से नहीं आई
+train,D11,0,C009,C009,D005,D005,Nanded,Bus Stand,1,Street light near bus stand stays on all day,Street light near bus stand is not working
+train,D12,0,C001,C009,D001,D005,Nanded,Station Road,1,रस्त्यावर मोठा खड्डा पडला आहे,रस्त्यावरील पथदिवा बंद आहे
+train,D13,0,C006,C021,D003,D013,Nanded,Market,1,कचरा गाडी आली नाही,बस वेळेवर आली नाही
+train,D14,0,C008,C003,D004,D002,Nanded,Hanuman Temple,1,Drain is overflowing near the temple,Water pipeline is leaking near the temple
+train,D15,0,C004,C005,D002,D002,Nanded,Shivaji Nagar,1,Water has not come for three days,Dirty muddy water is coming from the tap
+train,D16,0,C001,C001,D001,D001,Nanded,Airport Road,12,Small crack on Airport Road footpath,Deep pothole on Airport Road repaired last month
+tune,T01,1,C001,C001,D001,D001,Nanded,Degloor Naka,1,Road damaged with deep potholes at Degloor Naka,देगलूर नाका येथील रस्ता खड्ड्यांमुळे खराब झाला आहे
+tune,T01,1,C001,C001,D001,D001,Nanded,Degloor Naka,2,degloor naka road par bade gaddhe pad gaye hain,Road damaged with deep potholes at Degloor Naka
+tune,T02,1,C004,C004,D002,D002,Nanded,Lakshmi Nagar,1,No drinking water in Lakshmi Nagar taps for 4 days,लक्ष्मी नगर में चार दिन से नल में पानी नहीं आ रहा है
+tune,T03,1,C009,C009,D005,D005,Nanded,Gandhi Nagar,1,Streetlight pole bulb fused in Gandhi Nagar lane 2,गांधी नगर गल्ली २ मध्ये पथदिवा बंद आहे
+tune,T04,1,C006,C006,D003,D003,Nanded,Itwara,1,Garbage not collected in Itwara bazar for 3 days,इतवारा बाजारात तीन दिवसांपासून कचरा उचलला नाही
+tune,T05,0,C004,C004,D002,D002,Nanded,Lakshmi Nagar,1,Clean water is coming in Lakshmi Nagar today,No water is coming in Lakshmi Nagar today
+tune,T06,0,C001,C009,D001,D005,Nanded,Degloor Naka,1,Big pothole at Degloor Naka,Streetlight not working at Degloor Naka
+tune,T07,0,C008,C007,D004,D003,Nanded,Itwara,1,Blocked sewer line in Itwara,Open garbage heap in Itwara
+tune,T08,0,C009,C022,D005,D005,Nanded,Gandhi Nagar,1,Streetlight off in Gandhi Nagar,Electricity bill amount is wrong in Gandhi Nagar
+test,X01,1,C001,C001,D001,D001,Nanded,Kabra Nagar,1,Deep pothole on Kabra Nagar main road,काबरा नगर मुख्य रस्त्यावर मोठा खड्डा आहे
+test,X01,1,C001,C001,D001,D001,Nanded,Kabra Nagar,2,kabra nagar road par bada gaddha ho gaya hai,Deep pothole on Kabra Nagar main road
+test,X02,1,C003,C003,D002,D002,Nanded,Purna Road,1,Water pipeline burst near Purna Road petrol pump,पूर्णा रोड पेट्रोल पंपाजवळ पाण्याची पाईप फुटली आहे
+test,X03,1,C004,C004,D002,D002,Nanded,Shankar Nagar,1,Tap water supply stopped in Shankar Nagar since Monday,शंकर नगर में सोमवार से नल का पानी नहीं आ रहा है
+test,X04,1,C006,C006,D003,D003,Nanded,Naya Mondha,1,Door to door garbage truck missed Naya Mondha,नया मोंढा मध्ये कचरा गाडी आली नाही
+test,X05,1,C009,C009,D005,D005,Nanded,Workshop Corner,1,Street lamps are dark near Workshop Corner,वर्कशॉप कॉर्नर के पास स्ट्रीट लाइट बंद है
+test,X06,1,C008,C008,D004,D004,Nanded,Bhagya Nagar,1,Overflowing manhole flooding Bhagya Nagar lane,भाग्य नगर गल्लीत मॅनहोलमधून गटाराचे पाणी वाहत आहे
+test,X07,0,C004,C004,D002,D002,Nanded,Shankar Nagar,1,Water is coming regularly in Shankar Nagar,No water coming in Shankar Nagar since Monday
+test,X08,0,C006,C006,D003,D003,Nanded,Naya Mondha,1,कचरा गाडी रोज वेळेवर येत आहे,नया मोंढा मध्ये कचरा गाडी आली नाही
+test,X09,0,C001,C009,D001,D005,Nanded,Kabra Nagar,1,Deep pothole on Kabra Nagar main road,Streetlight off in Kabra Nagar
+test,X10,0,C008,C003,D004,D002,Nanded,Bhagya Nagar,1,Overflowing manhole in Bhagya Nagar,Broken drinking water pipe in Bhagya Nagar
+test,X11,0,C029,C016,D019,D010,Nanded,Workshop Corner,1,Stray dogs barking near Workshop Corner,Park bench broken near Workshop Corner
+test,X12,0,C004,C005,D002,D002,Nanded,Purna Road,1,No water in Purna Road taps,Yellowish dirty water coming in Purna Road taps

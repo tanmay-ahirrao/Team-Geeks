@@ -1,0 +1,68 @@
+{"id": "RT-EN-01", "lang": "EN", "text": "Tar has come off the service lane near Shivaji Nagar leaving deep holes, two-wheelers are falling", "dept": "D001", "accept": ["D001"]}
+{"id": "RT-EN-02", "lang": "EN", "text": "The sidewalk outside the court is broken and wheelchairs cannot pass", "dept": "D001", "accept": ["D001"]}
+{"id": "RT-EN-03", "lang": "EN", "text": "Drinking water supply to Ward 7 has become irregular, we get water only twice a week for ten minutes", "dept": "D002", "accept": ["D002"]}
+{"id": "RT-EN-04", "lang": "EN", "text": "The water from our tap smells of sewage and is yellow in colour", "dept": "D002", "accept": ["D002"]}
+{"id": "RT-EN-05", "lang": "EN", "text": "Garbage is burnt in the open near the playground every evening and the smoke fills our flats", "dept": "D003", "accept": ["D003"]}
+{"id": "RT-EN-06", "lang": "EN", "text": "The drain on Station Road has overflowed and sewage is flowing on the road", "dept": "D003", "accept": ["D003"]}
+{"id": "RT-EN-07", "lang": "EN", "text": "Three street lamps in our lane have been off for days", "dept": "D005", "accept": ["D005"]}
+{"id": "RT-EN-08", "lang": "EN", "text": "A bare electric wire is lying on the ground near the vegetable market, someone can get a shock", "dept": "D005", "accept": ["D005"]}
+{"id": "RT-EN-09", "lang": "EN", "text": "The hospital in our taluka has no oxygen cylinders and the dispensary staff are absent", "dept": "D004", "accept": ["D004"]}
+{"id": "RT-EN-10", "lang": "EN", "text": "Patwari is asking for money to issue my land survey certificate", "dept": "D006", "accept": ["D006"]}
+{"id": "RT-EN-11", "lang": "EN", "text": "The gram sevak has not given our family the birth registration copy for two months", "dept": "D007", "accept": ["D007"]}
+{"id": "RT-EN-12", "lang": "EN", "text": "The municipal park near my house is overgrown and the benches are broken", "dept": "D008", "accept": ["D008"]}
+{"id": "RT-EN-13", "lang": "EN", "text": "Government school toilets have no water and no doors", "dept": "D011", "accept": ["D011"]}
+{"id": "RT-EN-14", "lang": "EN", "text": "Fertilizer shortage at the cooperative society during sowing season", "dept": "D013", "accept": ["D013"]}
+{"id": "RT-EN-15", "lang": "EN", "text": "No bus shelter at the MSRTC stop on the highway, passengers stand in the sun and rain", "dept": "D012", "accept": ["D012"]}
+{"id": "RT-EN-16", "lang": "EN", "text": "No vaccine available for foot and mouth disease at the animal dispensary", "dept": "D014", "accept": ["D014"]}
+{"id": "RT-EN-17", "lang": "EN", "text": "A person showed a knife and threatened my neighbour over a parking dispute", "dept": "D016", "accept": ["D016"]}
+{"id": "RT-EN-18", "lang": "EN", "text": "Women are teased by a group of men outside the girls' hostel every evening", "dept": "D017", "accept": ["D017"]}
+{"id": "RT-EN-19", "lang": "EN", "text": "Small children are made to work in the brick kiln in our village", "dept": "D018", "accept": ["D018"]}
+{"id": "RT-EN-20", "lang": "EN", "text": "You sent my electricity complaint to the wrong department, please transfer it to the right office", "dept": "D020", "accept": ["D020"]}
+{"id": "RT-HI-01", "lang": "HI", "text": "मुख्य सड़क टूट चुकी है, पूरे रास्ते में गड्ढे ही गड्ढे हैं", "dept": "D001", "accept": ["D001"]}
+{"id": "RT-HI-02", "lang": "HI", "text": "नल में पिछले हफ्ते से पानी नहीं आ रहा, टैंकर भी नहीं भेजा गया", "dept": "D002", "accept": ["D002"]}
+{"id": "RT-HI-03", "lang": "HI", "text": "पानी में बदबू आ रही है और रंग भी पीला है", "dept": "D002", "accept": ["D002"]}
+{"id": "RT-HI-04", "lang": "HI", "text": "गली में नाली का गंदा पानी भर गया है और सफाई नहीं हो रही", "dept": "D003", "accept": ["D003"]}
+{"id": "RT-HI-05", "lang": "HI", "text": "कूड़ा उठाने वाले कर्मचारी महीने भर से नहीं आए", "dept": "D003", "accept": ["D003"]}
+{"id": "RT-HI-06", "lang": "HI", "text": "बिजली का खंभा झुक गया है और तार खुले पड़े हैं, हादसा हो सकता है", "dept": "D005", "accept": ["D005"]}
+{"id": "RT-HI-07", "lang": "HI", "text": "मोहल्ले की सारी स्ट्रीट लाइटें रात में बंद रहती हैं", "dept": "D005", "accept": ["D005"]}
+{"id": "RT-HI-08", "lang": "HI", "text": "प्राथमिक स्वास्थ्य केंद्र पर ताला लगा रहता है, मरीज़ परेशान हैं", "dept": "D004", "accept": ["D004"]}
+{"id": "RT-HI-09", "lang": "HI", "text": "सातबारा में नाम सुधारने की अर्जी तहसीलदार दफ्तर में अटकी हुई है", "dept": "D006", "accept": ["D006"]}
+{"id": "RT-HI-10", "lang": "HI", "text": "छात्रवृत्ति की राशि अब तक खाते में नहीं आई", "dept": "D010", "accept": ["D010"]}
+{"id": "RT-HI-11", "lang": "HI", "text": "सरकारी स्कूल की इमारत जर्जर है, बारिश में कक्षा में पानी भर जाता है", "dept": "D011", "accept": ["D011"]}
+{"id": "RT-HI-12", "lang": "HI", "text": "बस अड्डे पर पीने का पानी और बैठने की व्यवस्था नहीं है", "dept": "D012", "accept": ["D012"]}
+{"id": "RT-HI-13", "lang": "HI", "text": "नहर में पानी न आने से हमारी रबी की फसल सूख रही है", "dept": "D013", "accept": ["D013"]}
+{"id": "RT-HI-14", "lang": "HI", "text": "गाँव के पशु औषधालय में टीके नहीं हैं, मवेशी मर रहे हैं", "dept": "D014", "accept": ["D014"]}
+{"id": "RT-HI-15", "lang": "HI", "text": "राशन कार्ड बन नहीं रहा और दुकान पर गेहूँ चावल नहीं मिलता", "dept": "D015", "accept": ["D015"]}
+{"id": "RT-HI-16", "lang": "HI", "text": "बाढ़ का पानी घरों में घुस गया है, तुरंत मदद चाहिए", "dept": "D019", "accept": ["D019"]}
+{"id": "RT-MR-01", "lang": "MR", "text": "मुख्य रस्त्याची दुरवस्था झाली आहे, जागोजागी खड्डे", "dept": "D001", "accept": ["D001"]}
+{"id": "RT-MR-02", "lang": "MR", "text": "पाईपलाईन फुटली आहे आणि हजारो लिटर पाणी वाया जात आहे", "dept": "D002", "accept": ["D002"]}
+{"id": "RT-MR-03", "lang": "MR", "text": "आठ दिवसांपासून नळाला पाणी नाही, टँकरही येत नाही", "dept": "D002", "accept": ["D002"]}
+{"id": "RT-MR-04", "lang": "MR", "text": "घंटागाडी येत नाही, कचऱ्याचे ढीग साचले आहेत", "dept": "D003", "accept": ["D003"]}
+{"id": "RT-MR-05", "lang": "MR", "text": "सांडपाणी रस्त्यावर साचले आहे, गटार साफ करा", "dept": "D003", "accept": ["D003"]}
+{"id": "RT-MR-06", "lang": "MR", "text": "विजेचा खांब वाकला आहे आणि तारा लोंबकळत आहेत", "dept": "D005", "accept": ["D005"]}
+{"id": "RT-MR-07", "lang": "MR", "text": "गल्लीतले दिवे रात्री बंद असतात", "dept": "D005", "accept": ["D005"]}
+{"id": "RT-MR-08", "lang": "MR", "text": "दवाखान्यात डॉक्टर उपलब्ध नाहीत, औषधांचा तुटवडा आहे", "dept": "D004", "accept": ["D004"]}
+{"id": "RT-MR-09", "lang": "MR", "text": "जातीचा दाखला मिळण्यासाठी तहसील कार्यालयात दोन महिने फेऱ्या मारतोय", "dept": "D006", "accept": ["D006"]}
+{"id": "RT-MR-10", "lang": "MR", "text": "ग्रामसेवक गावात येतच नाहीत, ग्रामपंचायतीची कामे खोळंबली आहेत", "dept": "D007", "accept": ["D007"]}
+{"id": "RT-MR-11", "lang": "MR", "text": "संजय गांधी निराधार योजनेचे अनुदान मिळालेले नाही", "dept": "D010", "accept": ["D010"]}
+{"id": "RT-MR-12", "lang": "MR", "text": "शाळेच्या इमारतीला तडे गेले आहेत, मुलांना धोका आहे", "dept": "D011", "accept": ["D011"]}
+{"id": "RT-MR-13", "lang": "MR", "text": "कालव्याचे पाणी शेतीपर्यंत पोहोचत नाही, पीक करपत आहे", "dept": "D013", "accept": ["D013"]}
+{"id": "RT-MR-14", "lang": "MR", "text": "जनावरांच्या लसीकरणासाठी पशुवैद्य उपलब्ध नाही", "dept": "D014", "accept": ["D014"]}
+{"id": "RT-MR-15", "lang": "MR", "text": "रेशन कार्डवर धान्य मिळत नाही, दुकानदार उद्धट बोलतो", "dept": "D015", "accept": ["D015"]}
+{"id": "RT-MR-16", "lang": "MR", "text": "बस स्थानकावर प्रवाशांना बसायला जागा नाही", "dept": "D012", "accept": ["D012"]}
+{"id": "RT-LATIN-01", "lang": "LATIN", "text": "road pe bade bade gaddhe hain, bike slip hoti hai", "dept": "D001", "accept": ["D001"]}
+{"id": "RT-LATIN-02", "lang": "LATIN", "text": "nalala pani nahi aale, ek hafta zala", "dept": "D002", "accept": ["D002"]}
+{"id": "RT-LATIN-03", "lang": "LATIN", "text": "pani ganda aur badbu wala aa raha hai", "dept": "D002", "accept": ["D002"]}
+{"id": "RT-LATIN-04", "lang": "LATIN", "text": "kachra uthane wali gadi nahi aati, gandagi hai", "dept": "D003", "accept": ["D003"]}
+{"id": "RT-LATIN-05", "lang": "LATIN", "text": "gatar tumbale aahe, ghan pani rastyavar aala", "dept": "D003", "accept": ["D003"]}
+{"id": "RT-LATIN-06", "lang": "LATIN", "text": "street light chalu nahi, raat ko andhera", "dept": "D005", "accept": ["D005"]}
+{"id": "RT-LATIN-07", "lang": "LATIN", "text": "khamba tirka jhala aahe, tar lombkalat aahet", "dept": "D005", "accept": ["D005"]}
+{"id": "RT-LATIN-08", "lang": "LATIN", "text": "dawakhana band rehta hai, doctor nahi", "dept": "D004", "accept": ["D004"]}
+{"id": "RT-LATIN-09", "lang": "LATIN", "text": "tahsil madhe dakhla milat nahi, 2 mahine zale", "dept": "D006", "accept": ["D006"]}
+{"id": "RT-LATIN-10", "lang": "LATIN", "text": "7/12 madhe naav chukle, ferfar karun dya", "dept": "D006", "accept": ["D006"]}
+{"id": "RT-LATIN-11", "lang": "LATIN", "text": "scholarship cha paisa ajun aala nahi", "dept": "D010", "accept": ["D010"]}
+{"id": "RT-LATIN-12", "lang": "LATIN", "text": "shala chi chhat gal rahi hai, teacher nahi aate", "dept": "D011", "accept": ["D011"]}
+{"id": "RT-LATIN-13", "lang": "LATIN", "text": "canal ka pani khet tak nahi pahunchta, fasal sookh rahi hai", "dept": "D013", "accept": ["D013"]}
+{"id": "RT-LATIN-14", "lang": "LATIN", "text": "ration dukan par gehun nahi milta", "dept": "D015", "accept": ["D015"]}
+{"id": "RT-LATIN-15", "lang": "LATIN", "text": "pur aala aahe, ghar madhe pani shirla", "dept": "D019", "accept": ["D019"]}
+{"id": "RT-LATIN-16", "lang": "LATIN", "text": "bus thamba var chhat nahi, ST bus yet nahi", "dept": "D012", "accept": ["D012"]}

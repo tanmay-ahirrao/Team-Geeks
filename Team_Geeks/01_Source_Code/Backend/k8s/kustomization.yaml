@@ -1,0 +1,14 @@
+# "kubectl apply -k k8s" applies exactly these files. The secret example is deliberately not listed.
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources:
+  - namespace.yaml
+  - configmap.yaml
+  - wait-for-migration.yaml
+  - postgres.yaml
+  - redis.yaml
+  - migrate-job.yaml
+  - api.yaml
+  - scheduler.yaml
+  - worker.yaml
+  - hpa.yaml

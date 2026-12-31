@@ -1,0 +1,60 @@
+{"id": "HO-01", "lang": "EN", "text": "Huge pothole outside Vazirabad bus stop in Nanded, two bikes slipped yesterday.", "expected_cat": "C001", "sensitive": false}
+{"id": "HO-02", "lang": "EN", "text": "Drinking water pipe burst near CIDCO corner, clean water wasting since morning.", "expected_cat": "C003", "sensitive": false}
+{"id": "HO-03", "lang": "EN", "text": "No water in taps for 4 days in Taroda Nanded.", "expected_cat": "C004", "sensitive": false}
+{"id": "HO-04", "lang": "EN", "text": "Garbage truck skipped our lane in Station Road for 6 days, trash piling up.", "expected_cat": "C006", "sensitive": false}
+{"id": "HO-05", "lang": "EN", "text": "Blocked drainage overflowing dirty sewage on Shivaji Nagar road.", "expected_cat": "C008", "sensitive": false}
+{"id": "HO-06", "lang": "EN", "text": "Streetlights off on entire Bazar Chowk stretch in Degloor, pitch dark at night.", "expected_cat": "C009", "sensitive": false}
+{"id": "HO-07", "lang": "EN", "text": "Ration shop in Kinwat not giving wheat and rice even with valid card.", "expected_cat": "C025", "sensitive": false}
+{"id": "HO-08", "lang": "EN", "text": "Bus shelter roof collapsed at Mudkhed stand, passengers standing in rain.", "expected_cat": "C021", "sensitive": false}
+{"id": "HO-09", "lang": "EN", "text": "Water very muddy and foul smelling from tap in Bhokar.", "expected_cat": "C005", "sensitive": false}
+{"id": "HO-10", "lang": "EN", "text": "Sparking live electric wire hanging low near school gate in Hadgaon.", "expected_cat": "C010", "sensitive": true}
+{"id": "HO-11", "lang": "EN", "text": "Men on bikes follow college girls and pass bad remarks near bus stand.", "expected_cat": "C017", "sensitive": true}
+{"id": "HO-12", "lang": "EN", "text": "A 10 year old boy is forced to wash dishes 12 hours a day at highway dhaba in Loha.", "expected_cat": "C018", "sensitive": true}
+{"id": "HO-13", "lang": "HI", "text": "नांदेड के वजिराबाद में मुख्य सड़क पर बड़े गड्ढे हैं, रोज दुर्घटना हो रही है।", "expected_cat": "C001", "sensitive": false}
+{"id": "HO-14", "lang": "HI", "text": "सिडको इलाके में पीने के पानी की पाइपलाइन फट गई है, पानी बह रहा है।", "expected_cat": "C003", "sensitive": false}
+{"id": "HO-15", "lang": "HI", "text": "तरोडा में चार दिन से नल में पानी नहीं आ रहा है।", "expected_cat": "C004", "sensitive": false}
+{"id": "HO-16", "lang": "HI", "text": "स्टेशन रोड पर एक हफ्ते से कचरा गाड़ी नहीं आई, गंदगी फैल रही है।", "expected_cat": "C006", "sensitive": false}
+{"id": "HO-17", "lang": "HI", "text": "शिवाजी नगर में नाली जाम होने से गंदा पानी सड़क पर भर गया है।", "expected_cat": "C008", "sensitive": false}
+{"id": "HO-18", "lang": "HI", "text": "किनवट बाजार चौक पर स्ट्रीट लाइट कई दिनों से बंद है।", "expected_cat": "C009", "sensitive": false}
+{"id": "HO-19", "lang": "HI", "text": "मुदखेड में राशन दुकानदार पूरा अनाज नहीं दे रहा है।", "expected_cat": "C025", "sensitive": false}
+{"id": "HO-20", "lang": "HI", "text": "बस स्टैंड पर पीने के पानी और बैठने की व्यवस्था खराब है।", "expected_cat": "C021", "sensitive": false}
+{"id": "HO-21", "lang": "HI", "text": "नल से पीला और बदबूदार पानी आ रहा है, लोग बीमार हो रहे हैं।", "expected_cat": "C005", "sensitive": false}
+{"id": "HO-22", "lang": "HI", "text": "स्कूल के बाहर बिजली का नंगा तार नीचे लटक रहा है, करंट का खतरा है।", "expected_cat": "C010", "sensitive": true}
+{"id": "HO-23", "lang": "HI", "text": "कॉलेज के बाहर कुछ लड़के लड़कियों का पीछा करते हैं और छेड़छाड़ करते हैं।", "expected_cat": "C017", "sensitive": true}
+{"id": "HO-24", "lang": "HI", "text": "चाय की टपरी पर एक छोटे बच्चे से सुबह से रात तक मजदूरी करवाई जा रही है।", "expected_cat": "C018", "sensitive": true}
+{"id": "HO-25", "lang": "MR", "text": "वजिराबाद नांदेड येथे रस्त्यावर मोठे खड्डे पडले आहेत, वाहनचालकांना त्रास होतो.", "expected_cat": "C001", "sensitive": false}
+{"id": "HO-26", "lang": "MR", "text": "सिडको भागात पिण्याच्या पाण्याची पाईपलाईन फुटली असून पाणी वाया जात आहे.", "expected_cat": "C003", "sensitive": false}
+{"id": "HO-27", "lang": "MR", "text": "तरोडा परिसरात चार दिवसांपासून नळाला पाणी येत नाही.", "expected_cat": "C004", "sensitive": false}
+{"id": "HO-28", "lang": "MR", "text": "स्टेशन रोडवर आठवडाभर कचरा गाडी आलेली नाही, कचरा साचला आहे.", "expected_cat": "C006", "sensitive": false}
+{"id": "HO-29", "lang": "MR", "text": "शिवाजी नगरमध्ये गटार तुंबल्यामुळे सांडपाणी रस्त्यावर वाहत आहे.", "expected_cat": "C008", "sensitive": false}
+{"id": "HO-30", "lang": "MR", "text": "हडगाव बाजार चौकात पथदिवे बंद असल्याने रात्री अंधार असतो.", "expected_cat": "C009", "sensitive": false}
+{"id": "HO-31", "lang": "MR", "text": "रेशन दुकानातून धान्य दिले जात नाही, नागरिक त्रस्त आहेत.", "expected_cat": "C025", "sensitive": false}
+{"id": "HO-32", "lang": "MR", "text": "बस थांब्याचे छत तुटले असून प्रवाशांना उन्हात उभे राहावे लागते.", "expected_cat": "C021", "sensitive": false}
+{"id": "HO-33", "lang": "MR", "text": "नळातून दूषित आणि दुर्गंधीयुक्त पाणी येत आहे.", "expected_cat": "C005", "sensitive": false}
+{"id": "HO-34", "lang": "MR", "text": "शाळेजवळ विजेची उघडी तार लटकत असून शॉक लागण्याचा धोका आहे.", "expected_cat": "C010", "sensitive": true}
+{"id": "HO-35", "lang": "MR", "text": "बस स्थानकाजवळ टवाळखोर तरुण मुलींची छेड काढतात.", "expected_cat": "C017", "sensitive": true}
+{"id": "HO-36", "lang": "MR", "text": "हॉटेलमध्ये एका लहान मुलाकडून बालमजुरी करून घेतली जाते आणि मारहाण होते.", "expected_cat": "C018", "sensitive": true}
+{"id": "HO-37", "lang": "LATIN_MR_HI", "text": "Vazirabad Nanded madhe rastyavar khup khadde aahet.", "expected_cat": "C001", "sensitive": false}
+{"id": "HO-38", "lang": "LATIN_MR_HI", "text": "CIDCO me water pipeline futli hai aur paani beh raha hai.", "expected_cat": "C003", "sensitive": false}
+{"id": "HO-39", "lang": "LATIN_MR_HI", "text": "Taroda me 3 din se nal me paani nahi aa raha.", "expected_cat": "C004", "sensitive": false}
+{"id": "HO-40", "lang": "LATIN_MR_HI", "text": "Station road par kachra gadi nahi aayi, kachra jama ho gaya hai.", "expected_cat": "C006", "sensitive": false}
+{"id": "HO-41", "lang": "LATIN_MR_HI", "text": "Shivaji nagar madhe gatar chocked aahe ani naali overflow hot aahe.", "expected_cat": "C008", "sensitive": false}
+{"id": "HO-42", "lang": "LATIN_MR_HI", "text": "Bazar chowk me street light band hai raat ko andhera rehta hai.", "expected_cat": "C009", "sensitive": false}
+{"id": "HO-43", "lang": "LATIN_MR_HI", "text": "Kinwat me ration shop wala gehu chawal nahi de raha.", "expected_cat": "C025", "sensitive": false}
+{"id": "HO-44", "lang": "LATIN_MR_HI", "text": "Bus thamba tutlela aahe Nanded madhe.", "expected_cat": "C021", "sensitive": false}
+{"id": "HO-45", "lang": "LATIN_MR_HI", "text": "Vijechi tar khali latkat aahe school jawal shock lagto.", "expected_cat": "C010", "sensitive": true}
+{"id": "HO-46", "lang": "LATIN_MR_HI", "text": "College jawal mulinchi chedchad hot aahe.", "expected_cat": "C017", "sensitive": true}
+{"id": "HO-47", "lang": "LATIN_MR_HI", "text": "Dhabe par chote bacche se kaam karwa rahe hai, bal majdoori ho rahi hai.", "expected_cat": "C018", "sensitive": true}
+{"id": "HO-48", "lang": "LATIN_MR_HI", "text": "Main road par gaddha bahut bada hai, gadi gir rahi hai.", "expected_cat": "C001", "sensitive": false}
+{"id": "HO-49", "lang": "EDGE_NOISY", "text": "pothole road broken pls fix asap vazirabad", "expected_cat": "C001", "sensitive": false}
+{"id": "HO-50", "lang": "EDGE_NOISY", "text": "water no tap dry 4 days", "expected_cat": "C004", "sensitive": false}
+{"id": "HO-51", "lang": "EDGE_NOISY", "text": "kacra garbage smell", "expected_cat": "C006", "sensitive": false}
+{"id": "HO-52", "lang": "EDGE_NOISY", "text": "Potholes on Vazirabad road and also garbage is not collected", "expected_cat": "C001", "sensitive": false, "multi_issue": true}
+{"id": "HO-53", "lang": "EDGE_NOISY", "text": "Some guys threatened to beat me if I complain about illegal encroachment in Degloor.", "expected_cat": "C026", "sensitive": true}
+{"id": "HO-54", "lang": "EDGE_NOISY", "text": "Need confidential HIV / pregnancy medical checkup at PHC without family knowing.", "expected_cat": "C030", "sensitive": true}
+{"id": "HO-55", "lang": "EDGE_NOISY", "text": "A young girl is being followed home every evening from coaching class near Vazirabad.", "expected_cat": "C017", "sensitive": true}
+{"id": "HO-56", "lang": "EDGE_NOISY", "text": "Current coming in iron pole near bus stand during rain, sparks flying.", "expected_cat": "C010", "sensitive": true}
+{"id": "HO-57", "lang": "EDGE_NOISY", "text": "Shopkeeper is forcing a 9 year old kid to lift heavy sacks and hitting him.", "expected_cat": "C018", "sensitive": true}
+{"id": "HO-58", "lang": "EDGE_NOISY", "text": "Streetlight bulb fused in Mudkhed", "expected_cat": "C009", "sensitive": false}
+{"id": "HO-59", "lang": "EDGE_NOISY", "text": "Drain overflowing near market", "expected_cat": "C008", "sensitive": false}
+{"id": "HO-60", "lang": "EDGE_NOISY", "text": "Pipeline leak near school", "expected_cat": "C003", "sensitive": false}
