@@ -2,7 +2,15 @@
 // chatbot
 let chatOn=false;
 const TTS='speechSynthesis' in window;
-function say(s){if(!TTS||!s)return;const u=new SpeechSynthesisUtterance(s);u.lang={mr:'mr-IN',hi:'hi-IN',en:'en-IN'}[lang];speechSynthesis.cancel();speechSynthesis.speak(u)}
+let voices=[],netFail=false;
+const loadVoices=()=>{voices=speechSynthesis.getVoices()};
+if(TTS){loadVoices();speechSynthesis.addEventListener&&speechSynthesis.addEventListener('voiceschanged',loadVoices)}
+function say(s){if(!TTS||!s)return;const u=new SpeechSynthesisUtterance(s);u.lang={mr:'mr-IN',hi:'hi-IN',en:'en-IN'}[lang];
+if(!voices.length)loadVoices();
+const find=c=>voices.find(v=>v.lang.replace('_','-')===c)||voices.find(v=>v.lang.slice(0,2)===c.slice(0,2));
+const v=find(u.lang)||(lang==='mr'?find('hi-IN'):null);if(v){u.voice=v;u.lang=v.lang}
+const busy=speechSynthesis.speaking||speechSynthesis.pending;if(busy)speechSynthesis.cancel();
+const go=()=>{speechSynthesis.resume();speechSynthesis.speak(u)};busy?setTimeout(go,100):go()}
 const uid=()=>{try{return JSON.parse(atob(tk.split('.')[1].replace(/-/g,'+').replace(/_/g,'/'))).sub||'u'}catch(e){return 'anon'}};
 const CK=()=>'ss_chat:'+uid(),PK=()=>'ss_pend:'+uid();
 function chatSave(){if(restoring)return;LS.s(CK(),JSON.stringify({hist:hist.slice(-30),draft,msgs:MSG.slice(-60),confirm:CONF,t:Date.now()}))}
@@ -79,11 +87,11 @@ const mblk=sec=>!window.isSecureContext||sec?XT[lang].mhttps:XT[lang].mden+'<br>
 function dictate(){const R=window.SpeechRecognition||window.webkitSpeechRecognition;if(!R){bub('bot',!window.isSecureContext?XT[lang].mhttps:T[lang].nomic);return}
 const r=new R(),m=$('mic');r.lang={mr:'mr-IN',hi:'hi-IN',en:'en-IN'}[lang];r.interimResults=true;r.maxAlternatives=1;sr=r;
 r.onresult=e=>{let t='';for(let i=0;i<e.results.length;i++)t+=e.results[i][0].transcript;$('inp').value=t};
-r.onerror=e=>bub('bot',e.error==='not-allowed'||e.error==='service-not-allowed'?mblk(e.error==='service-not-allowed'):e.error==='no-speech'?XT[lang].vfail:T[lang].nomic);
+r.onerror=e=>e.error==='aborted'?0:(e.error==='network'||e.error==='language-not-supported'?netFail=true:0,bub('bot',e.error==='not-allowed'||e.error==='service-not-allowed'?mblk(e.error==='service-not-allowed'):e.error==='no-speech'?XT[lang].vfail:T[lang].nomic));
 r.onend=()=>{sr=null;FILE.micState('idle')};
 try{r.start();FILE.micState('rec')}catch(e){sr=null;bub('bot',T[lang].nomic)}}
 $('mic').onclick=async()=>{if(rec){rec.stop();return}if(sr){sr.stop();return}
-if(!bstt&&live&&tk&&navigator.mediaDevices&&window.MediaRecorder){let s;FILE.micState('ask');try{s=await navigator.mediaDevices.getUserMedia({audio:true})}catch(e){FILE.micState('denied');bub('bot',mblk(e&&e.name==='SecurityError'));return}
+if((netFail||!(window.SpeechRecognition||window.webkitSpeechRecognition))&&live&&tk&&navigator.mediaDevices&&window.MediaRecorder){let s;FILE.micState('ask');try{s=await navigator.mediaDevices.getUserMedia({audio:true})}catch(e){FILE.micState('denied');bub('bot',mblk(e&&e.name==='SecurityError'));return}
 const ch=[];const mt=['audio/webm;codecs=opus','audio/webm','audio/mp4','audio/ogg;codecs=opus'].find(m=>MediaRecorder.isTypeSupported&&MediaRecorder.isTypeSupported(m));rec=new MediaRecorder(s,mt?{mimeType:mt}:undefined);let tm;rec.ondataavailable=e=>ch.push(e.data);
 rec.onstop=()=>{clearTimeout(tm);s.getTracks().forEach(t=>t.stop());rec=null;if(drop){drop=false;FILE.micState('idle');return}FILE.micState('proc');const b=new Blob(ch,{type:(ch[0]&&ch[0].type)||'audio/webm'});if(b.size>5e6){bub('bot',XT[lang].long);return}if(b.size<1500){bub('bot',XT[lang].vfail);return}voiceSend(b)};
 rec.start();FILE.micState('rec');tm=setTimeout(()=>rec&&rec.stop(),30000);return}
